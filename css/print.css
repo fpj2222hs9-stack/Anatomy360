@@ -9,11 +9,16 @@
   @page{size:A4;margin:21mm 17mm 20mm;
     @top-left{direction:ltr;content:"Imhotep";font:600 6.6pt/1.2 "IBM Plex Sans Arabic",Helvetica,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#333;vertical-align:bottom;padding-bottom:2.2mm;border-bottom:.6pt solid #555;width:78%}
     @top-right{direction:ltr;content:"";font:600 6.6pt/1.2 "IBM Plex Sans Arabic",Helvetica,Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#555;vertical-align:bottom;text-align:right;padding-bottom:2.2mm;border-bottom:.6pt solid #555}
-    @bottom-left{direction:ltr;content:"Made By Dr.Saif Youssry · Assisted by Abo El-Magd";font:italic 7pt/1.2 Georgia,"Times New Roman",serif;color:#444;vertical-align:top;padding-top:2.2mm;border-top:.6pt solid #555;width:78%}
+    @bottom-left{direction:ltr;content:"Made By Dr.Saif Youssry · Assisted by Dr.Abo El-Magd";font:italic 7pt/1.2 Georgia,"Times New Roman",serif;color:#444;vertical-align:top;padding-top:2.2mm;border-top:.6pt solid #555;width:78%}
     @bottom-right{direction:ltr;content:"Page " counter(page);font:600 7pt/1.2 "IBM Plex Sans Arabic",Helvetica,Arial,sans-serif;letter-spacing:.08em;color:#222;vertical-align:top;text-align:right;padding-top:2.2mm;border-top:.6pt solid #555}
   }
   /* the cover carries no running header or footer */
   @page :first{
+    @top-left{content:none;border:0}@top-right{content:none;border:0}
+    @bottom-left{content:none;border:0}@bottom-right{content:none;border:0}
+  }
+  /* answer-sheet pages carry no running header/footer: the grader must see the corner markers on clean paper, not merged with a rule line */
+  @page bsheet{
     @top-left{content:none;border:0}@top-right{content:none;border:0}
     @bottom-left{content:none;border:0}@bottom-right{content:none;border:0}
   }
@@ -157,6 +162,11 @@
   .pd-nc-why p{margin:0 0 1mm;font-size:8.7pt;line-height:1.45;color:var(--soft)}
   .pd-nc-why p:last-child{margin-bottom:0}
   .pd-nc-why b{color:var(--ink)}
+
+  /* ---------- bubble answer sheet: one SVG per page, exact millimetres (see js/sheet.js) ---------- */
+  .pd-bs{break-before:page;break-inside:avoid;page:bsheet}
+  .pd-bsp{width:176mm;height:250mm;overflow:hidden}
+  .pd-bsvg{display:block;width:176mm;height:250mm}
 
   .pd-end{margin-top:9mm;text-align:center;break-inside:avoid}
   .pd-end span{display:inline-block;padding:1.4mm 6mm;border-top:.6pt solid var(--ink);border-bottom:.6pt solid var(--ink);font:600 6.6pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--mute)}

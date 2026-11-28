@@ -58,7 +58,7 @@ IM.sigBlock=function(){
   return h('span.sig',{dir:'ltr'},
     h('span.sig-by',{text:'Made By'}),' ',h('span.sig-name',{text:'Dr.Saif Youssry'}),
     h('span.sig-sep',{'aria-hidden':'true',text:'·'}),
-    h('span.sig-by',{text:'Assisted by'}),' ',h('span.sig-name.sig-as',{text:'Abo El-Magd'}));
+    h('span.sig-by',{text:'Assisted by'}),' ',h('span.sig-name.sig-as',{text:'Dr.Abo El-Magd'}));
 };
 /* ---------- language: one switch used by the logo menu, Settings, the sign-in screens ---------- */
 IM.langSeg=function(o){
@@ -113,6 +113,7 @@ function openDrawer(opener){
     h('nav',{'aria-label':'القائمة'},
       item('home','الرئيسية',function(){ IM.go('#/'); }),
       item('sliders','الإعدادات',function(){ IM.settingsDialog(); }),
+      item('camera','تصحيح ورقة إجابات',function(){ IM.go('#/grade'); }),
       item('info','عن إمحتب',function(){ IM.go('#/about'); })),
     h('div.dr-s',{},
       h('h3',{},icon('globe',18),h('span',{text:'لغة الموقع'})),

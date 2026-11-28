@@ -61,7 +61,15 @@ IM.FIXES={
   'g3_fetmem-1':{k:'a',on:'2026-11-21',src:'ISK 101 · ص109',
     fx:'الـsecondary (definitive) yolk sac بيتكوّن في اليوم الـ13 من الحمل، يعني في الأسبوع التاني، لما خلايا جديدة من الـhypoblast تبطّن الـprimary yolk sac وجزء منه ينضغط (كتاب القسم ISK 101 ص109). في الأسبوع الرابع الـyolk sac بيتضغط بالـfolding ويبقى الـvitelline duct، مش ده وقت تكوّنه. المطبوع c غلط.'},
   'g2_frontfore-8':{k:'c',on:'2026-11-21',rvw:true,src:'ISK 101 · ص209–210',
-    fx:'الـmedian nerve بيعدّي بين راسَي الـpronator teres (مش الـFDS)، وبعدين بينزل تحت الـflexor digitorum superficialis بينه وبين الـprofundus (كتاب القسم ISK 101 ص209–210)، فالاختيار d (المطبوع) مش صحيح. الاختيار c هو الصح في المراجع العامة: بطن الـFDS الخاص بالسبّابة بينفصل بدري في الساعد وده اللي بيدّي السبّابة حركة مستقلة. السؤال قيد المراجعة مع الدكتور.'}
+    fx:'الـmedian nerve بيعدّي بين راسَي الـpronator teres (مش الـFDS)، وبعدين بينزل تحت الـflexor digitorum superficialis بينه وبين الـprofundus (كتاب القسم ISK 101 ص209–210)، فالاختيار d (المطبوع) مش صحيح. الاختيار c هو الصح في المراجع العامة: بطن الـFDS الخاص بالسبّابة بينفصل بدري في الساعد وده اللي بيدّي السبّابة حركة مستقلة. السؤال قيد المراجعة مع الدكتور.'},
+  'g2_hand-13':{k:'a',on:'2026-11-28',back:true,src:'ISK 101 · ص225',
+    fx:'قمة الـpalmar aponeurosis بتتلحم بالـflexor retinaculum وبتستقبل insertion وتر الـpalmaris longus (كتاب القسم ISK 101 ص225)، فالاختيار a هو المقصود، وكلمة «origin» فيه في الملزمة معناها «insertion» (حسب قائمة تصحيحات الملزمة). باقي الاختيارات غلط: الـlumbricals بتنشأ من أوتار الـflexor digitorum profundus، والـopponens pollicis بيطلع من الـflexor retinaculum، والـadductor pollicis مش بيتغرس في الـaponeurosis. المطبوع d غلط. السؤال كان اتشال في المراجعة اللي فاتت ورجع بالمفتاح ده.'},
+  'g2_radfore-1':{k:'c',on:'2026-11-28',rvw:true,src:'ISK 101 · ص257 وص278',
+    fx:'الـradial nerve بيغذّي الـextensors بتوع الصوابع، فشلله بيعمل «finger drop» يعني مفيش extension في الـMCP joints (ISK 101 ص257). لكن extension الـinterphalangeal joints (PIP وDIP) بتشتغل كمان بالـlumbricals والـinterossei (ص278)، واللي بتتغذّى من الـmedian والـulnar مش الـradial. فالإجابة c: عدم القدرة على extension الـMCP بس، والمطبوع d غلط. السؤال قيد المراجعة مع الدكتور.'},
+  'g2_radioulnar-10':{k:'a,d',on:'2026-11-28',rvw:true,src:'ISK 101 · ص269',
+    fx:'كتاب القسم (ISK 101 ص269) بيقول إن الـannular ligament حوالي 3/4 دايرة، متثبّتة في الحافتين الأمامية والخلفية للـradial notch في الـulna وبتحيط براس الـradius، يعني الاختيار a منصوص عليه حرفيًا. والاختيار d (الحافة العليا بتلتحم بكبسولة وأربطة الـelbow) هو المطبوع ومعروف تشريحيًا. فالاتنين بيتحسبوا صح. السؤال قيد المراجعة مع الدكتور.'},
+  'ph2m-076':{k:'d',on:'2026-11-28',src:'INT 102 · ص180',
+    fx:'الـα1 receptors هي اللي بتعمل vasoconstriction (INT 102 ص180)، فحجبها بيوسّع الأوعية ويقلّل الـtotal peripheral resistance وضغط الدم الشرياني، والاختيار d هو الصح. توسيع القصبات الهوائية شغل الـβ2 مش الـα (نفس الصفحة)، فحجب α مش بيضيّق القصبات، والمطبوع B (قطر القصبات) غلط. ومعدل القلب مش بينقص، بالعكس بيزيد تعويضيًا.'}
 };
 
 /* مفاتيح مضافة لأسئلة الملزمة اللي ماكانش ليها مفتاح مطبوع (غير الأسئلة اللي اتصحّح مفتاحها فوق).
@@ -121,7 +129,6 @@ IM.GONE={
   'g1_artic-21':{on:'2026-11-20',why:'الاختيارات أنواع مفاصل ومالهاش علاقة بالسؤال.'},
   'g1_cvs-4':{on:'2026-11-20',why:'فيه إجابتين صح: الـaorta والـcoronary arteries الاتنين جزء من الدورة الجهازية.'},
   'g2_cubital-7':{on:'2026-11-20',why:'مفيش اختيار صحيح بين الاختيارات (سقف الحفرة المرفقية: الجلد والـfascia والـbicipital aponeurosis والـmedian cubital vein).'},
-  'g2_hand-13':{on:'2026-11-20',why:'مفيش اختيار صحيح تمامًا: الـpalmar aponeurosis بتستقبل وتر الـpalmaris longus، والـopponens pollicis بيطلع من الـflexor retinaculum.'},
   'g2_medulnar-78':{on:'2026-11-20',why:'صياغة السؤال غلط: الـulnar nerve بيدخل الساعد (مش اليد) بين رأسَي الـflexor carpi ulnaris، والاختيارات نفس اختيارات سؤال 76.'},
   'g2_bpinj-3':{on:'2026-11-20',why:'الاختيارات مش مطابقة للسؤال (منقولة من سؤال تاني).'},
   'g2_lymph-11':{on:'2026-11-20',why:'الاختيارات مش مطابقة للسؤال (منقولة من أسئلة الأوردة).'},
@@ -132,11 +139,46 @@ IM.GONE={
 };
 /* أسئلة مفتاحها المطبوع فضل زي ما هو بس اتعلّمت «قيد المراجعة» (why بيظهر تحت السؤال). */
 IM.REVIEW={
-  'g2_hand-12':{on:'2026-11-20',why:'مراجع القسم بتذكر محتويات الـmid-palmar space كأوتار الـflexors الطويلة للأصابع 3–5 والـlumbricals (2 و3 و4) وأوعية وأعصاب الأصابع، ومبتذكرش الـsuperficial palmar arch صراحةً. المفتاح المطبوع c.'}
+  'g2_hand-12':{on:'2026-11-20',why:'مراجع القسم بتذكر محتويات الـmid-palmar space كأوتار الـflexors الطويلة للأصابع 3–5 والـlumbricals (2 و3 و4) وأوعية وأعصاب الأصابع، ومبتذكرش الـsuperficial palmar arch صراحةً. المفتاح المطبوع c.'},
+  'b15-013':{on:'2026-11-28',why:'الـNa والـK ذرتين فلزّيتين بيفقدوا إلكترون ويبقوا كاتيونين، فمفيش جذب أيوني بينهم (الجذب الأيوني بين شحنتين مختلفتين زي COO⁻ وNH₃⁺ في سؤال 12). الأقرب إن التفاعل بين ذرتين متعادلتين على مسافة 0.3 nm هو الـVan der Waals (B). المفتاح المطبوع C (ionic).'}
+};
+
+/* أسئلة بتعتمد على حالة/سؤال قبلها (بتتسحب لوحدها في الاختبارات فبتضيع الحالة)، أو في نصها لبس. بيتحط سطر توضيح قبل نص السؤال
+   (نص السؤال الأصلي في الداتا ما بيتلمسش). pre = السطر (بالإنجليزي زي السؤال)، fx = ملاحظة بتظهر تحت السؤال بعد الإجابة، on = تاريخ الإضافة. */
+var CASE44='A child arrived at the pediatric outpatient clinic complaining of bleeding gums, falling of teeth and persistent non-healing wounds. The attending resident suspected a disease related to connective tissue.';
+var CASE47='A skin biopsy from an individual suffering from severe itching will demonstrate excessive increase in the number of certain connective tissue cell.';
+IM.STEMX={
+  'g1_lymph-2':{on:'2026-11-28',pre:'(The right lymphatic duct is meant here.)',
+    fx:'في الملزمة اتكتب «right thoracic duct» والمقصود الـright lymphatic duct. بيصرّف الجانب الأيمن من الرأس والرقبة، ونص الصدر الأيمن، والطرف العلوي الأيمن (ISK 101 ص140).'},
+  'c3d-045':{on:'2026-11-28',pre:'(Case of the previous question: '+CASE44+')'},
+  'c3d-046':{on:'2026-11-28',pre:'(Case of the previous questions: '+CASE44+')'},
+  'c3d-048':{on:'2026-11-28',pre:'(Case of the previous question: '+CASE47+')'},
+  'c3d-049':{on:'2026-11-28',pre:'(Case of the previous questions: '+CASE47+')'}
+};
+
+/* أسئلة مضافة من الموقع (مش من الملزمة): بتتحط في آخر لوح (sec) في bank.js. المفتاح والمصدر من كتب القسم، وبتظهر للطالب إنها مضافة.
+   sec لوحها · stem · opts بالترتيب a,b,c… · k المفتاح · src مصدره · fx شرح قصير · on تاريخ الإضافة.
+   السؤال المضاف مش بيدخل في مؤشر الطالب إلا بعد ما يجاوبه (زي الأسئلة اللي اتضاف لها مفتاح). */
+IM.EXTRAQ={
+  'g2_axart-s1':{sec:'g2_axart',on:'2026-11-28',k:'d',src:'ISK 101 · ص175 وكتاب د. جلال ص44',
+    stem:'The superior thoracic artery, choose the correct answer:',
+    opts:['Arises from the 2nd part of axillary artery.','Pierces the clavipectoral fascia.','Runs along the lower border of pectoralis minor.','Supplies the subclavius muscle and anastomoses with intercostal arteries.'],
+    fx:'الـsuperior thoracic artery هي الفرع الوحيد للجزء الأول من الـaxillary artery، بتطلع عند الحافة السفلية للـsubclavius وبتغذّيه وبتتصل (anastomoses) بالـintercostal arteries. اللي بتخرم الـclavipectoral fascia هي الـacromio-thoracic، واللي بتمشي على الحافة السفلية للـpectoralis minor هي الـlateral thoracic.'}
+};
+IM.extraFor=function(secId){
+  var out=[]; Object.keys(IM.EXTRAQ).forEach(function(id){
+    var E=IM.EXTRAQ[id]; if(E.sec!==secId) return;
+    out.push({id:id,n:'',stem:E.stem,opts:E.opts.map(function(t,i){ return {o:'abcdefgh'.charAt(i),t:t}; }),keys:[E.k],bk:'',
+      fx:'سؤال مضاف من إمحتب (مش في الملزمة)، ومفتاحه من كتاب القسم ('+E.src+'). '+E.fx,alt:'',canc:false,rv:'',review:false,fix:false,fig:'',tags:[],warns:[],
+      added:true,late:E.on,extra:true});
+  });
+  return out;
 };
 
 /* بتتنادى من bank.js قبل ما السؤال يتسجّل (قبل حساب «بيتحسب»). بتتجاهل أي سؤال اتصحّح في الداتا نفسها أو ملغي. */
 IM.applyFix=function(Q){
+  var X=IM.STEMX[Q.id];
+  if(X){ Q.stem=X.pre+' '+Q.stem; Q.stemx=X.on; if(X.fx&&!Q.fx) Q.fx=X.fx; }
   var A=IM.ADDKEYS[Q.id];
   if(A&&!Q.keys.length&&!Q.canc&&!(IM.FIXES[Q.id]&&IM.FIXES[Q.id].off)){
     Q.keys=[A.k]; Q.alt=''; Q.added=true; Q.late=A.on;
@@ -151,7 +193,7 @@ IM.applyFix=function(Q){
   if(F.off){ Q.keys=[]; Q.alt=''; Q.rv=F.rv||'السؤال موقوف لحد المراجعة.'; Q.late=F.on; return Q; }
   if(!Q.keys.length) return Q;
   Q.bk=Q.keys.join(','); Q.keys=String(F.k).split(',').map(function(x){return x.trim()}).filter(Boolean);
-  Q.fx=F.fx||''; Q.fix=true; Q.alt=''; Q.late=F.on; Q.review=!!F.rvw;      /* اتصحّح بتأكيد المراجعة: علامة «قيد المراجعة» القديمة بتتشال، إلا لو rvw */
+  Q.fx=F.fx||''; Q.fix=true; Q.alt=''; Q.late=F.on; Q.review=!!F.rvw; if(F.back) Q.added=true;      /* اتصحّح بتأكيد المراجعة: علامة «قيد المراجعة» القديمة بتتشال، إلا لو rvw */
   return Q;
 };
 })();

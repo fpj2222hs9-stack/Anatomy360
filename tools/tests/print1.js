@@ -81,7 +81,7 @@ async function mk(b,lang){
     const txt=n=>execFileSync('pdftotext',['-f',String(n),'-l',String(n),'-layout',pdf,'-']).toString();
     ok(pages>=5,'PDF pages: '+pages);
     ok(!/Page\s*1\b/.test(txt(1))&&!/ANATOMY\s+·\s+QUESTIONS/i.test(txt(1).replace(/Anatomy · Questions/,'')),'cover has no running header / page number');
-    ok(/Page 2/.test(txt(2))&&/Made By Dr\.Saif Youssry/.test(txt(2)),'page 2 has the footer credit and page number');
+    ok(/Page 2/.test(txt(2))&&/Made By Dr\.Saif Youssry/.test(txt(2))&&/Assisted by Dr\.Abo El-Magd/.test(txt(2)),'page 2 has the footer credit (with "Dr." before both names) and page number');
     ok(/25 November 2026|\d{1,2} \w+ 20\d\d/i.test(txt(2)),'running header carries an English date (reads left-to-right)');
     let all=''; for(let i=1;i<=pages;i++) all+=txt(i);
     ok(!AR.test(all),'no Arabic text in the rendered PDF');

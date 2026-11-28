@@ -9,7 +9,7 @@ var IM=window.IM, h=IM.h, icon=IM.icon;
 
 var MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
 var SMALL={a:1,an:1,and:1,or:1,of:1,the:1,in:1,on:1,at:1,to:1,for:1,with:1,by:1,vs:1,from:1};
-var CREDIT='Made By Dr.Saif Youssry · Assisted by Abo El-Magd';
+var CREDIT='Made By Dr.Saif Youssry · Assisted by Dr.Abo El-Magd';
 var CHK='<svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M1.8 6.6l3 3 5.4-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>';
 
 function hasAr(s){ return /[\u0600-\u06FF]/.test(s||''); }
@@ -128,6 +128,10 @@ IM.printDoc=function(o){
   var sids=[]; Qs.forEach(function(Q){ if(sids.indexOf(Q.sid)<0) sids.push(Q.sid); });
   var multi=sids.length>1, subLabel=multi?sids.map(subEn).join(' · '):subEn(sids[0]||o.sid);
   var title=(o.title||'').trim()||(subLabel+' · Questions');
+  /* optional bubble answer sheet: 'after' = pages after the questions, 'only' = just the sheet (print as many copies as needed) */
+  var sheetMode=o.sheet==='after'||o.sheet==='only'?o.sheet:'none';
+  var SL=sheetMode==='none'?null:IM.sheetLayout(Qs.map(function(Q){ return Q.opts.map(function(op,j){ var k='abcdefgh'.indexOf(op.o); return k<0?j:k; }); })), scode=SL?(o.code||IM.sheetCode(o.ids)):'';
+  function sheetPages(doc){ for(var p=0;p<SL.pages;p++) doc.appendChild(h('section.pd-bs',{},h('div.pd-bsp',{html:IM.sheetSVG(SL,p,{code:scode,title:title,n:N})}))); }
 
   /* sections in the order they appear: first question number + how many */
   var secs=[], lastK=null;
@@ -138,12 +142,16 @@ IM.printDoc=function(o){
 
   var doc=h('div.pd',{lang:'en',dir:'ltr','data-notr':''});      /* the booklet is English whatever the site language is: the i18n layer must not touch it */
   /* page furniture (running title + date) is set per document through the @page margin boxes */
-  doc.appendChild(h('style',{text:'@media print{@page{@top-left{content:'+cssStr('Imhotep  ·  '+clip(title,64))+'}@top-right{content:'+cssStr(today)+'}}@page :first{@top-left{content:none}@top-right{content:none}}}'}));
+  doc.appendChild(h('style',{text:'@media print{@page{@top-left{content:'+cssStr('Imhotep  ·  '+clip(title,64))+'}@top-right{content:'+cssStr(today)+'}}@page :first{@top-left{content:none}@top-right{content:none}}@page bsheet{@top-left{content:none;border:0}@top-right{content:none;border:0}@bottom-left{content:none;border:0}@bottom-right{content:none;border:0}}}'}));
+
+  if(SL) doc._sheet={code:scode,pages:SL.pages,perPage:SL.perPage,masks:SL.masks};
+  if(sheetMode==='only'){ sheetPages(doc); return doc; }
 
   /* ---- cover ---- */
   var facts=[['Subject',subLabel],['Questions',String(N)],['Sections',String(secs.length)]];
   if(nFig) facts.push(['Figures',String(nFig)]);
   facts.push(['Answers',{end:'Answer key at the end',inline:'Shown under each question',none:'Not included (exam paper)'}[mode]]);
+  if(sheetMode==='after') facts.push(['Answer sheet',SL.pages+(SL.pages===1?' page':' pages')+' · code '+scode]);
   if(o.name) facts.push(['Prepared for',o.name]);
   facts.push(['Issued',today]);
   doc.appendChild(h('section.pd-cover',{},h('div.pd-cv',{},
@@ -170,6 +178,7 @@ IM.printDoc=function(o){
   if(mode==='end') guide.push(['Answers','The answer key follows the last question. Look the question number up in the table.']);
   else if(mode==='inline') guide.push(['Answers','The correct answer is shown under each question and ticked in the option list.']);
   else guide.push(['Answers','No answers are included in this paper.']);
+  if(sheetMode==='after') guide.push(['Answer sheet','Placed after the last question. Shade one circle per question; the rows are numbered like the questions. Sheet code '+scode+'.']);
   guide.push(['Questions','Each question lists its source (department booklet, exam year) above the stem when it is known.']);
   var gl=h('div.pd-guide',{},h('div.pd-gt',{text:'How to use this booklet'}),guide.map(function(g){ return h('div.pd-gr',{},h('span.pd-gk',{text:g[0]}),h('span',{text:g[1]})); }));
   if(noteOn&&nNoted){
@@ -201,6 +210,7 @@ IM.printDoc=function(o){
     qs.appendChild(qBlock(Q,i+1,F[i],mode));
   });
   doc.appendChild(qs);
+  if(sheetMode==='after') sheetPages(doc);
 
   /* ---- answer key ---- */
   if(mode==='end'){
@@ -248,19 +258,28 @@ IM.printDialog=function(cfg){
   var title=h('input.field-i',{type:'text',maxlength:80,value:defTitle,dir:'ltr',lang:'en'});
   var who=h('input.field-i',{type:'text',maxlength:40,value:nm,dir:'ltr',lang:'en',placeholder:'Optional'});
   var cnt=h('input.field-i.min-i',{type:'number',min:1,max:pool.length,value:want,dir:'ltr'});
+  var sheet=h('select.field-i',{},h('option',{value:'none',text:'من غير ورقة إجابات'}),h('option',{value:'after',text:'بعد الأسئلة (صفحة بدواير للتظليل)'}),h('option',{value:'only',text:'الورقة بس من غير أسئلة (لطباعة نسخ كتير)'}));
+  var sheetHint=h('p.muted.ws-h',{hidden:true},'بعد ما تحل وتظلل الدواير بقلم غامق، صوّر الورقة وصحّحها من القائمة ← «تصحيح ورقة إجابات». اطبعها على A4 عادي ومتطويهاش.');
   var ans=h('select.field-i',{},h('option',{value:'end',text:'مفتاح الإجابات في آخر الملف'}),h('option',{value:'inline',text:'الإجابة تحت كل سؤال'}),h('option',{value:'none',text:'من غير إجابات (ورقة امتحان)'}));
   var shuf=h('input.sw',{type:'checkbox','aria-label':'ترتيب عشوائي'}), notes=h('input.sw',{type:'checkbox',checked:true,'aria-label':'ملاحظات المفاتيح'});
   function sw(l,i){ return h('label.field.sw-f',{},h('span.sw-l',{text:l}),i); }
   var msg=h('p.muted.ws-h',{text:'المتاح للتصدير: '+pool.length+' سؤال.'});
-  var body=h('div.form',{},h('label.label',{text:'عنوان الملف (بالإنجليزي)'}),title,h('label.label',{text:'اسم الطالب على الغلاف (اختياري)'}),who,h('label.label',{text:'عدد الأسئلة'}),cnt,h('label.label',{text:'الإجابات'}),ans,sw('ترتيب عشوائي',shuf),sw('اطبع ملاحظات المفاتيح (التصحيحات والشك العلمي)',notes),msg,
+  var body=h('div.form',{},h('label.label',{text:'عنوان الملف (بالإنجليزي)'}),title,h('label.label',{text:'اسم الطالب على الغلاف (اختياري)'}),who,h('label.label',{text:'عدد الأسئلة'}),cnt,h('label.label',{text:'الإجابات'}),ans,h('label.label',{text:'ورقة الإجابات (Bubble sheet)'}),sheet,sheetHint,sw('ترتيب عشوائي',shuf),sw('اطبع ملاحظات المفاتيح (التصحيحات والشك العلمي)',notes),msg,
     h('p.muted.ws-h',{text:'هيفتح نافذة الطباعة: اختار «حفظ كـ PDF» وورق A4، وشغّل «Background graphics» وطفّي «Headers and footers». ملف الـPDF بالإنجليزي بالكامل ومفيش حاجة بتتبعت لأي مكان.'}));
+  var curDef=defTitle;
+  sheet.onchange=function(){
+    var only=sheet.value==='only', nd=subEn(cfg.sid)+(only?' · Answer Sheet':' · Questions')+(oneSec?' · '+oneSec:'');
+    if(title.value===curDef) title.value=nd; curDef=nd;
+    ans.disabled=only; notes.disabled=only; sheetHint.hidden=sheet.value==='none';
+  };
   var go=h('button.btn.primary',{type:'button',onclick:function(){
     var n=IM.clamp(Math.round(+cnt.value)||want,1,pool.length), ids=pool.slice();
     if(shuf.checked) ids=IM.shuffle(ids);
     ids=ids.slice(0,n); if(!shuf.checked) ids.sort(function(a,b){ return IM.bank.q[a].seq-IM.bank.q[b].seq; });
     go.disabled=true; go.textContent='بنجهّز الملف…';
-    var t=title.value.trim()||defTitle;
-    var doc=IM.printDoc({sid:cfg.sid,title:t,ids:ids,answers:ans.value,notes:notes.checked,name:who.value.trim()});
+    var t=title.value.trim()||curDef;
+    var doc=IM.printDoc({sid:cfg.sid,title:t,ids:ids,answers:ans.value,notes:notes.checked,name:who.value.trim(),sheet:sheet.value});
+    if(doc._sheet) IM.sheetSave({c:doc._sheet.code,t:t,ids:ids,m:doc._sheet.masks,d:Date.now()});
     IM.printNow(doc,t).then(function(){ dlg.close(); });
   }},icon('print',18),'طباعة / حفظ PDF');
   var dlg=IM.modal({title:'تصدير PDF',body:body,foot:[go,h('button.btn.ghost',{type:'button',onclick:function(){ dlg.close(); }},'إلغاء')]});

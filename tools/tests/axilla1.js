@@ -18,7 +18,7 @@ const fixture=(p)=>p.evaluate(()=>{ const ids=IM.bank.order.filter(id=>IM.bank.q
   const p=await mk(b,false);
   const info=await p.evaluate((EXP)=>{ const r={}; Object.keys(EXP).forEach(n=>{ const Q=IM.bank.q['g2_axilla-'+n]; r[n]={keys:Q.keys.join(','),elig:Q.elig,added:!!Q.added,fx:Q.fx||'',st:IM.statusOf(Q)}; });
     const others=['g1_artic-21','g2_backarm-4','g2_cubital-9'].map(id=>({id,keys:IM.bank.q[id].keys.length,elig:IM.bank.q[id].elig}));
-    const withKeys=IM.bank.order.filter(id=>IM.bank.q[id].added).length; return {r,others,withKeys}; },EXP);
+    const withKeys=IM.bank.order.filter(id=>IM.bank.q[id].added&&IM.ADDKEYS[id]).length; return {r,others,withKeys}; },EXP);
   Object.keys(EXP).forEach(n=>{ const x=info.r[n]; ok(x.keys===EXP[n]&&x.elig&&x.added&&x.st!=='nokey','axilla-'+n+' key='+EXP[n]+', counted, status '+x.st); });
   ok(Object.values(info.r).every(x=>/كتاب القسم \(ISK 101 · ص/.test(x.fx)),'every added key shows its book source and page to the student');
   ok(info.withKeys===16,'exactly 16 questions got keys (got '+info.withKeys+')');

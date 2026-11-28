@@ -138,6 +138,7 @@ function parseSubject(meta,pkg,data){
       var h3=sc.querySelector('h3'), sec={id:sc.getAttribute('data-g'),part:part.id,en:firstText(h3),ar:splitDash(h3&&h3.querySelector('small')),qids:[],total:0,n:0};
       part.secs.push(sec); S.secs[sec.id]=sec;
       IM.$$('.gq',sc).forEach(function(el){ pushQ(readGq(el),part,sec); });
+      if(IM.extraFor) IM.extraFor(sec.id).forEach(function(Q){ pushQ(Q,part,sec); });   /* أسئلة مضافة من الموقع (js/fixes.js) في آخر اللوح */
     });
     S.parts.push(part);
   });
