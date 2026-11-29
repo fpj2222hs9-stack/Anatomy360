@@ -236,14 +236,21 @@ IM.printNow=function(doc,fileTitle){
   if(!root){ root=h('div#printRoot'); document.body.appendChild(root); }
   IM.clear(root); root.appendChild(doc);
   /* the browser proposes the document title as the PDF file name */
+  if(IM._printClean) IM._printClean();      /* a document left from an earlier print goes first */
   var oldTitle=document.title;
   if(fileTitle) document.title=String(fileTitle).replace(/[\\\/:*?"<>|]+/g,' ').replace(/\s+/g,' ').trim()||oldTitle;
   var imgs=IM.$$('img',root), waits=imgs.map(function(im){ return im.complete?Promise.resolve():new Promise(function(r){ im.onload=im.onerror=r; }); });
   if(document.fonts&&document.fonts.load){
     ['400 10pt "IBM Plex Sans Arabic"','600 10pt "IBM Plex Sans Arabic"','700 10pt "IBM Plex Sans Arabic"','400 14pt "Marcellus"'].forEach(function(f){ try{ waits.push(document.fonts.load(f,'Aa1 Question')); }catch(e){} });
   }
-  function after(){ document.body.classList.remove('printing'); IM.clear(root); document.title=oldTitle; window.removeEventListener('afterprint',after); }
-  window.addEventListener('afterprint',after);
+  /* Clean-up must NOT happen on `afterprint`: iOS (Safari/Chrome) fires it as soon as the preview is built and then REBUILDS the preview from the live page every
+     time the paper size or scaling is changed in the print sheet, so a page already cleared turned the preview into the normal app screen and the sheet never
+     came back. The print document stays in the (invisible on screen) #printRoot until the first real touch/key/route change after the print sheet is gone. */
+  var done=false, armed=false, EV=['pointerdown','touchstart','mousedown','keydown'];
+  function clean(){ if(done) return; done=true; document.body.classList.remove('printing'); IM.clear(root); document.title=oldTitle;
+    window.removeEventListener('afterprint',after); window.removeEventListener('hashchange',clean); EV.forEach(function(t){ document.removeEventListener(t,clean,true); }); if(IM._printClean===clean) IM._printClean=null; }
+  function after(){ if(armed||done) return; armed=true; setTimeout(function(){ if(done) return; EV.forEach(function(t){ document.addEventListener(t,clean,true); }); window.addEventListener('hashchange',clean); },700); }
+  IM._printClean=clean; window.addEventListener('afterprint',after);
   return Promise.race([Promise.all(waits).catch(function(){}),new Promise(function(r){ setTimeout(r,4000); })]).then(function(){ document.body.classList.add('printing'); setTimeout(function(){ window.print(); },60); });
 };
 

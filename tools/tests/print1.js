@@ -62,9 +62,15 @@ async function mk(b,lang){
     ok(!AR.test(r.text)&&/Prepared for/.test(r.text)&&/Mohamed Saif/.test(r.text),'['+lang+'] English booklet with the typed name');
     await pg.waitForTimeout(200);
     const after=await pg.evaluate(()=>({printing:document.body.classList.contains('printing'),root:document.getElementById('printRoot').children.length,title:document.title,ov:!!document.querySelector('.ov')}));
-    ok(!after.printing&&after.root===0,'['+lang+'] after printing: print mode off and print root emptied');
-    ok(after.title!=='Anatomy Week 1 Quiz','['+lang+'] page title restored ("'+after.title+'")');
+    /* iOS fires afterprint at once and rebuilds the preview from the live page whenever paper size / scaling is changed: the document must still be there */
+    ok(after.printing&&after.root===1,'['+lang+'] right after `afterprint` the booklet is STILL mounted (iOS rebuilds its preview from the live page) ('+after.root+')');
     ok(!after.ov,'['+lang+'] dialog closed');
+    await pg.evaluate(()=>window.dispatchEvent(new Event('afterprint'))); await pg.waitForTimeout(900);
+    ok(await pg.evaluate(()=>document.body.classList.contains('printing')&&document.getElementById('printRoot').children.length===1),'['+lang+'] a repeated afterprint and 0.9 s of waiting still leave it mounted');
+    await pg.evaluate(()=>document.body.dispatchEvent(new Event('pointerdown',{bubbles:true}))); await pg.waitForTimeout(100);
+    const gone=await pg.evaluate(()=>({printing:document.body.classList.contains('printing'),root:document.getElementById('printRoot').children.length,title:document.title}));
+    ok(!gone.printing&&gone.root===0,'['+lang+'] the first touch after the print sheet is gone: print mode off and print root emptied');
+    ok(gone.title!=='Anatomy Week 1 Quiz','['+lang+'] page title restored ("'+gone.title+'")');
   };
   await flow(p,'ar');
   await ctx.close();

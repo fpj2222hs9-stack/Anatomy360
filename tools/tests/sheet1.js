@@ -79,7 +79,7 @@ function ok(c,m){ if(c){ pass++; } else { fail++; console.log('FAIL:',m); } }
   ok(rec.length===1&&rec[0].ids.length>=12&&rec[0].m.length===rec[0].ids.length*2&&/^[A-Z0-9]{6}$/.test(rec[0].c),'printed sheet saved: code, ids and option masks ('+JSON.stringify(rec[0]&&{c:rec[0].c,n:rec[0].ids.length,m:rec[0].m.length})+')');
 
   /* 5) a REAL PDF with "Background graphics" OFF: the sheet page must still carry its corner markers and be readable by the grader */
-  const info=await p.evaluate(()=>{ const ids=IM.bank.subs.anatomy.qids.slice(0,30); const d=IM.printDoc({sid:'anatomy',title:'Anatomy · Questions',ids,answers:'end',notes:true,name:'',sheet:'after'});
+  const info=await p.evaluate(()=>{ window.dispatchEvent(new Event('afterprint')); /* flush the clean-up handler IM.printNow left behind earlier in this test */ const ids=IM.bank.subs.anatomy.qids.slice(0,30); const d=IM.printDoc({sid:'anatomy',title:'Anatomy · Questions',ids,answers:'end',notes:true,name:'',sheet:'after'});
     let r=document.getElementById('printRoot'); if(!r){ r=document.createElement('div'); r.id='printRoot'; document.body.appendChild(r); } r.innerHTML=''; r.appendChild(d); document.body.classList.add('printing'); return {masks:d._sheet.masks,code:d._sheet.code}; });
   await p.emulateMedia({media:'print'});
   const pdf='/tmp/sheet1.pdf'; await p.pdf({path:pdf,format:'A4',printBackground:false,preferCSSPageSize:true});
@@ -96,6 +96,20 @@ function ok(c,m){ if(c){ pass++; } else { fail++; console.log('FAIL:',m); } }
   if(res.ok){ const filled=res.rows.filter(r=>r.status!=='blank').length; ok(filled===0,'a printed, unshaded sheet reads as all blank ('+filled+' non-blank of '+res.rows.length+')');
     ok(res.pxmm>5&&res.pxmm<7,'scale ≈ 160 dpi → '+res.pxmm.toFixed(2)+' px/mm'); ok(res.ringContrast>.15,'printed outlines are found under the grid (ring contrast '+res.ringContrast.toFixed(2)+')'); }
   ok(!/IMHOTEP\s+·\s+ANATOMY/.test(cp.execSync(`pdftotext -f ${sheetPage} -l ${sheetPage} ${pdf} -`).toString()),'sheet page has no running header (it would touch the corner markers)');
+  /* the sheet must land whole on ONE page whatever paper / zoom / margins the print dialog ends up with (a student's print came out ~130% and lost its right and bottom markers) */
+  for(const [fmt,sc,css] of [['A4',1,true],['Letter',1,false],['A5',1,false],['Legal',1,false],['A4',1.3,true],['Letter',1.3,false],['A4',0.8,false]]){
+    await p.evaluate(()=>{ window.dispatchEvent(new Event('afterprint')); const ids=IM.bank.subs.anatomy.qids.slice(0,30); const d=IM.printDoc({sid:'anatomy',title:'Anatomy · Questions',ids,answers:'end',notes:true,name:'',sheet:'after'});
+      let r=document.getElementById('printRoot'); if(!r){ r=document.createElement('div'); r.id='printRoot'; document.body.appendChild(r); } r.innerHTML=''; r.appendChild(d); document.body.classList.add('printing'); });
+    await p.emulateMedia({media:'print'});
+    const pf='/tmp/sheet1fit.pdf'; await p.pdf({path:pf,format:fmt,scale:sc,preferCSSPageSize:css,printBackground:false});
+    const tot=+(cp.execSync('pdfinfo '+pf).toString().match(/Pages:\s+(\d+)/)||[])[1]; let sp=0; for(let i=1;i<=tot;i++){ if(/Sheet \d+ of \d+/.test(cp.execSync(`pdftotext -f ${i} -l ${i} ${pf} -`).toString())){ sp=i; break; } }
+    fs.readdirSync('/tmp').filter(x=>x.startsWith('sheet1fitpg')).forEach(x=>fs.unlinkSync('/tmp/'+x)); cp.execSync(`pdftoppm -r 110 -gray -f ${sp} -l ${sp} ${pf} /tmp/sheet1fitpg`);
+    const ff=fs.readdirSync('/tmp').filter(x=>x.startsWith('sheet1fitpg')&&x.endsWith('.pgm')).sort().pop(), bb=fs.readFileSync('/tmp/'+ff);
+    const mm=/^P5\s+(\d+)\s+(\d+)\s+255\s/.exec(bb.slice(0,40).toString('latin1')); const WW=+mm[1], HH=+mm[2], gg=new Uint8Array(bb.slice(bb.length-WW*HH));
+    const rr=IM.omr.read({width:WW,height:HH,gray:gg},L,0);
+    ok(sp>0&&rr.ok,'sheet fits the page: '+fmt+' at '+Math.round(sc*100)+'% -> sheet on page '+sp+' of '+tot+', all 4 markers found (err='+(rr.err||'-')+')');
+    ok(rr.ok&&rr.rows.filter(r=>r.status!=='blank').length===0,'  ...and every row is read (no row lost off the page) at '+fmt+' '+Math.round(sc*100)+'%');
+  }
   /* shade known circles on the raster (pen-like and pencil-like) and read them back */
   if(res.ok){
     const want={}, g2=gray.slice(), R=2.2*res.pxmm;

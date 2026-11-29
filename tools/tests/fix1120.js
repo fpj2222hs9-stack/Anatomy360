@@ -7,7 +7,7 @@ const FIXED={ 'b05-006':'c','b05-009':'c','b05-046':'d','b05-084':'a,c','b07-031
 const OLD  ={ 'b05-006':'d','b05-009':'d','b05-046':'b','b05-084':'d','b07-031':'a','b14-014':'c','b10-046':'b','b10-077':'d','b12-075':'a','b04-046':'d','b08-024':'b','b09-055':'d','g2_hand-8':'b','g2_hand-31':'a','g3_fetmem-1':'c','g2_frontfore-8':'d' };
 const RVW=['b05-084','b04-046','b08-024','b09-055','g2_frontfore-8'];
 const GONE=['b01-076','b04-029','b05-039','b06-006','b10-005','b10-020','b10-065','b04-072','b11-027','g1_artic-21','g1_cvs-4','g2_cubital-7','g2_medulnar-78','g2_bpinj-3','g2_lymph-11','g3_fetmem-2','g3_fetmem-7','g2_axart-14','g2_medulnar-22'];
-const BEFORE={ 'b05-036':['a','b'],'b08-033':['d',null],'b08-034':['b',null],'b08-035':['d',null],'b08-036':['d',null],'b08-037':['d',null],'g2_back-10':['b','a'],'g2_axilla-1':['c',''],'g2_axilla-2':['b',''],'g2_hand-12':['c',''],'g2_cutan-3':['c',''],'g3_w2-9':['c',''],'g2_back-5':['e',''],'g2_hand-19':['b',''],'c1z-267':['b',''],'g2_axart-1':['a',''],'g2_cubital-14':['d',''],'g2_medulnar-39':['d',''],'g2_medulnar-28':['b','']};
+const BEFORE={ 'b05-036':['a','b'],'b08-033':['d',null],'b08-034':['b',null],'b08-035':['d',null],'b08-036':['d',null],'b08-037':['d',null],'g2_back-10':['b','a'],'g2_axilla-1':['c',''],'g2_axilla-2':['b',''],'g2_hand-12':['c',''],'g2_cutan-3':['c',''],'g3_w2-9':['c',''],'g2_back-5':['e',''],'g2_hand-19':['b',''],'c1z-267':['b',''],'g2_axart-1':['a',''],'g2_cubital-14':['d',''],'g2_medulnar-28':['b','']};
 
 async function mk(b,o){
   o=o||{}; const ctx=await b.newContext({viewport:o.vp||{width:1100,height:900},colorScheme:o.dark?'dark':'light'});
@@ -33,6 +33,7 @@ async function mk(b,o){
     Object.keys(FIXED).forEach(id=>{ const Q=q(id); r.fixed[id]={keys:Q.keys.join(','),bk:Q.bk,fix:Q.fix,review:Q.review,elig:Q.elig,fx:Q.fx.length,st:IM.statusOf(Q)}; });
     GONE.forEach(id=>{ const Q=q(id); r.gone[id]=Q?{gone:!!Q.gone,elig:Q.elig,inOrder:IM.bank.order.indexOf(id)>-1,inSec:IM.bank.subs[Q.sid].secs[Q.sec].qids.indexOf(id)>-1,why:!!Q.goneWhy}:null; });
     Object.keys(BEFORE).forEach(id=>{ const Q=q(id); r.before[id]={keys:Q.keys.join(','),bk:Q.bk||''}; });
+    { const Q=q('g2_medulnar-39'); r.mu39={keys:Q.keys.join(','),bk:Q.bk||'',fix:Q.fix,elig:Q.elig,fx:(Q.fx||'').length}; }
     r.h12={review:q('g2_hand-12').review,why:!!q('g2_hand-12').rvwhy,elig:q('g2_hand-12').elig,fix:q('g2_hand-12').fix};
     r.counts={bio:IM.bank.subs.biochemistry.qids.length,ana:IM.bank.subs.anatomy.qids.length,his:IM.bank.subs.histology.qids.length,total:IM.bank.order.length};
     r.canc=IM.bank.order.filter(id=>q(id).canc).length;
@@ -45,6 +46,8 @@ async function mk(b,o){
   ok(info.counts.his===1119,'histology untouched ('+info.counts.his+')');
   ok(info.canc===0,'no cancelled question is left in the site ('+info.canc+')');
   Object.keys(BEFORE).forEach(id=>{ const x=info.before[id],e=BEFORE[id]; ok(x.keys===e[0]&&(e[1]===null||x.bk===e[1]),id+' (already reviewed/added earlier) untouched: key '+x.keys+(x.bk?' printed '+x.bk:'')); });
+  /* 29 Nov: g2_medulnar-39 اتصحّح لـ a بطلب الدكتور (المطبوع d) */
+  ok(info.mu39&&info.mu39.keys==='a'&&info.mu39.bk==='d'&&info.mu39.fix&&info.mu39.elig&&info.mu39.fx>20,'g2_medulnar-39: key d -> a (29 Nov, owner request), counted, reason shown');
   ok(info.h12.review&&info.h12.why&&info.h12.elig&&!info.h12.fix,'g2_hand-12 keeps its printed key c and is marked under review with the reason');
 
   /* ---------- 2) الملاحظات تحت السؤال ---------- */
@@ -84,8 +87,8 @@ async function mk(b,o){
   const a=await mk(b,{created:Date.parse('2026-11-10'),wait:200,ls:{im_ans:{'b05-006':mkAns('b05-006','d',1)}}});
   await a.waitForSelector('.dlg-ann',{timeout:9000});
   const dlg=await a.evaluate(()=>{ const d=document.querySelector('.dlg-ann'); return {t:d.textContent.replace(/\s+/g,' '),btn:[...d.querySelectorAll('.dlg-f .btn')].map(x=>x.textContent.trim()),seen:!!IM.st.seen['ann-fix-1120'],toast:[...document.querySelectorAll('.toast')].some(t=>/اتصحّح مفتاح/.test(t.textContent))}; });
-  ok(/20 سؤال اتصحّح مفتاحه/.test(dlg.t)&&/19 سؤال اتشال/.test(dlg.t)&&/9 أسئلة قيد المراجعة/.test(dlg.t),'announcement shows the real numbers (20 corrected · 9 under review · 19 removed, after the 28 Nov update)');
-  ok(/12 كيمياء حيوية و7 تشريح و1 وظائف أعضاء/.test(dlg.t),'announcement splits corrected keys by subject (12 biochemistry + 7 anatomy + 1 physiology)');
+  ok(/21 سؤال اتصحّح مفتاحه/.test(dlg.t)&&/19 سؤال اتشال/.test(dlg.t)&&/9 أسئلة قيد المراجعة/.test(dlg.t),'announcement shows the real numbers (21 corrected · 9 under review · 19 removed, after the 28 Nov update)');
+  ok(/12 كيمياء حيوية و8 تشريح و1 وظائف أعضاء/.test(dlg.t),'announcement splits corrected keys by subject (12 biochemistry + 8 anatomy + 1 physiology)');
   ok(/1 منهم جاوبتهم قبل كده بالمفتاح القديم/.test(dlg.t),'announcement tells this student how many she answered with the old key');
   ok(dlg.btn[0]==='شوف الأسئلة المصححة'&&dlg.seen,'it has the "see corrected questions" button and is marked seen when shown');
   ok(!dlg.toast,'no duplicate "corrected key" toast next to the announcement');
@@ -99,12 +102,13 @@ async function mk(b,o){
   const nt=await mk(b,{created:Date.parse('2026-11-10'),seen:{'tour-v1':0},wait:200}); await nt.evaluate(()=>{ delete IM.st.seen['tour-v1']; }); await nt.waitForTimeout(3000);
   ok(await nt.evaluate(()=>!document.querySelector('.dlg-ann')),'while the first-time tour is not finished the announcement waits');
   await a.click('.bellbtn'); await a.waitForSelector('.nc .nc-l .nc-i',{timeout:4000});
-  const bell=await a.evaluate(()=>{ const its=[...[...document.querySelectorAll('.nc .nc-l')].pop().querySelectorAll('.nc-i')].filter(li=>!/اتغيّر حساب المؤشر/.test(li.textContent)).slice(0,3); return its.map(li=>{ const l=li.querySelector('.nc-a'); return {t:li.textContent.replace(/\s+/g,' '),href:l&&l.getAttribute('href'),lab:l&&l.textContent.trim()}; }); });
+  const bell=await a.evaluate(()=>{ const its=[...[...document.querySelectorAll('.nc .nc-l')].pop().querySelectorAll('.nc-i')].filter(li=>!/اتغيّر حساب المؤشر/.test(li.textContent)).slice(0,4); return its.map(li=>{ const l=li.querySelector('.nc-a'); return {t:li.textContent.replace(/\s+/g,' '),href:l&&l.getAttribute('href'),lab:l&&l.textContent.trim()}; }); });
   const top=await a.evaluate(()=>{ const li=[...document.querySelectorAll('.nc .nc-l')].pop().querySelector('.nc-i'); return li.textContent.replace(/\s+/g,' '); });
-  ok(/تحديثات جديدة للأسئلة/.test(top),'the newest bell entry is the 28 Nov update; the 22 Nov index/weekly change and the corrections batches follow');
-  ok(/تحديثات جديدة للأسئلة/.test(bell[0].t)&&/اتصحّح مفتاح 4 أسئلة/.test(bell[0].t)&&bell[0].href==='#/corrections'&&/شوف الأسئلة المصححة/.test(bell[0].lab),'the bell lists the 28 Nov update first (4 corrected, 3 under review, 1 added) with the "see corrected questions" link');
-  ok(/تصحيحات جديدة للأسئلة/.test(bell[1].t)&&/سؤالين/.test(bell[1].t)&&bell[1].href==='#/corrections','then the 21 Nov batch (2 corrected, 2 removed)');
-  ok(/تصحيحات ومراجعة جديدة/.test(bell[2].t)&&/14 سؤال/.test(bell[2].t)&&/17 سؤال/.test(bell[2].t)&&bell[2].href==='#/corrections','and the 20 Nov batch right after it with its own numbers (14 corrected / 17 removed: g2_hand-13 came back on 28 Nov)');
+  ok(/تصحيح جديد في الأسئلة/.test(top),'the newest bell entry is the 29 Nov correction; the 22 Nov index/weekly change and the corrections batches follow');
+  ok(/تصحيح جديد في الأسئلة/.test(bell[0].t)&&/اتصحّح مفتاح سؤال واحد \(1 تشريح\)/.test(bell[0].t)&&bell[0].href==='#/corrections','the bell lists the 29 Nov correction first (median nerve, 1 anatomy key)');
+  ok(/تحديثات جديدة للأسئلة/.test(bell[1].t)&&/اتصحّح مفتاح 4 أسئلة/.test(bell[1].t)&&bell[1].href==='#/corrections'&&/شوف الأسئلة المصححة/.test(bell[1].lab),'then the 28 Nov update (4 corrected, 3 under review, 1 added) with the "see corrected questions" link');
+  ok(/تصحيحات جديدة للأسئلة/.test(bell[2].t)&&/سؤالين/.test(bell[2].t)&&bell[2].href==='#/corrections','then the 21 Nov batch (2 corrected, 2 removed)');
+  ok(/تصحيحات ومراجعة جديدة/.test(bell[3].t)&&/14 سؤال/.test(bell[3].t)&&/17 سؤال/.test(bell[3].t)&&bell[3].href==='#/corrections','and the 20 Nov batch right after it with its own numbers (14 corrected / 17 removed: g2_hand-13 came back on 28 Nov)');
   await a.keyboard.press('Escape'); await a.waitForTimeout(250);
 
   /* ---------- 5) صفحة التصحيحات ---------- */
@@ -115,7 +119,7 @@ async function mk(b,o){
   ok(pg.items===IM_ALL(pg),'corrections page lists every corrected key (histology 11 + earlier 6 + 14 new = '+pg.items+')');
   ok(pg.stat===21&&pg.secs.length===2,'below the list: 1 under review + 20 removed, each with its reason ('+pg.stat+')');
   ok(pg.rv===7,'the 7 corrected-but-under-review questions carry a "قيد المراجعة" chip ('+pg.rv+')');
-  ok(pg.chips.length===3&&/المراجعة الأخيرة\s*20/.test(pg.chips[2]),'filter chips: all / answered with old key / last review (20)');
+  ok(pg.chips.length===3&&/المراجعة الأخيرة\s*21/.test(pg.chips[2]),'filter chips: all / answered with old key / last review (21)');
   ok(!pg.overflow,'no horizontal scroll on the corrections page');
   const gn=await a.evaluate(()=>{ const cards=[...document.querySelectorAll('.pp-i.static')].filter(c=>c.querySelector('.pp-opts'));
     const by=t=>cards.find(c=>c.textContent.includes(t)), o=c=>c?{n:c.querySelectorAll('.pp-opts li').length,key:[...c.querySelectorAll('.pp-opts li.key')].map(l=>l.querySelector('b').textContent),line:(c.querySelector('.pp-key')||{}).textContent||'',why:(c.querySelector('.pp-why')||{}).textContent||''}:null;
@@ -128,7 +132,7 @@ async function mk(b,o){
   ok(gn.ulnar&&gn.ulnar.n===4&&gn.ulnar.key.join()==='A'&&/مقطوع/.test(gn.ulnar.why),'g2_medulnar-22: 4 choices, printed key A highlighted, reason explains the cut option');
   ok(!gn.overflow,'no horizontal scroll with the choices listed');
   await a.click('.chips .tog:nth-child(3)'); await a.waitForTimeout(300);
-  ok(await a.evaluate(()=>document.querySelectorAll('.pp-i:not(.static)').length===20),'"last review" filter shows exactly the 20 new corrections');
+  ok(await a.evaluate(()=>document.querySelectorAll('.pp-i:not(.static)').length===21),'"last review" filter shows exactly the 21 new corrections');
   await a.click('.chips .tog:nth-child(2)'); await a.waitForTimeout(300);
   const hit=await a.evaluate(()=>({n:document.querySelectorAll('.pp-i:not(.static)').length,extra:document.querySelectorAll('.pp-sec').length}));
   ok(hit.n===1&&hit.extra===0,'"answered with old key" filter shows only that question and hides the lists below');

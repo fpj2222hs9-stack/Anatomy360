@@ -47,7 +47,7 @@ var UPDATES=[
 IM.UPDATES=UPDATES;
 
 /* ---------- مراجعة 20 نوفمبر: أرقامها من js/fixes.js + إشعار على الشاشة مرة واحدة + مدخل في الجرس ---------- */
-var FX_ON='2026-11-20', FX_ON2='2026-11-21', FX_ON3='2026-11-28', FX_ANN='ann-fix-1120', FX_SINCE='2026-11-22';      /* اللي اتسجّل جديد من FX_SINCE ورا ماشافش المفاتيح القديمة أصلًا فمش بنقوله */
+var FX_ON='2026-11-20', FX_ON2='2026-11-21', FX_ON3='2026-11-28', FX_ON4='2026-11-29', FX_ANN='ann-fix-1120', FX_SINCE='2026-11-22';      /* اللي اتسجّل جديد من FX_SINCE ورا ماشافش المفاتيح القديمة أصلًا فمش بنقوله */
 /* بنحسب من js/fixes.js: من غير `only` = كل التصحيحات من مراجعة 20 نوفمبر ورا (الإشعار على الشاشة)، ومع `only` = دفعة يوم واحد (مدخل الجرس) */
 function fixStats(only){
   var f=IM.FIXES||{}, g=IM.GONE||{}, r=IM.REVIEW||{}, o={fix:0,bio:0,ana:0,his:0,phy:0,rv:0,gone:0,add:0,ctx:0};
@@ -63,7 +63,7 @@ function cnt(n){ return n===1?'سؤال واحد':n===2?'سؤالين':(n>=3&&n<
 function split(st){ var a=[]; if(st.bio) a.push(st.bio+' كيمياء حيوية'); if(st.ana) a.push(st.ana+' تشريح'); if(st.his) a.push(st.his+' أنسجة'); if(st.phy) a.push(st.phy+' وظائف أعضاء'); return a.join(' و'); }
 IM.fixStats=fixStats; IM.FIX_LAST=FX_ON;      /* «المراجعة الأخيرة» في صفحة التصحيحات = من FX_ON ورا */
 (function(){
-  [[FX_ON,'fix-1120','تصحيحات ومراجعة جديدة للأسئلة'],[FX_ON2,'fix-1121','تصحيحات جديدة للأسئلة'],[FX_ON3,'fix-1128','تحديثات جديدة للأسئلة']].forEach(function(b){
+  [[FX_ON,'fix-1120','تصحيحات ومراجعة جديدة للأسئلة'],[FX_ON2,'fix-1121','تصحيحات جديدة للأسئلة'],[FX_ON3,'fix-1128','تحديثات جديدة للأسئلة'],[FX_ON4,'fix-1129','تصحيح جديد في الأسئلة']].forEach(function(b){
     var st=fixStats(b[0]); if(!st.fix&&!st.gone&&!st.add&&!st.ctx&&!st.rv) return;
     var t=[]; if(st.fix) t.push('اتصحّح مفتاح '+cnt(st.fix)+' ('+split(st)+')'); if(st.gone) t.push('اتشال '+cnt(st.gone)+' ملغي أو معيب'); if(st.rv) t.push('وبقى '+cnt(st.rv)+' قيد المراجعة مع الدكتور'); if(st.add) t.push('واتضاف '+cnt(st.add)+' من الموقع'); if(st.ctx) t.push('واتوضّحت حالة أو نص '+cnt(st.ctx));
     UPDATES.unshift({id:b[1],date:b[0],icon:'scale',title:b[2],text:t.join('، ')+'. تفاصيل كل سؤال في صفحة التصحيحات.',link:{label:'شوف الأسئلة المصححة',hash:'#/corrections'}});

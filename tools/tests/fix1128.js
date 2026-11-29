@@ -81,6 +81,12 @@ async function mk(b,o){
     Object.keys(T).forEach(k=>{ const e=IM.tr(T[k]); out[k]={ar:AR.test(e),t:e.slice(0,90)}; });
     out.notes=['g2_hand-13','g2_axart-s1','g1_lymph-2'].map(id=>IM.noteFor(IM.bank.q[id],'d').map(e=>IM.tr(e.textContent)).join(' | ')).some(t=>AR.test(t));
     return out; });
+  /* 29 Nov: g2_medulnar-39 → key a (owner request), bell entry + reason translated */
+  const mu=await p.evaluate(()=>{ const Q=IM.bank.q['g2_medulnar-39']; const u=IM.UPDATES.find(x=>x.id==='fix-1129'); return {keys:Q.keys.join(','),bk:Q.bk,fix:Q.fix,elig:Q.elig,u:!!u,fs:IM.fixStats?IM.fixStats('2026-11-29'):null}; });
+  ok(mu.keys==='a'&&mu.bk==='d'&&mu.fix&&mu.elig,'g2_medulnar-39: key is now a (printed d), counted');
+  ok(mu.u,'a bell update (fix-1129) exists for the 29 Nov correction');
+  const mt=await en.evaluate(()=>{ const AR=/[\u0600-\u06FF]/, u=IM.UPDATES.find(x=>x.id==='fix-1129'); const T={title:u.title,text:u.text,fx:IM.FIXES['g2_medulnar-39'].fx}; const o={}; Object.keys(T).forEach(k=>{ const e=IM.tr(T[k]); o[k]={ar:AR.test(e),t:e.slice(0,90)}; }); return o; });
+  Object.keys(mt).forEach(k=>ok(!mt[k].ar,'English: 29 Nov '+k+' is fully translated -> '+mt[k].t));
   Object.keys(tr).filter(k=>k!=='notes').forEach(k=>ok(!tr[k].ar,'English: '+k+' is fully translated -> '+tr[k].t));
   ok(tr.notes===false,'English: the notes under the new/changed questions have no Arabic left');
   ok(errs.length===0,'no page errors'+(errs.length?': '+errs.slice(0,3).join(' || '):''));
