@@ -8,8 +8,8 @@ var current=null;
 IM.route=function(){
   var hash=location.hash||'#/', parts=hash.replace(/^#\/?/,'').split('/').filter(Boolean).map(decodeURIComponent);
   var name=parts[0]||'home', params=parts.slice(1);
-  var map={home:'home',train:'workshop',run:'session',result:'result',library:'library',scales:'scales',papyrus:'papyrus',corrections:'corrections',audit:'audit',mixed:'mixed',about:'about',cartouche:'cartouche',honor:'honor',grade:'grade'};
-  var navOf={home:'home',train:'train',run:'train',result:'train',library:'library',scales:'scales',papyrus:'papyrus',corrections:'home',audit:'scales',mixed:'train',about:'none',cartouche:'home',honor:'home',grade:'none'};
+  var map={home:'home',train:'workshop',run:'session',result:'result',library:'library',scales:'scales',papyrus:'papyrus',corrections:'corrections',audit:'audit',mixed:'mixed',about:'about',cartouche:'cartouche',honor:'honor',grade:'grade',search:'search'};
+  var navOf={home:'home',train:'train',run:'train',result:'train',library:'library',scales:'scales',papyrus:'papyrus',corrections:'home',audit:'scales',mixed:'train',about:'none',cartouche:'home',honor:'home',grade:'none',search:'none'};
   var key=map[name]||'home';
   if(current&&current.destroy){ try{ current.destroy(); }catch(e){} }
   current=null;
@@ -21,7 +21,7 @@ IM.route=function(){
   window.scrollTo(0,0);
   document.title=(IM.titles[key]||'إمحتب')+' — إمحتب';
 };
-IM.titles={grade:'تصحيح بالتصوير',home:'الرئيسية',workshop:'ورشة الألواح',session:'اللفافة',result:'نتيجة اللفافة',library:'المكتبة',scales:'ميزان الأداء',papyrus:'البردية',corrections:'تصحيحات المفاتيح',audit:'فحص الداتا',mixed:'اللفافة الشاملة',about:'عن إمحتب',cartouche:'خرطوشتي',honor:'لوحة الشرف'};
+IM.titles={search:'بحث عن سؤال',grade:'تصحيح بالتصوير',home:'الرئيسية',workshop:'ورشة الألواح',session:'اللفافة',result:'نتيجة اللفافة',library:'المكتبة',scales:'ميزان الأداء',papyrus:'البردية',corrections:'تصحيحات المفاتيح',audit:'فحص الداتا',mixed:'اللفافة الشاملة',about:'عن إمحتب',cartouche:'خرطوشتي',honor:'لوحة الشرف'};
 
 function fail(e){
   IM.splash(false);

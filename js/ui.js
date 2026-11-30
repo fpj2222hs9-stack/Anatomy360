@@ -112,6 +112,7 @@ function openDrawer(opener){
       h('button.iconbtn.dr-x',{type:'button','aria-label':'إغلاق القائمة',onclick:function(){ close(); }},icon('cross',20))),
     h('nav',{'aria-label':'القائمة'},
       item('home','الرئيسية',function(){ IM.go('#/'); }),
+      item('search','بحث عن سؤال',function(){ IM.go('#/search'); }),
       item('sliders','الإعدادات',function(){ IM.settingsDialog(); }),
       item('camera','تصحيح ورقة إجابات',function(){ IM.go('#/grade'); }),
       item('info','عن إمحتب',function(){ IM.go('#/about'); })),

@@ -30,11 +30,13 @@ const leftover=p=>p.evaluate(()=>{ const out=[]; const tw=document.createTreeWal
   ok(await p.evaluate(()=>location.hash===''||location.hash==='#/'),'logo no longer navigates');
   await p.keyboard.press('Escape'); await p.waitForTimeout(400);
   ok(await p.evaluate(()=>!document.getElementById('menuDrawer')&&document.activeElement===document.querySelector('button.brand-l')),'Esc closes and returns focus');
-  await p.click('button.brand-l'); await p.waitForTimeout(300); await p.click('.dr-i:nth-of-type(3)'); await p.waitForTimeout(500);
-  ok(await p.evaluate(()=>location.hash==='#/grade'),'Grade-a-sheet item goes to #/grade');
   await p.click('button.brand-l'); await p.waitForTimeout(300); await p.click('.dr-i:nth-of-type(4)'); await p.waitForTimeout(500);
+  ok(await p.evaluate(()=>location.hash==='#/grade'),'Grade-a-sheet item goes to #/grade');
+  await p.click('button.brand-l'); await p.waitForTimeout(300); await p.click('.dr-i:nth-of-type(5)'); await p.waitForTimeout(500);
   ok(await p.evaluate(()=>location.hash==='#/about'),'About item goes to #/about');
   await p.click('button.brand-l'); await p.waitForTimeout(300); await p.click('.dr-i:nth-of-type(2)'); await p.waitForTimeout(500);
+  ok(await p.evaluate(()=>location.hash==='#/search'),'Search item goes to #/search');
+  await p.click('button.brand-l'); await p.waitForTimeout(300); await p.click('.dr-i:nth-of-type(3)'); await p.waitForTimeout(500);
   ok(await p.evaluate(()=>!!document.querySelector('.dlg')&&!document.getElementById('menuDrawer')),'Settings item opens settings');
   await p.keyboard.press('Escape'); await p.waitForTimeout(200);
   /* switch to English */

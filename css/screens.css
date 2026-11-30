@@ -361,3 +361,25 @@ table.kbd kbd{display:inline-block;padding:3px 8px;border:1px solid var(--line-2
 .pp-opts li.key b{color:var(--ok)}
 .pp-opts li em{flex:none;font-style:normal;font-size:.72rem;color:var(--ok);border:1px solid currentColor;border-radius:99px;padding:0 7px;line-height:1.5;align-self:center}
 .pp-key{margin:0;padding:2px 14px 4px;font-size:.8rem;color:var(--muted)}
+
+/* ---------- search page (#/search) ---------- */
+.sr{display:flex;flex-direction:column;gap:14px}
+.sr-box{position:relative;display:flex;align-items:center;max-width:640px}
+.sr-in{padding-inline-start:52px;padding-inline-end:52px;min-height:52px;font-size:1rem}
+.sr-ic{position:absolute;inset-inline-start:14px;display:grid;place-items:center;color:var(--muted);pointer-events:none}
+.sr-x{position:absolute;inset-inline-end:8px}
+.sr-in::-webkit-search-cancel-button,.sr-in::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}      /* زرار المسح بتاعنا بس، من غير X المتصفح المكرر */
+.sr-chips{margin-top:2px}
+.sr-n{margin:0 2px;font-size:.84rem;min-height:1.2em}
+.sr-list{margin-top:2px}
+.sr-hl{background:var(--gold-soft);color:var(--gold-ink);border-radius:4px;padding:0 2px}
+.sr-tags{flex:none;display:inline-flex;gap:6px}
+.sr-gone .pp-q{opacity:.8}
+.sr-gs{margin:12px 14px 6px}
+.sr-acts{display:flex;flex-wrap:wrap;gap:10px;padding:12px 0 0}
+.sr-code .mono{font-size:.78rem}
+.sr-hint{display:flex;flex-direction:column;gap:10px;max-width:640px}
+.sr-hint h2{margin:0}
+.sr-hint p{margin:0}
+.sr-ex{align-items:center}
+@media (max-width:640px){ .sr-tags{display:none} }

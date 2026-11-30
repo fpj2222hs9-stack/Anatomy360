@@ -53,7 +53,7 @@ async function mk(b,o){
   ok(r['g2_frontfore-8'].keys==='c'&&r['g2_frontfore-8'].bk==='d','g2_frontfore-8 keeps the 21 Nov correction (c)');
   ok(r['g2_radfore-1'].keys==='c'&&r['g2_radfore-1'].fix&&r['g2_radfore-1'].review&&r['g2_radfore-1'].bk!=='c'&&/ISK 101/.test(r.noteRF),'g2_radfore-1: key c, under review, note cites ISK 101 -> '+JSON.stringify([r['g2_radfore-1'].keys,r['g2_radfore-1'].bk,r['g2_radfore-1'].review]));
   ok(r['g2_radioulnar-10'].keys==='a,d'&&r['g2_radioulnar-10'].fix&&r['g2_radioulnar-10'].review&&/ISK 101/.test(r.noteRU),'g2_radioulnar-10: keys a,d, under review, note cites ISK 101 -> '+JSON.stringify([r['g2_radioulnar-10'].keys,r['g2_radioulnar-10'].bk,r['g2_radioulnar-10'].review]));
-  ok(r.counts.ana===844-10+1&&r.counts.bio===998-9&&r.counts.his===1119,'counts: anatomy '+r.counts.ana+' (hand-13 back, 1 added), biochemistry '+r.counts.bio+', histology '+r.counts.his);
+  ok(r.counts.ana===844-11+1&&r.counts.bio===998-9&&r.counts.his===1119,'counts: anatomy '+r.counts.ana+' (hand-13 back, 1 added, g3_w1-7 removed 29 Nov), biochemistry '+r.counts.bio+', histology '+r.counts.his);
   ok(r.upd.length===1&&/اتصحّح مفتاح 4 أسئلة \(3 تشريح و1 وظائف أعضاء\)/.test(r.upd[0])&&/وبقى 3 أسئلة قيد المراجعة/.test(r.upd[0])&&/قيد المراجعة/.test(r.upd[0])&&/واتضاف سؤال واحد/.test(r.upd[0])&&/واتوضّحت حالة أو نص 5 أسئلة/.test(r.upd[0]),'the bell has a 28 Nov entry: '+(r.upd[0]||'').slice(0,120));
   ok(r.st.fix===4&&r.st.phy===1&&r.st.ana===3&&r.st.add===1&&r.st.ctx===5&&r.st.rv===3&&r.st.gone===0,'fixStats for 28 Nov: '+JSON.stringify(r.st));
   ok(r.corr.indexOf('g2_hand-13')>-1&&r.corr.indexOf('ph2m-076')>-1,'both corrected questions are listed on the corrections page');
@@ -82,10 +82,32 @@ async function mk(b,o){
     out.notes=['g2_hand-13','g2_axart-s1','g1_lymph-2'].map(id=>IM.noteFor(IM.bank.q[id],'d').map(e=>IM.tr(e.textContent)).join(' | ')).some(t=>AR.test(t));
     return out; });
   /* 29 Nov: g2_medulnar-39 → key a (owner request), bell entry + reason translated */
-  const mu=await p.evaluate(()=>{ const Q=IM.bank.q['g2_medulnar-39']; const u=IM.UPDATES.find(x=>x.id==='fix-1129'); return {keys:Q.keys.join(','),bk:Q.bk,fix:Q.fix,elig:Q.elig,u:!!u,fs:IM.fixStats?IM.fixStats('2026-11-29'):null}; });
+  const mu=await p.evaluate(()=>{ const Q=IM.bank.q['g2_medulnar-39']; const u=IM.UPDATES.find(x=>x.id==='fix-1129-9'); return {keys:Q.keys.join(','),bk:Q.bk,fix:Q.fix,elig:Q.elig,u:!!u,fs:IM.fixStats?IM.fixStats('2026-11-29'):null}; });
   ok(mu.keys==='a'&&mu.bk==='d'&&mu.fix&&mu.elig,'g2_medulnar-39: key is now a (printed d), counted');
-  ok(mu.u,'a bell update (fix-1129) exists for the 29 Nov correction');
-  const mt=await en.evaluate(()=>{ const AR=/[\u0600-\u06FF]/, u=IM.UPDATES.find(x=>x.id==='fix-1129'); const T={title:u.title,text:u.text,fx:IM.FIXES['g2_medulnar-39'].fx}; const o={}; Object.keys(T).forEach(k=>{ const e=IM.tr(T[k]); o[k]={ar:AR.test(e),t:e.slice(0,90)}; }); return o; });
+  ok(mu.u,'a bell update (fix-1129-9: new id after the batch grew, so v35 users get a fresh badge) exists for the 29 Nov update');
+  ok(await p.evaluate(()=>!IM.UPDATES.some(x=>x.id==='fix-1129')),'the old v35 bell id (fix-1129) is gone');
+  const mt=await en.evaluate(()=>{ const AR=/[\u0600-\u06FF]/, u=IM.UPDATES.find(x=>x.id==='fix-1129-9'); const T={title:u.title,text:u.text,fx:IM.FIXES['g2_medulnar-39'].fx}; const o={}; Object.keys(T).forEach(k=>{ const e=IM.tr(T[k]); o[k]={ar:AR.test(e),t:e.slice(0,90)}; }); return o; });
+  /* 29 Nov (v36): embryology Q7 removed, back-3 / radulnart-14 accept two keys, 2 questions flagged, 1 case context */
+  const n9=await p.evaluate(()=>{ const q=IM.bank.q, g=id=>q[id]; const fs=IM.fixStats('2026-11-29');
+    return {w7:{gone:g('g3_w1-7').gone,keys:g('g3_w1-7').keys.join(','),why:g('g3_w1-7').goneWhy||''},
+      w6:{keys:g('g3_w1-6').keys.join(','),gone:!!g('g3_w1-6').gone,stem:g('g3_w1-6').stem},
+      back:{keys:g('g2_back-3').keys.join(','),bk:g('g2_back-3').bk,rv:!!g('g2_back-3').review,fix:g('g2_back-3').fix,elig:g('g2_back-3').elig},
+      rad:{keys:g('g2_radulnart-14').keys.join(','),bk:g('g2_radulnart-14').bk,rv:!!g('g2_radulnart-14').review,fix:g('g2_radulnart-14').fix,elig:g('g2_radulnart-14').elig},
+      lip:{keys:g('c1z-244').keys.join(','),rv:!!g('c1z-244').review,why:g('c1z-244').rvwhy||'',fix:!!g('c1z-244').fix},
+      fcu:{keys:g('g2_frontfore-9').keys.join(','),rv:!!g('g2_frontfore-9').review,why:g('g2_frontfore-9').rvwhy||'',fix:!!g('g2_frontfore-9').fix},
+      mast:{stem:g('c3d-050').stem.slice(0,140),fx:g('c3d-050').fx||'',keys:g('c3d-050').keys.join(',')},
+      fs:fs}; });
+  ok(n9.w7.gone&&n9.w7.keys===''&&/نسخة مكررة من سؤال 6/.test(n9.w7.why),'g3_w1-7 (embryology Q7): removed from the site, reason says it duplicates Q6');
+  ok(!n9.w6.gone&&n9.w6.keys==='d'&&/^6- Phase II of fertilization is|Phase II of fertilization is/.test(n9.w6.stem),'g3_w1-6 untouched: Phase II, key d (zona pellucida)');
+  ok(n9.back.keys==='b,c'&&n9.back.bk==='c'&&n9.back.rv&&n9.back.fix&&n9.back.elig,'g2_back-3: levator scapulae (b) and rhomboids (c) both accepted, flagged under review');
+  ok(n9.rad.keys==='a,c'&&n9.rad.bk==='c'&&n9.rad.rv&&n9.rad.fix&&n9.rad.elig,'g2_radulnart-14: a and c both accepted, flagged under review');
+  ok(n9.lip.keys==='c'&&n9.lip.rv&&!n9.lip.fix&&/ISK 101 ص23/.test(n9.lip.why),'c1z-244: key stays c, flagged under review with the book page');
+  ok(n9.fcu.keys==='a'&&n9.fcu.rv&&!n9.fcu.fix&&/ISK 101 ص197/.test(n9.fcu.why)&&/1st metacarpal/.test(n9.fcu.why),'g2_frontfore-9 (FCU): key stays a, flagged under review with the ISK vs Galal-table conflict');
+  ok(/^\(Case of the previous questions: A skin biopsy from an individual suffering from severe itching/.test(n9.mast.stem)&&/UMC/.test(n9.mast.fx),'c3d-050: the skin-biopsy case is shown before the question, with a note');
+  ok(n9.fs.fix===3&&n9.fs.ana===3&&n9.fs.gone===1&&n9.fs.rv===4&&n9.fs.ctx===1&&n9.fs.add===0,'29 Nov batch numbers: 3 corrected (anatomy) · 1 removed · 4 under review · 1 case clarified ('+JSON.stringify(n9.fs)+')');
+  const n9e=await en.evaluate(()=>{ const AR=/[؀-ۿ]/, o={}; const T={back:IM.FIXES['g2_back-3'].fx,rad:IM.FIXES['g2_radulnart-14'].fx,lip:IM.REVIEW['c1z-244'].why,fcu:IM.REVIEW['g2_frontfore-9'].why,w7:IM.GONE['g3_w1-7'].why,mast:IM.STEMX['c3d-050'].fx};
+    Object.keys(T).forEach(k=>{ const e=IM.tr(T[k]); o[k]={ar:AR.test(e),t:e.slice(0,80)}; }); return o; });
+  Object.keys(n9e).forEach(k=>ok(!n9e[k].ar,'English: 29 Nov '+k+' reason/note is fully translated -> '+n9e[k].t));
   Object.keys(mt).forEach(k=>ok(!mt[k].ar,'English: 29 Nov '+k+' is fully translated -> '+mt[k].t));
   Object.keys(tr).filter(k=>k!=='notes').forEach(k=>ok(!tr[k].ar,'English: '+k+' is fully translated -> '+tr[k].t));
   ok(tr.notes===false,'English: the notes under the new/changed questions have no Arabic left');
