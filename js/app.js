@@ -86,3 +86,23 @@ IM.registerSW=function(){
   return navigator.serviceWorker.register('sw.js');
 };
 })();
+
+/* تحديث الأجهزة: كل ما الموقع يفتح أو يرجع للواجهة بنسأل المتصفح عن sw.js جديد، ولما نسخة جديدة تستلم بنعمل إعادة تحميل واحدة بس، وبرا الامتحان والجولة والنوافذ */
+(function(){
+  if(!('serviceWorker' in navigator)) return;
+  var had=!!navigator.serviceWorker.controller, reloaded=false;
+  function chk(){ try{ navigator.serviceWorker.getRegistration().then(function(r){ if(r) r.update().catch(function(){}); }).catch(function(){}); }catch(e){} }
+  function safe(){
+    var top=String(location.hash||'').replace(/^#\/?/,'').split('/')[0]; if(top==='run'||top==='result') return false;
+    if(document.querySelector('.ov,.tour-root')) return false;
+    var g=document.getElementById('gate'); return !(g&&!g.hidden);
+  }
+  navigator.serviceWorker.addEventListener('controllerchange',function(){
+    if(!had){ had=true; return; }
+    if(reloaded) return;
+    function go(){ if(!reloaded&&safe()){ reloaded=true; location.reload(); } }
+    go(); var iv=setInterval(function(){ if(reloaded) clearInterval(iv); else go(); },4000);
+  });
+  window.addEventListener('load',chk);
+  document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='visible') chk(); });
+})();
