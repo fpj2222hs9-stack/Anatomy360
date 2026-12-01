@@ -10,7 +10,7 @@ function ok(c,m){ if(c){ pass++; } else { fail++; bad.push(m); console.log('FAIL
   const names=fs.readdirSync(phDir).filter(f=>f.startsWith('normal_k4')&&f.endsWith('.json')).sort();
   const meta=JSON.parse(fs.readFileSync(phDir+'/'+names[0],'utf8')), jpg=phDir+'/'+names[0].replace('.json','.jpg');
   const b=await chromium.launch(), ctx=await b.newContext({viewport:{width:420,height:900}}), pg=await ctx.newPage();
-  await ctx.addInitScript((L2)=>{ try{ localStorage.setItem('im_lang',L2); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1})); localStorage.setItem('im_user',JSON.stringify({name:'محمد سيف',v:1})); }catch(e){} },LANG);
+  await ctx.addInitScript((L2)=>{ try{ localStorage.setItem('im_lang',L2); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1})); localStorage.setItem('im_user',JSON.stringify({name:'محمد سيف',v:1})); }catch(e){} },LANG);
   const errs=[]; pg.on('pageerror',e=>errs.push(String(e)));
   await pg.goto(URL,{waitUntil:'load'}); await pg.waitForFunction(()=>window.IM&&IM.bank&&IM.screens&&IM.screens.grade,{timeout:30000});
   /* empty state */

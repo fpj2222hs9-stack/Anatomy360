@@ -32,6 +32,10 @@
 .secs .tog.on{background:var(--p);color:var(--on-solid);border-color:var(--p)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .tog-n{margin-inline-start:6px;opacity:.7;font-size:.72rem}
+.sx-subj{margin-top:10px}
+.sx-subj .tog{background:var(--surface);min-height:36px;font-size:.8rem}
+.sx-subj .tog.on{background:var(--gold-soft);color:var(--gold-ink);border-color:var(--gold)}
+.sx-subj .tog[class*="sub-"].on{background:var(--p);color:var(--on-solid);border-color:var(--p)}
 .ws-h{font-size:.8rem;margin-top:8px}
 .sw-f{cursor:pointer;padding-block:10px}
 .sw-l{display:block;font-weight:600;font-size:.92rem}

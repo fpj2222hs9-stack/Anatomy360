@@ -177,6 +177,8 @@ html.calm .bellbtn.has svg,html.calm .nc{animation:none !important;transition:no
 .ann-ul{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-direction:column;gap:8px;text-align:start;width:100%;max-width:46ch}
 .ann-ul li{display:flex;align-items:flex-start;gap:9px;color:var(--ink-2);font-size:.92rem;line-height:1.7}
 .ann-ul li svg{flex:none;margin-top:5px;color:var(--ok)}
+.ann-ul li.ann-new{padding:8px 10px;border:1px solid var(--gold);background:var(--gold-soft);border-radius:var(--r-s,10px);color:var(--ink)}
+.ann-ul li.ann-new svg{color:var(--gold-ink)}
 .ann-f{width:100%;max-width:46ch;display:flex;flex-direction:column;gap:6px;text-align:start;margin-top:4px}
 .ann-f .label{margin:0}
 .ann-hint{margin:0;font-size:.82rem}

@@ -7,7 +7,7 @@ async function mk(b,o){
   o=o||{}; const ctx=await b.newContext({viewport:o.vp||{width:1100,height:900}});
   await ctx.addInitScript((o)=>{ try{ localStorage.setItem('im_lang',o.lang||'ar');
     if(sessionStorage.getItem('__s')) return; sessionStorage.setItem('__s','1');
-    localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1}));
+    localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1}));
     localStorage.setItem('im_user',JSON.stringify({name:'طالب',v:1,created:Date.now()-864e5*30}));
   }catch(e){} },o);
   const p=await ctx.newPage(); p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/ERR_TUNNEL|ERR_NAME_NOT_RESOLVED|ERR_INTERNET|Failed to load resource/.test(m.text())) errs.push('console: '+m.text()); });

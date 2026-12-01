@@ -86,7 +86,7 @@ IM.screens.scales=function(view){
 
 /* ---------- key corrections ---------- */
 IM.screens.corrections=function(view){
-  var all=IM.corrections(), only='all', wrap=h('div.sx'); view.appendChild(wrap);
+  var all=IM.corrections(), only='all', subj='all', wrap=h('div.sx'); view.appendChild(wrap);
   var pend=all.filter(function(c){return c.hit}).length, last=IM.FIX_LAST||'', fresh=all.filter(function(c){return (c.q.late||'')>=last}).length;
   function render(){
     IM.clear(wrap);
@@ -94,8 +94,13 @@ IM.screens.corrections=function(view){
     if(!all.length){ wrap.appendChild(IM.empty('مفيش تصحيحات','كل المفاتيح زي ما هي في الملزمة.',h('a.btn',{href:'#/'},'الرئيسية'))); return; }
     var chips=h('div.chips'); [['all','الكل',all.length],['hit','جاوبتها بالمفتاح القديم',pend],['new','المراجعة الأخيرة',fresh]].forEach(function(x){ chips.appendChild(h('button.tog'+(only===x[0]?'.on':''),{type:'button','aria-pressed':String(only===x[0]),onclick:function(){ only=x[0]; render(); }},x[1],h('span.mono.tog-n',{text:x[2]}))); });
     wrap.appendChild(chips);
-    var list=h('div.pp-list'); wrap.appendChild(list);
-    all.filter(function(c){ return only==='all'||(only==='hit'?c.hit:(c.q.late||'')>=last); }).forEach(function(c){
+    /* فلتر بالمادة: بيشمل القايمة وقسمي «قيد المراجعة» و«اتشالت»، والرقم جنب كل مادة = كل اللي في الصفحة ليها */
+    function nIn(sid){ var n=0; all.forEach(function(c){ if(sid==='all'||c.q.sid===sid) n++; }); [IM.REVIEW,IM.GONE].forEach(function(M){ Object.keys(M||{}).forEach(function(id){ var Q=IM.bank.q[id]; if(Q&&(sid==='all'||Q.sid===sid)) n++; }); }); return n; }
+    var sch=h('div.chips.sx-subj',{role:'group'});
+    [{id:'all',ar:'كل المواد',cls:''}].concat(IM.subjects.filter(function(s){return s.ready}).map(function(s){ return {id:s.id,ar:s.ar,cls:IM.subClass(s.id)}; })).forEach(function(s){ var on=subj===s.id; sch.appendChild(h('button.tog'+(s.cls?'.'+s.cls:'')+(on?'.on':''),{type:'button','aria-pressed':String(on),onclick:function(){ subj=s.id; render(); }},s.ar,h('span.mono.tog-n',{text:nIn(s.id)}))); });
+    wrap.appendChild(sch);
+    var shownExtra=0, list=h('div.pp-list'); wrap.appendChild(list);
+    all.filter(function(c){ return (subj==='all'||c.q.sid===subj)&&(only==='all'||(only==='hit'?c.hit:(c.q.late||'')>=last)); }).forEach(function(c){
       var Q=c.q, open=false, body=null, sec=IM.bank.subs[Q.sid].secs[Q.sec];
       var el=h('div.pp-i.'+IM.subClass(Q.sid));
       var hd=h('div.pp-h',{role:'button',tabindex:0,'aria-expanded':'false',onclick:tg,onkeydown:function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); tg(); } }},h('span.dot'),h('span.pp-q',{dir:'ltr',lang:'en',text:Q.stem}),
@@ -107,7 +112,7 @@ IM.screens.corrections=function(view){
     });
     if(only!=='hit'){
       function extra(title,sub,ids,why,opts){
-        var qs=ids.map(function(id){ return IM.bank.q[id]; }).filter(Boolean); if(!qs.length) return;
+        var qs=ids.map(function(id){ return IM.bank.q[id]; }).filter(function(Q){ return Q&&(subj==='all'||Q.sid===subj); }); if(!qs.length) return; shownExtra++;
         wrap.appendChild(h('h2.pp-sec',{},title,h('small',{text:'('+qs.length+') '+sub})));
         var l2=h('div.pp-list'); wrap.appendChild(l2);
         qs.forEach(function(Q){
@@ -127,6 +132,7 @@ IM.screens.corrections=function(view){
       extra('قيد المراجعة','مفتاحها المطبوع زي ما هو',Object.keys(IM.REVIEW||{}),function(Q){ return Q.rvwhy||'قيد المراجعة مع الدكتور.'; });
       extra('أسئلة اتشالت من الموقع','ملغية أو اختياراتها غلط، مع اختياراتها ومفتاحها المطبوع وسبب الإزالة',Object.keys(IM.GONE||{}),function(Q){ return Q.goneWhy||'اتشال بعد المراجعة.'; },true);
     }
+    if(subj!=='all'&&!list.children.length&&!shownExtra) wrap.appendChild(IM.empty('مفيش أسئلة في المادة دي','جرّب مادة تانية أو «كل المواد».'));
     IM.markNoticesSeen();
   }
   render();

@@ -6,7 +6,7 @@ async function mk(b,o){
   o=o||{}; const ctx=await b.newContext({viewport:o.vp||{width:1100,height:900},colorScheme:o.dark?'dark':'light'});
   await ctx.addInitScript((o)=>{ try{
     if(sessionStorage.getItem('__i_init')) return; sessionStorage.setItem('__i_init','1');
-    localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1}));
+    localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1}));
     if(!o.newUser) localStorage.setItem('im_user',JSON.stringify({name:'Student',v:1,created:Date.now()-864e5*30}));
     if(o.lang) localStorage.setItem('im_lang',o.lang);
   }catch(e){} },o);
