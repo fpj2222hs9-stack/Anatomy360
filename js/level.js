@@ -4,14 +4,15 @@
 'use strict';
 var IM=window.IM;
 
-/* ---------- المراحل: الحد الأدنى للمؤشر + بوابات لازم تتحقق مع بعض ---------- */
+/* ---------- المراحل: الحد الأدنى للمؤشر + بوابات لازم تتحقق مع بعض ----------
+   v38 (1 ديسمبر): أيام الشروق المطلوبة اتقلّت للتلت (7→2 · 15→5 · 25→8 · 35→12 · 45→15 · 60→20). وزن الانتظام في المؤشر فضل 5 من 100 زي ما هو (W.consistency)، وحسابه (26 يوم من آخر 30) ما اتغيّرش. */
 var STAGES=[
-  {n:1,id:'scribe', en:'SCRIBE', ar:'الكاتب',        tag:'',            min:70, open:50, days:7,  trial:0,   tq:0,   mat:'طين وبردي'},
-  {n:2,id:'vizier', en:'VIZIER', ar:'الوزير',        tag:'',            min:80, open:65, days:15, trial:80,  tq:60,  mat:'لازورد'},
-  {n:3,id:'vizier2',en:'VIZIER', ar:'الوزير الأعلى', tag:'الأعلى',      min:85, open:75, days:25, trial:85,  tq:60,  mat:'لازورد وذهب'},
-  {n:4,id:'pharaoh',en:'PHARAOH',ar:'فرعون',         tag:'',            min:91, open:85, days:35, trial:90,  tq:60,  mat:'ذهب'},
-  {n:5,id:'imhotep',en:'IMHOTEP',ar:'إمحتب',         tag:'',            min:96, open:95, days:45, trial:95,  tq:60,  mat:'ذهب وفيروز'},
-  {n:6,id:'imhotep1',en:'IMHOTEP',ar:'إمحتب',        tag:'الطبيب الأول',min:98, open:100,days:60, trial:97,  tq:100, mat:'ذهب مشعّ'}
+  {n:1,id:'scribe', en:'SCRIBE', ar:'الكاتب',        tag:'',            min:70, open:50, days:2,  trial:0,   tq:0,   mat:'طين وبردي'},
+  {n:2,id:'vizier', en:'VIZIER', ar:'الوزير',        tag:'',            min:80, open:65, days:5,  trial:80,  tq:60,  mat:'لازورد'},
+  {n:3,id:'vizier2',en:'VIZIER', ar:'الوزير الأعلى', tag:'الأعلى',      min:85, open:75, days:8,  trial:85,  tq:60,  mat:'لازورد وذهب'},
+  {n:4,id:'pharaoh',en:'PHARAOH',ar:'فرعون',         tag:'',            min:91, open:85, days:12, trial:90,  tq:60,  mat:'ذهب'},
+  {n:5,id:'imhotep',en:'IMHOTEP',ar:'إمحتب',         tag:'',            min:96, open:95, days:15, trial:95,  tq:60,  mat:'ذهب وفيروز'},
+  {n:6,id:'imhotep1',en:'IMHOTEP',ar:'إمحتب',        tag:'الطبيب الأول',min:98, open:100,days:20, trial:97,  tq:100, mat:'ذهب مشعّ'}
 ];
 IM.STAGES=STAGES;
 IM.stageName=function(s){ return s.en+(s.tag?' · '+s.tag:''); };
@@ -65,7 +66,8 @@ IM.level=function(){
     var p=per[sid]||(per[sid]={sid:sid,total:0,opened:0,secured:0}); p.total++; if(o){ openN++; p.opened++; } if(sec){ securedG++; p.secured++; }
     cred+=c; xpq+=ev;
   });
-  var wrongNow=IM.wrongIds().filter(function(id){ return !IM.isPartial(IM.bank.q[id].sid); }).length;
+  /* لسه غلط = في الكفّة وآخر إجابة غلط (الغلطة اللي اتحلّت بتفضل في الكفّة من غير ما تأثّر على التحسّن) */
+  var wrongNow=Object.keys(IM.st.wrong).filter(function(id){ var Q=IM.bank.q[id], a=ans[id]; return Q&&Q.elig&&a&&!a.lo&&!IM.isPartial(Q.sid); }).length;
 
   /* 1) التثبيت */
   var M=Gn?cred/Gn:0;
@@ -143,6 +145,8 @@ IM.cartoCheck=function(){
 };
 var chk=0;
 IM.on('answer',function(){ clearTimeout(chk); chk=setTimeout(IM.cartoCheck,60); });
+/* v38: لما شرط الأيام بيقلّ، الطلبة اللي مستوفيينه دلوقتي بياخدوا مرحلتهم أول ما الموقع يفتح (مش لازم يجاوبوا سؤال الأول) */
+IM.on('bank',function(){ setTimeout(IM.cartoCheck,900); });
 
 /* نتيجة امتحان الترقية، بتتسجل لما اللفافة تتسلّم */
 IM.trialDone=function(t,n,ok){

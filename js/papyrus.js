@@ -20,11 +20,11 @@ IM.screens.papyrus=function(view,params){
     if(s) l=l.filter(function(id){ var Q=IM.bank.q[id]; return Q.stem.toLowerCase().indexOf(s)>-1||Q.opts.some(function(o){ return o.t.toLowerCase().indexOf(s)>-1; }); });
     return l;
   }
-  var head=h('div.pg-h',{},h('div',{},IM.eyebrow('مراجعتك'),h('h1.display',{text:tab==='wrong'?'كفّة الأغلاط':'البردية'})),h('p.muted',{text:tab==='wrong'?'الأسئلة اللي غلطت فيها ولسه ماجاوبتهاش صح. أول ما تجاوبها صح بتخرج من الكفّة.':'الأسئلة اللي حفظتها بالعلامة. ارجع لها وقت ما تحب.'}));
+  var head=h('div.pg-h',{},h('div',{},IM.eyebrow('مراجعتك'),h('h1.display',{text:tab==='wrong'?'كفّة الأغلاط':'البردية'})),h('p.muted',{text:tab==='wrong'?'الأسئلة اللي غلطت فيها. بتفضل هنا حتى لو جاوبتها صح بعد كده، ومابتخرجش غير لما تشيلها بإيدك (علامة X).':'الأسئلة اللي حفظتها بالعلامة. ارجع لها وقت ما تحب.'}));
   var tabs=h('div.seg.pp-tabs',{role:'tablist'}), bar=h('div.pp-bar'), list=h('div.pp-list'), more=h('div.pp-more');
   wrap.appendChild(head); wrap.appendChild(tabs); wrap.appendChild(bar); wrap.appendChild(list); wrap.appendChild(more);
 
-  function paintHead(){ IM.$('h1',head).textContent=tab==='wrong'?'كفّة الأغلاط':'البردية'; IM.$('p',head).textContent=tab==='wrong'?'الأسئلة اللي غلطت فيها ولسه ماجاوبتهاش صح. أول ما تجاوبها صح بتخرج من الكفّة.':'الأسئلة اللي حفظتها بالعلامة. ارجع لها وقت ما تحب.'; }
+  function paintHead(){ IM.$('h1',head).textContent=tab==='wrong'?'كفّة الأغلاط':'البردية'; IM.$('p',head).textContent=tab==='wrong'?'الأسئلة اللي غلطت فيها. بتفضل هنا حتى لو جاوبتها صح بعد كده، ومابتخرجش غير لما تشيلها بإيدك (علامة X).':'الأسئلة اللي حفظتها بالعلامة. ارجع لها وقت ما تحب.'; }
   function paintTabs(){
     IM.clear(tabs);
     [['marks','البردية',ids('marks','all').length],['wrong','كفّة الأغلاط',ids('wrong','all').length]].forEach(function(t){
@@ -72,13 +72,14 @@ IM.screens.papyrus=function(view,params){
   }
   function ago(ts){ if(!ts) return ''; var d=Math.floor((Date.now()-ts)/86400000); return d<=0?'النهارده':(d===1?'امبارح':'من '+d+' يوم'); }
   function row(Q){
-    var open=false, body=null, ts=(tab==='wrong'?IM.st.wrong:IM.st.marks)[Q.id], sec=IM.bank.subs[Q.sid].secs[Q.sec];
+    var open=false, body=null, ts=(tab==='wrong'?IM.st.wrong:IM.st.marks)[Q.id], sec=IM.bank.subs[Q.sid].secs[Q.sec], an=IM.st.ans[Q.id];
     var el=h('div.pp-i.'+IM.subClass(Q.sid));
     var del=h('button.iconbtn.sm',{type:'button','aria-label':tab==='wrong'?'شيل من الكفّة':'شيل من البردية',title:tab==='wrong'?'شيل من الكفّة':'شيل من البردية',onclick:function(e){ e.stopPropagation(); if(tab==='wrong'){ delete IM.st.wrong[Q.id]; IM.save('wrong'); IM.emit('answer'); } else IM.toggleMark(Q.id); }},icon('cross',16));
     var hd=h('div.pp-h',{role:'button',tabindex:0,'aria-expanded':'false',onclick:toggle,onkeydown:function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); toggle(); } }},
       h('span.dot'),
       h('span.pp-q',{dir:'ltr',lang:'en',text:Q.stem}),
       h('span.pp-m.muted',{text:(sec?sec.en:'')+(ts?' · '+ago(ts):'')}),
+      (tab==='wrong'&&an&&an.lo)?h('span.pp-fx',{title:'جاوبتها صح بعد كده'},icon('check',14),h('span',{text:'اتحلّت'})):null,
       del);
     function toggle(){
       open=!open; el.classList.toggle('open',open); hd.setAttribute('aria-expanded',String(open));

@@ -192,7 +192,7 @@ IM.screens.session=function(view,params){
   function pick(it,l){
     if(spec||ended) return;
     var Q=Qof(it), r=resOf(it), ms=watch.stop();
-    if(water){ sess.res[it.u]={pick:l,ms:(r&&r.ms||0)+ms}; watch.start(); }
+    if(water){ sess.res[it.u]={pick:l,ms:(r&&r.ms||0)+ms}; watch.start(); if(Q.keys.length&&Q.keys.indexOf(l)<0) IM.noteWrong(Q.id); /* الغلطة بتتسجّل في الكفّة أول ما تحصل، قبل التسليم */ }
     else {
       if(r) return;
       var ok=IM.record(Q,l,ms,{h:sess.cut[it.u]?1:0}); sess.res[it.u]={pick:l,ok:ok,ms:ms};

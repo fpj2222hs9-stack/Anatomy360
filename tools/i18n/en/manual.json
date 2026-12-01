@@ -179,5 +179,8 @@
  "جرّب مادة تانية أو «كل المواد».": "Try another subject or “All subjects”.",
  "فلتر بالمادة": "Filter by subject",
  "اتشال {} ملغي أو معيب، وبقى {} قيد المراجعة مع الدكتور. تفاصيل كل سؤال في صفحة التصحيحات.": "Removed {1} as cancelled or flawed; {2} still under review with the doctor. Details for each question are on the Corrections page.",
- "و{} قيد المراجعة": "and {1} under review"
+ "و{} قيد المراجعة": "and {1} under review",
+ "الأسئلة اللي غلطت فيها. بتفضل هنا حتى لو جاوبتها صح بعد كده، ومابتخرجش غير لما تشيلها بإيدك (علامة X).": "Questions you got wrong. They stay here even if you answer them correctly later, and only leave when you remove them yourself (the X button).",
+ "اتحلّت": "Solved",
+ "جاوبتها صح بعد كده": "You answered it correctly afterwards"
 }

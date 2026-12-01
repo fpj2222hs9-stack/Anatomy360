@@ -151,16 +151,9 @@ function pack(){
   return o;
 }
 var _imp0=IM.importAll;                                   /* الاستيراد الأصلي (بيدمج ومابيمسحش) */
-/* بعد أي دمج: غلطة اتصحّحت (آخر إجابة صح) ما ترجعش تظهر في الأغلاط بسبب اتحاد القوايم. (مابنضيفش حاجة: اللي اتشال بإيد الطالب من الكفّة يفضل متشال) */
-function fixWrong(){
-  var w=IM.st.wrong, a=IM.st.ans, ch=false;
-  Object.keys(w).forEach(function(id){ var x=a[id]; if(x&&x.lo===1){ delete w[id]; ch=true; } });
-  if(ch){ IM.save('wrong'); IM.flush(); }
-}
 function mergeLocal(row){                                  /* اتحاد: مفيش حاجة بتضيع */
   snapshot('merge');
   var r=_imp0(JSON.stringify(row.data||{}));
-  if(r&&r.ok) fixWrong();
   return r;
 }
 /* تبنّي نسخة الحساب: بنفضّي المفاتيح اللي النسخة التانية فيها وبنملاها بنفس طريق الاستيراد المجرّب (عشان الحذف يوصل) */
@@ -175,7 +168,6 @@ function adoptRemote(data){
     else if(cur&&typeof cur==='object') Object.keys(cur).forEach(function(id){ delete cur[id]; });      /* في نفس الكائن عشان أي حد ماسك مرجع ليه */
   });
   var r=_imp0(JSON.stringify(data));
-  if(r&&r.ok) fixWrong();
   return r;
 }
 

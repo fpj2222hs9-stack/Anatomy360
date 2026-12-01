@@ -64,7 +64,8 @@ IM.record=function(Q,pick,ms,fl){
     if(!a.fo){ if(a.r==null){ a.r=a.mst?1:0; if(a.r) a.rt=a.mst; }
       /* اتنزّلت لصفر في تقييم أسبوعي: أول إجابة صح في يوم تاني بعد التنزيل بترجّعها مراجعة واحدة */
       else if(a.r===0&&a.rt&&IM.dayKey(new Date(a.rt))!==IM.dayKey()){ a.r=1; a.rt=now; } } }
-  if(ok) delete IM.st.wrong[Q.id]; else IM.st.wrong[Q.id]=now;
+  /* كفّة الأغلاط (v38): الغلطة بتتسجّل أول ما الطالب يغلط، وبتفضل في الكفّة حتى لو جاوبها صح بعد كده. بتتشال بإيد الطالب بس (زرار X في البردية) أو بمسح التقدّم. */
+  if(!ok) IM.st.wrong[Q.id]=now;
   var dk=IM.dayKey(), d=IM.st.days[dk]||(IM.st.days[dk]={n:0,ok:0,ms:0});
   d.n++; if(ok) d.ok++; d.ms+=ms||0;
   touch('ans'); touch('wrong'); touch('days');
@@ -99,7 +100,17 @@ IM.forgetAnswers=function(ids){ ids.forEach(function(id){ delete IM.st.ans[id]; 
 /* ---------- marks (البردية) and wrong pan (كفّة الأغلاط) ---------- */
 IM.isMarked=function(id){ return !!IM.st.marks[id]; };
 IM.toggleMark=function(id){ if(IM.st.marks[id]) delete IM.st.marks[id]; else IM.st.marks[id]=Date.now(); touch('marks'); IM.emit('marks',id); return !!IM.st.marks[id]; };
-IM.wrongIds=function(sid){ return Object.keys(IM.st.wrong).filter(function(id){ var Q=IM.bank.q[id]; return Q&&Q.elig&&(!sid||Q.sid===sid); }); };
+/* أسئلة امتحان لسه مفتوح (اتبدأ وماتسلّمش): غلطتها بتتسجّل في الكفّة فورًا، بس مابتظهرش في أي قايمة أو عدّاد لحد التسليم، عشان الكفّة ماتكشفش للطالب أنهي إجابة غلط وهو جوه الامتحان. */
+var oeRaw=null, oeSet={};
+IM.openExamIds=function(){
+  var raw=IM.store.raw(K.sess); if(raw===oeRaw) return oeSet;
+  var all=IM.sessions(), o={}, k, s;
+  for(k in all){ s=all[k]; if(s&&s.state==='run'&&s.cfg&&s.cfg.mode==='water'&&!s.cfg.spectate&&s.items) s.items.forEach(function(it){ o[it.q]=1; }); }
+  oeRaw=raw; oeSet=o; return o;
+};
+/* غلطة اتسجّلت في الكفّة من غير ما الإجابة تتقيّم لسه (الامتحان بيقيّم عند التسليم) */
+IM.noteWrong=function(id){ if(IM.st.wrong[id]) return; IM.st.wrong[id]=Date.now(); touch('wrong'); };
+IM.wrongIds=function(sid){ var ex=IM.openExamIds(); return Object.keys(IM.st.wrong).filter(function(id){ var Q=IM.bank.q[id]; return Q&&Q.elig&&!ex[id]&&(!sid||Q.sid===sid); }); };
 IM.markedIds=function(sid){ return Object.keys(IM.st.marks).filter(function(id){ var Q=IM.bank.q[id]; return Q&&!Q.gone&&(!sid||Q.sid===sid); }); };
 
 /* ---------- aggregates (cached until the next answer) ---------- */
@@ -226,7 +237,8 @@ IM.rescoreFixes=function(){
     var Q=IM.bank.q[id], a=IM.st.ans[id], f=F[id]; if(!Q||!a||f.off||!Q.fix||a.rk===f.on) return;
     var fo=Q.keys.indexOf(a.f)>-1?1:0, lo=Q.keys.indexOf(a.l||a.f)>-1?1:0;
     a.fo=fo; a.lo=lo; if(a.n<=1) a.c=lo; if(fo) delete a.mst; delete a.r; delete a.rt; a.rk=f.on;
-    if(lo) delete IM.st.wrong[id]; else IM.st.wrong[id]=a.ts||Date.now();
+    /* v38: الغلطة الحقيقية (أول إجابة غلط على المفتاح الجديد) بتفضل في الكفّة حتى لو الإجابة الأخيرة صح؛ ولو أول إجابة طلعت صح بالمفتاح الجديد فمكانتش غلطة أصلًا */
+    if(fo) delete IM.st.wrong[id]; else if(!lo) IM.st.wrong[id]=a.ts||Date.now();
     ch=true;
   });
   if(ch){ touch('ans'); touch('wrong'); cache={}; IM.emit('answer'); }
