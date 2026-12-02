@@ -6,6 +6,7 @@
 'use strict';
 var IM=window.IM, h=IM.h, icon=IM.icon;
 var URL_='https://script.google.com/macros/s/AKfycbxHrZRleveNm28i6ZjMZsMRNTNJzKQENOuRvXMY57ReRvP7ZiUvQUGkQlazKLkK8UCk/exec';
+IM.REPORT_URL=URL_;      /* بيستخدمه الظرف المختوم (envelope.js) عشان رسالة الطالب توصل على نفس القناة */
 var K_SENT='mg_rep_sent', K_DAY='mg_rep_day', K_Q='mg_rep_q', K_T='mg_rep_t', K_W='mg_rep_w', K_L='mg_rep_last';
 var DAY_MAX=15, GAP_MS=3000, NOTE_MAX=400, NAME_MAX=40, QUEUE_MAX=20;
 var TYPES=[

@@ -7,7 +7,7 @@ const leftover=p=>p.evaluate(()=>{ const out=[]; const AR=/[؀-ۿ]/; const tw=do
 async function chk(p,label,shot){ await p.waitForTimeout(450); const lo=await leftover(p); console.log((lo.length?'LEFT  ':'CLEAN ')+label+(lo.length?' ('+lo.length+')':'')); lo.slice(0,12).forEach(x=>console.log('     '+x)); if(shot) await p.screenshot({path:D+'c2_'+shot+'.png'}); }
 (async()=>{
   const b=await chromium.launch(); const ctx=await b.newContext({viewport:{width:1100,height:900}});
-  await ctx.addInitScript(()=>{ try{ if(sessionStorage.getItem('__c')) return; sessionStorage.setItem('__c','1'); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1})); localStorage.setItem('im_user',JSON.stringify({name:'Student',v:1,created:Date.now()-1e10})); localStorage.setItem('im_lang','en'); }catch(e){} });
+  await ctx.addInitScript(()=>{ try{ if(sessionStorage.getItem('__c')) return; sessionStorage.setItem('__c','1'); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1,'env-1201':1})); localStorage.setItem('im_user',JSON.stringify({name:'Student',v:1,created:Date.now()-1e10})); localStorage.setItem('im_lang','en'); }catch(e){} });
   const p=await ctx.newPage(); p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/ERR_TUNNEL|ERR_NAME_NOT_RESOLVED|ERR_INTERNET|Failed to load resource/.test(m.text())) errs.push(m.text()); });
   await p.goto(SITE); await p.waitForFunction(()=>window.IM&&IM.bank&&IM.bank.ready,{timeout:60000}); await p.waitForTimeout(1200);
   /* mode tiles */

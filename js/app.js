@@ -94,7 +94,7 @@ IM.registerSW=function(){
   function chk(){ try{ navigator.serviceWorker.getRegistration().then(function(r){ if(r) r.update().catch(function(){}); }).catch(function(){}); }catch(e){} }
   function safe(){
     var top=String(location.hash||'').replace(/^#\/?/,'').split('/')[0]; if(top==='run'||top==='result') return false;
-    if(document.querySelector('.ov,.tour-root')) return false;
+    if(document.querySelector('.ov,.tour-root,.env-ov')) return false;
     var g=document.getElementById('gate'); return !(g&&!g.hidden);
   }
   navigator.serviceWorker.addEventListener('controllerchange',function(){

@@ -6,7 +6,7 @@ const AR=/[؀-ۿ]/; let pass=0, fail=0;
 function ok(c,m){ if(c){ pass++; } else { fail++; console.log('FAIL:',m); } }
 (async()=>{
   const b=await chromium.launch(), ctx=await b.newContext({viewport:{width:1100,height:900}});
-  await ctx.addInitScript(()=>{ try{ localStorage.setItem('im_lang','ar'); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1})); localStorage.setItem('im_user',JSON.stringify({name:'محمد سيف',v:1})); }catch(e){} });
+  await ctx.addInitScript(()=>{ try{ localStorage.setItem('im_lang','ar'); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1,'env-1201':1})); localStorage.setItem('im_user',JSON.stringify({name:'محمد سيف',v:1})); }catch(e){} });
   const p=await ctx.newPage(), errs=[]; p.on('pageerror',e=>errs.push(String(e)));
   await p.goto(URL,{waitUntil:'load'}); await p.waitForFunction(()=>window.IM&&IM.bank&&IM.sheetLayout&&IM.printDoc,{timeout:30000});
 

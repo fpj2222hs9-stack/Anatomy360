@@ -76,7 +76,7 @@ function fxClear(){        /* مفيش لفافة ولا جولة ولا ناف�
   var top=String(location.hash||'').replace(/^#\/?/,'').split('/')[0];
   if(top==='run'||top==='result') return false;
   if(!IM.st.seen['tour-v1']) return false;
-  if(document.querySelector('.ov,.tour-root')) return false;
+  if(document.querySelector('.ov,.tour-root,.env-ov')) return false;
   var g=document.getElementById('gate'); if(g&&!g.hidden) return false;
   return document.visibilityState!=='hidden';
 }

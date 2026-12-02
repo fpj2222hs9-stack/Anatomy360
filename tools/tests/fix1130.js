@@ -10,13 +10,13 @@ async function mk(b,o){
   o=o||{}; const ctx=await b.newContext({viewport:o.vp||{width:1100,height:900}});
   await ctx.addInitScript((o)=>{ try{ localStorage.setItem('im_lang',o.lang||'ar');
     if(sessionStorage.getItem('__i')) return; sessionStorage.setItem('__i','1');
-    localStorage.setItem('im_seen',JSON.stringify(o.seen||{'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1}));
+    localStorage.setItem('im_seen',JSON.stringify(o.seen||{'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1,'env-1201':1}));
     localStorage.setItem('im_user',JSON.stringify({name:'طالب',v:1,created:o.created||(Date.now()-864e5*30)}));
   }catch(e){} },o);
   const p=await ctx.newPage(); p.on('pageerror',e=>errs.push(e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/ERR_TUNNEL|ERR_NAME_NOT_RESOLVED|ERR_INTERNET|Failed to load resource/.test(m.text())) errs.push('console: '+m.text()); });
   await p.goto(SITE+(o.hash||'')); await p.waitForFunction(()=>window.IM&&IM.bank&&IM.bank.ready,{timeout:60000}); await p.waitForTimeout(o.wait==null?500:o.wait); return p;
 }
-const NOSEEN={'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1};      /* شاف إشعار 20 نوفمبر ولسه ماشافش إشعار v37 */
+const NOSEEN={'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'env-1201':1};      /* شاف إشعار 20 نوفمبر ولسه ماشافش إشعار v37 */
 
 (async()=>{
   const b=await chromium.launch();
@@ -104,7 +104,7 @@ const NOSEEN={'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1};      /* شاف إش
   const mp=await mk(b,{vp:{width:360,height:740},hash:'#/corrections',wait:700});
   const mpc=await mp.evaluate(()=>{ const r=document.querySelector('.chips.sx-subj').getBoundingClientRect(), bs=[...document.querySelectorAll('.chips.sx-subj .tog')].map(x=>x.getBoundingClientRect()); return {noH:document.documentElement.scrollWidth<=document.documentElement.clientWidth,within:bs.every(x=>x.left>=-1&&x.right<=innerWidth+1),tall:bs.every(x=>x.height>=34)}; });
   ok(mpc.noH&&mpc.within&&mpc.tall,'on a 360px phone the subject chips wrap inside the screen and stay tappable');
-  const dk=await b.newContext({viewport:{width:390,height:800},colorScheme:'dark'}); await dk.addInitScript(()=>{ try{ localStorage.setItem('im_lang','ar'); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1})); localStorage.setItem('im_user',JSON.stringify({name:'طالب',v:1,created:Date.now()-864e5*30})); }catch(e){} });
+  const dk=await b.newContext({viewport:{width:390,height:800},colorScheme:'dark'}); await dk.addInitScript(()=>{ try{ localStorage.setItem('im_lang','ar'); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1,'env-1201':1})); localStorage.setItem('im_user',JSON.stringify({name:'طالب',v:1,created:Date.now()-864e5*30})); }catch(e){} });
   const dp=await dk.newPage(); await dp.goto(SITE+'#/corrections'); await dp.waitForFunction(()=>window.IM&&IM.bank&&IM.bank.ready); await dp.waitForTimeout(700);
   await dp.click('.chips.sx-subj .tog:nth-child(2)'); await dp.waitForTimeout(300);
   const dkc=await dp.evaluate(()=>{ const x=document.querySelector('.chips.sx-subj .tog.on'), cs=getComputedStyle(x); const rgb=s=>(s.match(/[\d.]+/g)||[]).slice(0,3).map(Number); const L=c=>{ const f=v=>{ v/=255; return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4); }; return .2126*f(c[0])+.7152*f(c[1])+.0722*f(c[2]); }; const a=L(rgb(cs.color)), bg=L(rgb(cs.backgroundColor)); return (Math.max(a,bg)+.05)/(Math.min(a,bg)+.05); });

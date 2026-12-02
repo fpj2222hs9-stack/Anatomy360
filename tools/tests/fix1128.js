@@ -8,7 +8,7 @@ async function mk(b,o){
   o=o||{}; const ctx=await b.newContext({viewport:{width:1100,height:900}});
   await ctx.addInitScript((o)=>{ try{ localStorage.setItem('im_lang',o.lang||'ar');
     if(sessionStorage.getItem('__i')) return; sessionStorage.setItem('__i','1');
-    localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1}));
+    localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1,'env-1201':1}));
     localStorage.setItem('im_user',JSON.stringify({name:'طالب',v:1,created:Date.now()-864e5*30}));
     Object.keys(o.ls||{}).forEach(k=>localStorage.setItem(k,JSON.stringify(o.ls[k])));
   }catch(e){} },o);

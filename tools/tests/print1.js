@@ -9,7 +9,7 @@ const AR=/[؀-ۿ]/;
 function has(cmd){ try{ execFileSync('which',[cmd],{stdio:'ignore'}); return true; }catch(e){ return false; } }
 async function mk(b,lang){
   const ctx=await b.newContext({viewport:{width:1100,height:900},acceptDownloads:true});
-  await ctx.addInitScript((lang)=>{ try{ localStorage.setItem('im_lang',lang); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1})); localStorage.setItem('im_user',JSON.stringify({name:'محمد سيف',v:1})); }catch(e){} },lang);
+  await ctx.addInitScript((lang)=>{ try{ localStorage.setItem('im_lang',lang); localStorage.setItem('im_seen',JSON.stringify({'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'ann-fix-1130':1,'env-1201':1})); localStorage.setItem('im_user',JSON.stringify({name:'محمد سيف',v:1})); }catch(e){} },lang);
   const p=await ctx.newPage(); const errs=[]; p.on('pageerror',e=>errs.push('PAGEERR '+e.message));
   await p.goto(URL); await p.waitForFunction(()=>window.IM&&IM.bank&&IM.bank.ready,{timeout:60000}); await p.waitForTimeout(700);
   return {ctx,p,errs};
