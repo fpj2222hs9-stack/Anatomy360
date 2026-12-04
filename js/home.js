@@ -7,6 +7,7 @@ IM.modeName={train:'تدريب الألواح',mix:'خلط الرمال',water:'
 IM.sessLabel=function(s){
   var c=s.cfg, sub=IM.bank.subs[c.sid]; var parts=[sub?sub.ar:IM.subName(c.sid)];
   if(c.weekly) return 'التقييم الأسبوعي';
+  if(c.papy&&c.papy.keys&&IM.papyLabel) return IM.papyLabel(c.papy.keys);
   if(c.trial){ var ts=IM.STAGES&&IM.STAGES[c.trial.stage-1]; return 'امتحان ترقية'+(ts?' · '+IM.stageName(ts):''); }
   if(c.secs&&c.secs.length===1&&sub&&sub.secs[c.secs[0]]) parts=[sub.secs[c.secs[0]].en];
   else if(c.secs&&c.secs.length>1) parts.push(c.secs.length+' أقسام');

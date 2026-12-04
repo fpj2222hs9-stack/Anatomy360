@@ -21,7 +21,7 @@
 'use strict';
 var IM=window.IM, h=IM.h, icon=IM.icon, S=IM.store;
 var CFG=IM.CLOUD||{on:false}, PRE='im_cloud_pre', SNAP='im_cloud_snap';
-var SYNC=['ans','marks','wrong','days','hist','plan','seen','seals','cards','read','notes','carto'];
+var SYNC=['ans','marks','papy','wrong','days','hist','plan','seen','seals','cards','read','notes','carto'];
 
 /* ---------- المزوّد: supabase | firebase ---------- */
 var ovr='';
@@ -220,7 +220,7 @@ function pullIfNewer(){
       if(!row) return 'gone';
       if(seq!==dseq||C.dirty||row.corrupt){ mergeLocal(row); C.rev=row.rev; save(); return push(0).then(function(){ return 'merged'; }); }   /* اتغيّر حاجة وإحنا بنسحب (أو نسخة الحساب تالفة: نرفع اللي على الجهاز) */
       var r=adoptRemote(row.data||{}); C.rev=row.rev; C.last=Date.now(); C.n=countAns(); C.err=''; C.fails=0; C.acct=C.uid; save();
-      IM.emit('answer'); IM.emit('user'); IM.emit('marks'); return 'adopted';
+      IM.emit('answer'); IM.emit('user'); IM.emit('marks'); IM.emit('papy'); return 'adopted';
     });
   });
 }

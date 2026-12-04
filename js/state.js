@@ -3,7 +3,7 @@
 'use strict';
 var IM=window.IM, S=IM.store;
 
-var K={user:'im_user',set:'im_settings',ans:'im_ans',marks:'im_marks',wrong:'im_wrong',days:'im_days',hist:'im_hist',sess:'im_sess',last:'im_last',plan:'im_plan',seen:'im_seen',seals:'im_seals',cards:'im_cards',read:'im_read',notes:'im_notes',carto:'im_carto',mig:'im_migrated'};
+var K={user:'im_user',set:'im_settings',ans:'im_ans',marks:'im_marks',papy:'im_papy',wrong:'im_wrong',days:'im_days',hist:'im_hist',sess:'im_sess',last:'im_last',plan:'im_plan',seen:'im_seen',seals:'im_seals',cards:'im_cards',read:'im_read',notes:'im_notes',carto:'im_carto',mig:'im_migrated'};
 IM.K=K;
 IM.DAY_GOAL=50;           /* answers needed to light a day's sun */
 IM.OLD_DAY_GOAL=5;        /* the goal before the 50-answer update */
@@ -22,11 +22,13 @@ IM.flush=flush;
 IM.st={
   user:S.get(K.user,null),
   set:Object.assign({theme:'auto',fs:1,bright:1,layout:'one',motion:'auto',keys:true},S.get(K.set,{})),
-  ans:S.get(K.ans,{}), marks:S.get(K.marks,{}), wrong:S.get(K.wrong,{}), days:S.get(K.days,{}),
+  ans:S.get(K.ans,{}), marks:S.get(K.marks,{}), papy:S.get(K.papy,{}), wrong:S.get(K.wrong,{}), days:S.get(K.days,{}),
   hist:S.get(K.hist,[]), plan:S.get(K.plan,null), seen:S.get(K.seen,{}), seals:S.get(K.seals,{}),
   cards:S.get(K.cards,{}), read:S.get(K.read,{}), notes:S.get(K.notes,[]), carto:S.get(K.carto,{})
 };
 if(!Array.isArray(IM.st.hist)) IM.st.hist=[];
+if(!IM.st.papy||typeof IM.st.papy!=='object'||Array.isArray(IM.st.papy)) IM.st.papy={};
+Object.keys(IM.st.papy).forEach(function(id){ var p=IM.st.papy[id]; if(!p||typeof p!=='object'||typeof p.n!=='string'||!p.n){ delete IM.st.papy[id]; return; } if(!p.m||typeof p.m!=='object'||Array.isArray(p.m)) p.m={}; });
 if(!Array.isArray(IM.st.notes)) IM.st.notes=[];
 (function(){ var c=IM.st.carto; if(!c||typeof c!=='object'||Array.isArray(c)) c=IM.st.carto={}; c.tier=+c.tier||0; c.at=c.at||{}; c.trials=c.trials||{}; if(!Array.isArray(c.weekly)) c.weekly=[]; })();
 IM.save=touch;
@@ -98,7 +100,7 @@ IM.totalAnswered=function(){ if(total==null) total=Object.keys(IM.st.ans).length
 IM.forgetAnswers=function(ids){ ids.forEach(function(id){ delete IM.st.ans[id]; delete IM.st.wrong[id]; }); total=null; touch('ans'); touch('wrong'); IM.emit('answer'); };
 
 /* ---------- marks (البردية) and wrong pan (كفّة الأغلاط) ---------- */
-IM.isMarked=function(id){ return !!IM.st.marks[id]; };
+IM.isMarked=function(id){ if(IM.st.marks[id]) return true; var P=IM.st.papy; for(var k in P) if(P[k].m[id]) return true; return false; };
 IM.toggleMark=function(id){ if(IM.st.marks[id]) delete IM.st.marks[id]; else IM.st.marks[id]=Date.now(); touch('marks'); IM.emit('marks',id); return !!IM.st.marks[id]; };
 /* أسئلة امتحان لسه مفتوح (اتبدأ وماتسلّمش): غلطتها بتتسجّل في الكفّة فورًا، بس مابتظهرش في أي قايمة أو عدّاد لحد التسليم، عشان الكفّة ماتكشفش للطالب أنهي إجابة غلط وهو جوه الامتحان. */
 var oeRaw=null, oeSet={};
@@ -111,6 +113,33 @@ IM.openExamIds=function(){
 /* غلطة اتسجّلت في الكفّة من غير ما الإجابة تتقيّم لسه (الامتحان بيقيّم عند التسليم) */
 IM.noteWrong=function(id){ if(IM.st.wrong[id]) return; IM.st.wrong[id]=Date.now(); touch('wrong'); };
 IM.wrongIds=function(sid){ var ex=IM.openExamIds(); return Object.keys(IM.st.wrong).filter(function(id){ var Q=IM.bank.q[id]; return Q&&Q.elig&&!ex[id]&&(!sid||Q.sid===sid); }); };
+/* ---------- البرديات: برديات شخصية بأسماء الطالب. البردية العامة القديمة هي IM.st.marks (id 'main') عشان أي جهاز قديم يفضل شغّال ويتزامن ---------- */
+IM.PAPY_MAX=30; IM.PAPY_NAME_MAX=30;
+IM.papyName=function(s){ return String(s==null?'':s).replace(/\s+/g,' ').trim().replace(/^بردية\s+/,'').slice(0,IM.PAPY_NAME_MAX).trim(); };
+IM.papyList=function(){ return Object.keys(IM.st.papy).map(function(id){ var p=IM.st.papy[id]; return {id:id,n:p.n,ts:p.ts||0}; }).sort(function(a,b){ return a.ts-b.ts||(a.id<b.id?-1:1); }); };
+IM.papyAdd=function(name){
+  name=IM.papyName(name); if(!name) return {ok:false,why:'empty'};
+  var l=IM.papyList(); if(l.length>=IM.PAPY_MAX) return {ok:false,why:'max'};
+  if(l.some(function(p){ return p.n.toLowerCase()===name.toLowerCase(); })) return {ok:false,why:'dup'};
+  var id='p'+Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+  IM.st.papy[id]={n:name,ts:Date.now(),m:{}}; touch('papy'); IM.emit('papy'); return {ok:true,id:id};
+};
+IM.papyRename=function(id,name){
+  var p=IM.st.papy[id]; name=IM.papyName(name); if(!p) return {ok:false,why:'none'}; if(!name) return {ok:false,why:'empty'};
+  if(IM.papyList().some(function(x){ return x.id!==id&&x.n.toLowerCase()===name.toLowerCase(); })) return {ok:false,why:'dup'};
+  p.n=name; touch('papy'); IM.emit('papy'); return {ok:true};
+};
+IM.papyDelete=function(id){ if(!IM.st.papy[id]) return false; delete IM.st.papy[id]; touch('papy'); IM.emit('papy'); return true; };
+IM.papyHas=function(pid,qid){ if(pid==='main') return !!IM.st.marks[qid]; var p=IM.st.papy[pid]; return !!(p&&p.m[qid]); };
+IM.papySet=function(pid,qid,on){
+  if(pid==='main'){ if(on){ if(!IM.st.marks[qid]) IM.st.marks[qid]=Date.now(); } else delete IM.st.marks[qid]; touch('marks'); }
+  else { var p=IM.st.papy[pid]; if(!p) return false; if(on){ if(!p.m[qid]) p.m[qid]=Date.now(); } else delete p.m[qid]; touch('papy'); }
+  IM.emit('marks',qid); IM.emit('papy'); return true;
+};
+IM.papyIds=function(pid,sid){
+  var src=pid==='main'?IM.st.marks:((IM.st.papy[pid]||{}).m||{});
+  return Object.keys(src).filter(function(id){ var Q=IM.bank.q[id]; return Q&&!Q.gone&&(!sid||Q.sid===sid); }).sort(function(a,b){ return (src[b]||0)-(src[a]||0); });
+};
 IM.markedIds=function(sid){ return Object.keys(IM.st.marks).filter(function(id){ var Q=IM.bank.q[id]; return Q&&!Q.gone&&(!sid||Q.sid===sid); }); };
 
 /* ---------- aggregates (cached until the next answer) ---------- */
@@ -275,7 +304,7 @@ IM.importAll=function(text){
   var o; try{ o=JSON.parse(text); }catch(e){ return {ok:false,msg:'الملف مش صالح.'}; }
   if(!o||o.app!=='imhotep') return {ok:false,msg:'ده مش ملف تقدّم من إمحتب.'};
   var n=0;
-  ['ans','marks','wrong','days','seen','seals','cards','read'].forEach(function(k){ if(o[k]&&typeof o[k]==='object'){ var cur=IM.st[k]; Object.keys(o[k]).forEach(function(id){ if(k==='ans'){ var a=cur[id], b=o[k][id]; if(!a||(b.ts||0)>(a.ts||0)){ cur[id]=b; n++; }
+  ['ans','marks','papy','wrong','days','seen','seals','cards','read'].forEach(function(k){ if(o[k]&&typeof o[k]==='object'){ var cur=IM.st[k]; Object.keys(o[k]).forEach(function(id){ if(k==='papy'){ var b0=o[k][id], c0=cur[id]; if(b0&&typeof b0==='object'&&typeof b0.n==='string'&&b0.n){ var bm=(b0.m&&typeof b0.m==='object'&&!Array.isArray(b0.m))?b0.m:{}; if(!c0){ cur[id]={n:b0.n.slice(0,IM.PAPY_NAME_MAX),ts:+b0.ts||Date.now(),m:Object.assign({},bm)}; } else { Object.keys(bm).forEach(function(q){ if(c0.m[q]==null) c0.m[q]=bm[q]; }); } } } else if(k==='ans'){ var a=cur[id], b=o[k][id]; if(!a||(b.ts||0)>(a.ts||0)){ cur[id]=b; n++; }
       var w=cur[id], rr=function(x){ return (x&&!x.fo)?IM.rOf(x):0; }; if(a&&b&&w&&!w.fo){ w.r=Math.max(rr(a),rr(b)); if(w.r>=1&&!w.rt) w.rt=a.rt||b.rt||a.mst||b.mst||Date.now(); } } else if(k==='days'){ var d=cur[id], e=o[k][id]; if(!d||e.n>d.n){ cur[id]=e; } } else if(cur[id]==null){ cur[id]=o[k][id]; } }); } });
   if(Array.isArray(o.hist)){ var seen={}; IM.st.hist.forEach(function(h){seen[h.id]=1}); o.hist.forEach(function(h){ if(!seen[h.id]) IM.st.hist.push(h); }); IM.st.hist.sort(function(a,b){return a.ts-b.ts}); IM.st.hist=IM.st.hist.slice(-200); }
   if(Array.isArray(o.notes)){ var nn={}; IM.st.notes.forEach(function(x){nn[x.id]=1}); o.notes.forEach(function(x){ if(x&&x.id&&!nn[x.id]) IM.st.notes.push(x); }); IM.st.notes.sort(function(a,b){return (b.ts||0)-(a.ts||0)}); IM.st.notes=IM.st.notes.slice(0,60); }

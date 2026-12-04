@@ -149,7 +149,7 @@ IM.screens.search=function(view,params){
       body.appendChild(h('p.pp-why',{},h('b',{text:'سبب الإزالة: '}),Q.goneWhy||'اتشال بعد المراجعة.'));
     } else {
       body.appendChild(IM.questionBlock(Q,{item:{r:0},res:function(){ return a?{pick:a.l,ok:!!a.lo}:null; },cut:function(){ return null; },spectate:true,tools:false,
-        onMark:function(){ IM.toggleMark(Q.id); },onReport:function(){ IM.reportDialog(Q,a&&a.l); }}).el);
+        onMark:function(done){ IM.toggleMark(Q.id,done); },onReport:function(){ IM.reportDialog(Q,a&&a.l); }}).el);
     }
     var acts=h('div.sr-acts'); body.appendChild(acts);
     if(!gone&&Q.elig) acts.appendChild(h('button.btn.primary.sm',{type:'button',onclick:function(){ practice(Q); }},icon('play',16),'جاوب السؤال ده'));

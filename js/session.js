@@ -53,7 +53,7 @@ IM.questionBlock=function(Q,o){
   }
   var resBox=h('div.res.card',{hidden:true,'aria-live':'polite'});
   var actions=h('div.q-acts');
-  var mk=h('button.q-act',{type:'button',onclick:function(){ o.onMark&&o.onMark(); paint(); }});
+  var mk=h('button.q-act',{type:'button',onclick:function(){ o.onMark&&o.onMark(paint); paint(); }});
   var rp=h('button.q-act.rp',{type:'button',onclick:function(){ o.onReport&&o.onReport(); }},icon('flag',15),'اعترض على المفتاح');
   actions.appendChild(mk); actions.appendChild(rp);
   el.appendChild(chips); el.appendChild(num); el.appendChild(stem); if(fig) el.appendChild(fig); el.appendChild(opts); if(o.tools) el.appendChild(tools); el.appendChild(resBox); el.appendChild(actions);
@@ -124,7 +124,7 @@ IM.screens.session=function(view,params){
   var title=h('div.run-title',{},h('div.run-m',{text:cfg.weekly?'التقييم الأسبوعي':(cfg.trial&&IM.STAGES[cfg.trial.stage-1]?('امتحان ترقية · '+IM.stageName(IM.STAGES[cfg.trial.stage-1])):('لفافة · '+IM.modeName[cfg.mode]))}),h('div.run-c.mono'));
   var scoreEl=h('div.run-sc.mono'), timeEl=h('div.run-tm.mono');
   var clock=water?h('div.run-clock',{html:clockSVG()}):null;
-  var markBtn=h('button.iconbtn',{type:'button','aria-label':'احفظ في البردية',onclick:function(){ var it=items[sess.idx]; if(!it) return; IM.toggleMark(it.q); if(qb) qb.paint(); paintHead(); }});
+  var markBtn=h('button.iconbtn',{type:'button','aria-label':'احفظ في البردية',onclick:function(){ var it=items[sess.idx]; if(!it) return; IM.toggleMark(it.q,function(){ if(qb) qb.paint(); paintHead(); }); }});
   var back=h('button.iconbtn',{type:'button','aria-label':'خروج وحفظ',onclick:exit},icon('back',22));
   var mapBtn=h('button.iconbtn.map-b',{type:'button','aria-label':'خريطة الأسئلة',onclick:function(){ mapOpen=!mapOpen; side.classList.toggle('open',mapOpen); }},icon('grid',20));
   var head=h('header.run-top',{},back,h('div.run-mid',{},title,h('div.run-st',{},scoreEl,timeEl)),clock,mapBtn,markBtn);
@@ -185,7 +185,7 @@ IM.screens.session=function(view,params){
       cut:function(){ return sess.cut[it.u]; },
       onPick:function(l){ pick(it,l); },
       onHint:function(){ hint(it); },
-      onMark:function(){ IM.toggleMark(Q.id); paintHead(); },
+      onMark:function(done){ IM.toggleMark(Q.id,function(){ paintHead(); if(done) done(); }); },
       onReport:function(){ IM.reportDialog(Q,resOf(it)&&resOf(it).pick); },
       onPaint:function(){}};
   }
@@ -309,7 +309,7 @@ IM.screens.session=function(view,params){
     if(idx>-1&&Q.opts[idx]){ e.preventDefault(); var B=IM.$('.opt[data-o="'+Q.opts[idx].o+'"]',main); if(B&&!B.disabled) pick(it,Q.opts[idx].o); return; }
     if(k==='Enter'||k===(IM.lang==='en'?'ArrowRight':'ArrowLeft')){ e.preventDefault(); if(resOf(it)||spec||water) next(); }
     else if(k===(IM.lang==='en'?'ArrowLeft':'ArrowRight')||k==='Backspace'){ e.preventDefault(); prev(); }
-    else if(k==='s'||k==='S'){ e.preventDefault(); IM.toggleMark(Q.id); if(qb) qb.paint(); paintHead(); }
+    else if(k==='s'||k==='S'){ e.preventDefault(); IM.toggleMark(Q.id,function(){ if(qb) qb.paint(); paintHead(); }); }
     else if((k==='h'||k==='H')&&!water&&!spec){ e.preventDefault(); hint(it); }
     else if(k==='m'||k==='M'){ mapOpen=!mapOpen; side.classList.toggle('open',mapOpen); }
   }
