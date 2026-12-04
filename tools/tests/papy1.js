@@ -20,10 +20,19 @@ async function addPapy(p,name){
 }
 (async()=>{
   const b=await chromium.launch();
-  /* ===== 1) legacy: one papyrus only → the save button works exactly as before ===== */
+  /* ===== 1) the save button always opens the list of papyri (even before any personal papyrus exists) ===== */
   let {ctx,p,errs}=await mk(b); const ids=await p.evaluate(PICK);
-  const leg=await p.evaluate(a=>{ const r1=IM.toggleMark(a[0]); const had=!!IM.st.marks[a[0]]&&IM.isMarked(a[0]); const r2=IM.toggleMark(a[0]); return {r1,had,r2,gone:!IM.isMarked(a[0])}; },ids.a);
-  ok(leg.r1===true&&leg.had&&leg.r2===false&&leg.gone,'without personal papyri the save button toggles the general papyrus, same as before');
+  await p.evaluate(a=>{ IM.toggleMark(a[0]); },ids.a); await p.waitForSelector('.pa-dlg',{timeout:4000});
+  const c0=await p.$$eval('.pa-dlg .pa-r .pa-nm',e=>e.map(x=>x.textContent.trim()));
+  ok(c0.length===1&&/البردية العامة/.test(c0[0])&&await p.locator('.pa-dlg .pa-plus').count()===1&&await p.evaluate(a=>!IM.isMarked(a[0]),ids.a),'with no personal papyrus the save button still shows the list (general papyrus + «بردية جديدة») and saves nothing by itself');
+  await p.locator('.pa-dlg .pa-r:has-text("البردية العامة") input').check(); await p.waitForTimeout(100);
+  ok(await p.evaluate(a=>!!IM.st.marks[a[0]]&&IM.isMarked(a[0]),ids.a),'ticking the general papyrus saves it there');
+  await p.locator('.pa-dlg .pa-r:has-text("البردية العامة") input').uncheck(); await p.waitForTimeout(100);
+  ok(await p.evaluate(a=>!IM.isMarked(a[0]),ids.a),'unticking removes it');
+  await p.click('.pa-dlg .pa-plus'); await p.fill('.pa-dlg .pa-add input','من السؤال'); await p.press('.pa-dlg .pa-add input','Enter'); await p.waitForTimeout(200);
+  ok(await p.evaluate(a=>{ const l=IM.papyList().find(x=>x.n==='من السؤال'); return !!l&&IM.papyHas(l.id,a[0]); },ids.a),'a new papyrus can be created right from the save list and the question goes into it');
+  await p.keyboard.press('Escape'); await p.waitForSelector('.pa-dlg',{state:'detached'});
+  await p.evaluate(()=>{ const l=IM.papyList().find(x=>x.n==='من السؤال'); IM.papyDelete(l.id); });
   /* ===== 2) the nav button opens the menu ===== */
   const hash0=await p.evaluate(()=>location.hash);
   await p.click('a[data-nav="papyrus"]:visible'); await p.waitForSelector('.pa-dlg',{timeout:5000});

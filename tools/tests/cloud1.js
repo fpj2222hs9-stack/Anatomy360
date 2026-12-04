@@ -86,9 +86,9 @@ async function signInVia(p){                    /* من كارت الإعداد�
   ok((await ansJson(A.p))===(await ansJson(B.p)),'both devices hold identical answers');
 
   /* ===== 6) الحذف بيوصل (مفيش رجوع للأغلاط/العلامات) ===== */
-  const wid=await A.p.evaluate(()=>{ const id=IM.bank.order.filter(id=>IM.bank.q[id].elig&&!IM.bank.q[id].partial&&!IM.st.ans[id])[0]; const Q=IM.bank.q[id]; IM.record(Q,Q.opts.map(o=>o.o).find(l=>Q.keys.indexOf(l)<0),3000); IM.toggleMark(id); IM.flush(); return id; });
+  const wid=await A.p.evaluate(()=>{ const id=IM.bank.order.filter(id=>IM.bank.q[id].elig&&!IM.bank.q[id].partial&&!IM.st.ans[id])[0]; const Q=IM.bank.q[id]; IM.record(Q,Q.opts.map(o=>o.o).find(l=>Q.keys.indexOf(l)<0),3000); IM.papySet('main',id,true); IM.flush(); return id; });
   ok(await waitFor(B.p,(id)=>!!IM.st.wrong[id]&&!!IM.st.marks[id],wid,12000),'B sees the wrong answer and the mark A made');
-  await B.p.evaluate((id)=>{ const Q=IM.bank.q[id]; IM.record(Q,Q.keys[0],3000); IM.toggleMark(id); IM.flush(); },wid);
+  await B.p.evaluate((id)=>{ const Q=IM.bank.q[id]; IM.record(Q,Q.keys[0],3000); IM.papySet('main',id,false); IM.flush(); },wid);
   ok(await waitFor(A.p,(id)=>!IM.st.marks[id]&&!!IM.st.wrong[id]&&IM.st.ans[id].lo===1,wid,12000),'A sees the right answer and the removed mark, and the mistake STAYS in the wrong pan (kept until the student removes it)');
   await B.p.evaluate((id)=>{ delete IM.st.wrong[id]; IM.save('wrong'); IM.emit('answer'); IM.flush(); },wid);
   ok(await waitFor(A.p,(id)=>!IM.st.wrong[id]&&!IM.st.marks[id],wid,12000),'A sees the manual removal from the pan (deletions propagate)');

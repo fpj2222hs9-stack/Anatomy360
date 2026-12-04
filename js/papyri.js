@@ -176,12 +176,8 @@ function chooser(qid,done){
   }
   paintList(); paintAdd();
 }
-/* من غير برديات شخصية الزرار شغّال زي زمان (بردية واحدة). أول ما يبقى فيه أكتر من بردية بيفتح اختيار البردية */
-var legacyToggle=IM.toggleMark;
-IM.toggleMark=function(id,done){
-  if(!IM.papyList().length){ var r=legacyToggle(id); if(done) done(r); return r; }
-  chooser(id,done);
-};
+/* زرار «احفظ في البردية» بيفتح قايمة البرديات دايمًا (العامة + برديات الطالب + بردية جديدة)، والطالب يختار يحفظ السؤال في أنهي بردية */
+IM.toggleMark=function(id,done){ chooser(id,done); };
 
 /* زرار «البردية» في الشريط بيفتح المنيو بدل ما يروح صفحة */
 document.addEventListener('click',function(e){
