@@ -1,0 +1,6700 @@
+{
+ "qs": [
+  {
+   "n": 1,
+   "stem": "The system that controls smooth muscle, cardiac muscle, and gland activity is the:",
+   "opts": [
+    [
+     "a",
+     "Somatic nervous system"
+    ],
+    [
+     "b",
+     "Autonomic nervous system"
+    ],
+    [
+     "c",
+     "Skeletal division"
+    ],
+    [
+     "d",
+     "Sensory nervous system"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 3,
+   "key": "B"
+  },
+  {
+   "n": 2,
+   "stem": "One of the following is not supplied by the autonomic nervous system:",
+   "opts": [
+    [
+     "a",
+     "Heart"
+    ],
+    [
+     "b",
+     "Lungs"
+    ],
+    [
+     "c",
+     "Stomach"
+    ],
+    [
+     "d",
+     "Skeletal muscles"
+    ],
+    [
+     "e",
+     "Iris"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 3,
+   "key": "D"
+  },
+  {
+   "n": 3,
+   "stem": "The peripheral nervous system includes the:",
+   "opts": [
+    [
+     "a",
+     "Somatic nervous system"
+    ],
+    [
+     "b",
+     "Brain"
+    ],
+    [
+     "c",
+     "Spinal cord"
+    ],
+    [
+     "d",
+     "Nuclei"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 3,
+   "key": "A"
+  },
+  {
+   "n": 4,
+   "stem": "Which of the following structures is a component of the reflex arc?",
+   "opts": [
+    [
+     "a",
+     "Afferent neuron"
+    ],
+    [
+     "b",
+     "Efferent neuron"
+    ],
+    [
+     "c",
+     "Sensory receptor"
+    ],
+    [
+     "d",
+     "Effector organ"
+    ],
+    [
+     "e",
+     "All of the above"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 3,
+   "key": "E"
+  },
+  {
+   "n": 5,
+   "stem": "The somatic nervous system is part of the:",
+   "opts": [
+    [
+     "a",
+     "Sympathetic nervous system"
+    ],
+    [
+     "b",
+     "Parasympathetic nervous system"
+    ],
+    [
+     "c",
+     "Autonomic nervous system"
+    ],
+    [
+     "d",
+     "None of the above"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 3,
+   "key": "D"
+  },
+  {
+   "n": 6,
+   "stem": "The following reflexes are all autonomic, except:",
+   "opts": [
+    [
+     "a",
+     "Salivary secretion"
+    ],
+    [
+     "b",
+     "Micturition"
+    ],
+    [
+     "c",
+     "Flexion of the arm following a painful stimulus"
+    ],
+    [
+     "d",
+     "Acceleration of the heart"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 3,
+   "key": "C"
+  },
+  {
+   "n": 7,
+   "stem": "What is the autonomic nervous system?",
+   "opts": [
+    [
+     "a",
+     "Part of the central nervous system independent of the will"
+    ],
+    [
+     "b",
+     "The efferent pathway to the viscera (all fibers connecting the CNS to glands, smooth muscles and heart)"
+    ],
+    [
+     "c",
+     "All efferent fibers in the body except those to smooth muscle"
+    ],
+    [
+     "d",
+     "Afferent (sensory) fibers from the bone"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 4,
+   "key": "B"
+  },
+  {
+   "n": 8,
+   "stem": "The autonomic nervous system differs from the somatic nervous system in that it:",
+   "opts": [
+    [
+     "a",
+     "Has a preganglionic neuron which comes out of the CNS and a postganglionic neuron which supplies the organ"
+    ],
+    [
+     "b",
+     "Originates from all segments of the spinal cord"
+    ],
+    [
+     "c",
+     "Has no control on the heart"
+    ],
+    [
+     "d",
+     "Originates from the anterior horn cells"
+    ],
+    [
+     "e",
+     "Releases one type of chemical transmitter only"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 4,
+   "key": "A"
+  },
+  {
+   "n": 9,
+   "stem": "The efferent pathway of the ANS generally contains …… neuron(s).",
+   "opts": [
+    [
+     "a",
+     "1"
+    ],
+    [
+     "b",
+     "2"
+    ],
+    [
+     "c",
+     "3"
+    ],
+    [
+     "d",
+     "4"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 4,
+   "key": "B"
+  },
+  {
+   "n": 10,
+   "stem": "Concerning the autonomic nervous system:",
+   "opts": [
+    [
+     "a",
+     "It supplies voluntary organs"
+    ],
+    [
+     "b",
+     "It is an efferent two-neuron system"
+    ],
+    [
+     "c",
+     "It is an efferent one-neuron system"
+    ],
+    [
+     "d",
+     "It is part of the somatic nervous system"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 4,
+   "key": "B"
+  },
+  {
+   "n": 11,
+   "stem": "About the autonomic nervous system, all are true, except:",
+   "opts": [
+    [
+     "a",
+     "It contains preganglionic neurons"
+    ],
+    [
+     "b",
+     "It has a sympathetic subdivision"
+    ],
+    [
+     "c",
+     "It innervates skeletal muscles"
+    ],
+    [
+     "d",
+     "It has a parasympathetic subdivision"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 4,
+   "key": "C"
+  },
+  {
+   "n": 12,
+   "stem": "A nodular body which contains large numbers of neuronal cell bodies and is located within the peripheral nervous system is called a:",
+   "opts": [
+    [
+     "a",
+     "Ganglion"
+    ],
+    [
+     "b",
+     "Nerve"
+    ],
+    [
+     "c",
+     "Nucleus"
+    ],
+    [
+     "d",
+     "Tract"
+    ],
+    [
+     "e",
+     "Plexus"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 5,
+   "key": "A"
+  },
+  {
+   "n": 13,
+   "stem": "Autonomic ganglia are:",
+   "opts": [
+    [
+     "a",
+     "Present inside the CNS"
+    ],
+    [
+     "b",
+     "Distribution centers"
+    ],
+    [
+     "c",
+     "3 types"
+    ],
+    [
+     "d",
+     "Site of relay between 8 – 9 preganglionic and one postganglionic neurons"
+    ],
+    [
+     "e",
+     "Contain the cell bodies of preganglionic neurons"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 5,
+   "key": "B"
+  },
+  {
+   "n": 14,
+   "stem": "The autonomic ganglia:",
+   "opts": [
+    [
+     "a",
+     "Are 5 types"
+    ],
+    [
+     "b",
+     "Are the sites of relay of afferent neurons"
+    ],
+    [
+     "c",
+     "Function as distributing centers"
+    ],
+    [
+     "d",
+     "Are located inside the CNS"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 5,
+   "key": "C"
+  },
+  {
+   "n": 15,
+   "stem": "Concerning the adrenal medulla, all of the following are true, except:",
+   "opts": [
+    [
+     "a",
+     "It acts in emergency situations"
+    ],
+    [
+     "b",
+     "It secretes epinephrine 80% and norepinephrine 20%"
+    ],
+    [
+     "c",
+     "It augments and prolongs the effect of sympathetic stimulation"
+    ],
+    [
+     "d",
+     "It is a modified sympathetic ganglion"
+    ],
+    [
+     "e",
+     "It receives preganglionic fibers from the anterior horn cells of the lower thoracic segments of the spinal cord"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 5,
+   "key": "E"
+  },
+  {
+   "n": 16,
+   "stem": "The adrenal medulla:",
+   "opts": [
+    [
+     "a",
+     "Has both alpha and beta adrenergic receptors"
+    ],
+    [
+     "b",
+     "Has cholinergic receptors"
+    ],
+    [
+     "c",
+     "Releases more norepinephrine than epinephrine"
+    ],
+    [
+     "d",
+     "Is activated by adrenergic receptor agonists"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 5,
+   "key": "B"
+  },
+  {
+   "n": 17,
+   "stem": "The adrenal medulla:",
+   "opts": [
+    [
+     "a",
+     "Receives preganglionic parasympathetic fibers"
+    ],
+    [
+     "b",
+     "Secretes 80% norepinephrine and 20% epinephrine"
+    ],
+    [
+     "c",
+     "Is stimulated by acetylcholine"
+    ],
+    [
+     "d",
+     "Its stimulation increases intestinal motility"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 5,
+   "key": "C"
+  },
+  {
+   "n": 18,
+   "stem": "All of the following about the adrenal medulla are true, except:",
+   "opts": [
+    [
+     "a",
+     "It is a modified sympathetic ganglion"
+    ],
+    [
+     "b",
+     "It secretes more noradrenaline than adrenaline"
+    ],
+    [
+     "c",
+     "It releases epinephrine into the circulating blood"
+    ],
+    [
+     "d",
+     "It is innervated by sympathetic cholinergic fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 6,
+   "key": "B"
+  },
+  {
+   "n": 19,
+   "stem": "Autonomic ganglia are characterized by all of the following, except:",
+   "opts": [
+    [
+     "a",
+     "They act as distributing centers"
+    ],
+    [
+     "b",
+     "They are a group of cell bodies of neurons outside the CNS"
+    ],
+    [
+     "c",
+     "Paravertebral ganglia are the site of relay of parasympathetic fibers"
+    ],
+    [
+     "d",
+     "Terminal ganglia are the site of relay of parasympathetic fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 6,
+   "key": "C"
+  },
+  {
+   "n": 20,
+   "stem": "The adrenal medulla:",
+   "opts": [
+    [
+     "a",
+     "Secretes mainly during rest and sleep"
+    ],
+    [
+     "b",
+     "Secretes noradrenaline as 80% of its secretion"
+    ],
+    [
+     "c",
+     "Augments the sympathetic effects"
+    ],
+    [
+     "d",
+     "Receives postganglionic cholinergic fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 6,
+   "key": "C"
+  },
+  {
+   "n": 21,
+   "stem": "Cells of the adrenal medulla receive synaptic input from which type of neuron?",
+   "opts": [
+    [
+     "a",
+     "Preganglionic sympathetic"
+    ],
+    [
+     "b",
+     "Postganglionic sympathetic"
+    ],
+    [
+     "c",
+     "Preganglionic parasympathetic"
+    ],
+    [
+     "d",
+     "Postganglionic parasympathetic"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 6,
+   "key": "A"
+  },
+  {
+   "n": 22,
+   "stem": "Regarding autonomic ganglia:",
+   "opts": [
+    [
+     "a",
+     "Terminal ganglia are modified sympathetic ganglia"
+    ],
+    [
+     "b",
+     "They are relay stations for all preganglionic fibers passing through them"
+    ],
+    [
+     "c",
+     "Adrenal medulla is supplied by preganglionic adrenergic fibers"
+    ],
+    [
+     "d",
+     "Terminal ganglia can be present in the viscera"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q1"
+   ],
+   "star": true,
+   "page": 6,
+   "key": "D"
+  },
+  {
+   "n": 23,
+   "stem": "Which of the following is correct about the autonomic ganglia?",
+   "opts": [
+    [
+     "a",
+     "They are a part of the central nervous system"
+    ],
+    [
+     "b",
+     "They act as distributing centers"
+    ],
+    [
+     "c",
+     "Terminal ganglia are ganglia for the sympathetic system"
+    ],
+    [
+     "d",
+     "Adrenal medulla is considered a parasympathetic ganglion"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q31"
+   ],
+   "star": true,
+   "page": 6,
+   "key": "B"
+  },
+  {
+   "n": 24,
+   "stem": "Ciliary ganglion is considered as:",
+   "opts": [
+    [
+     "a",
+     "Sympathetic collateral ganglion"
+    ],
+    [
+     "b",
+     "Parasympathetic terminal ganglion"
+    ],
+    [
+     "c",
+     "Parasympathetic collateral ganglion"
+    ],
+    [
+     "d",
+     "Sympathetic terminal ganglion"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q43 Nov 2023 · Q40"
+   ],
+   "star": true,
+   "page": 6,
+   "key": "C"
+  },
+  {
+   "n": 25,
+   "stem": "Regarding autonomic ganglia:",
+   "opts": [
+    [
+     "a",
+     "Contain the cell bodies of preganglionic neurons"
+    ],
+    [
+     "b",
+     "Are collections of neurons inside the CNS"
+    ],
+    [
+     "c",
+     "Are the site of relay between one preganglionic and 8 – 9 postganglionic fibers"
+    ],
+    [
+     "d",
+     "Terminal ganglia are modified sympathetic ganglia"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 7,
+   "key": "C"
+  },
+  {
+   "n": 26,
+   "stem": "The sympathetic preganglionic nerve fibers:",
+   "opts": [
+    [
+     "a",
+     "Arise from the cervical segments of the spinal cord"
+    ],
+    [
+     "b",
+     "Originate at the autonomic ganglia"
+    ],
+    [
+     "c",
+     "Are myelinated nerve fibers belonging to the B group of nerve fibers"
+    ],
+    [
+     "d",
+     "Those supplying the abdominal viscera relay in the sympathetic chain"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 8,
+   "key": "C"
+  },
+  {
+   "n": 27,
+   "stem": "Damage to the left cervical sympathetic chain ganglia (Horner's syndrome) produces:",
+   "opts": [
+    [
+     "a",
+     "Increased sweat secretion on the left side of the face"
+    ],
+    [
+     "b",
+     "Pale skin on the left side of the face"
+    ],
+    [
+     "c",
+     "Ptosis on the left side"
+    ],
+    [
+     "d",
+     "Pupil dilation of the left eye"
+    ],
+    [
+     "e",
+     "Inhibition of salivary gland secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 8,
+   "key": "C"
+  },
+  {
+   "n": 28,
+   "stem": "Dropping of the eyelid (ptosis) is caused by damage to:",
+   "opts": [
+    [
+     "a",
+     "The third cranial nerve"
+    ],
+    [
+     "b",
+     "The parasympathetic supply to the eye"
+    ],
+    [
+     "c",
+     "The sympathetic supply to the eye"
+    ],
+    [
+     "d",
+     "A lesion in lumbar 2, 3"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 8,
+   "key": "C"
+  },
+  {
+   "n": 29,
+   "stem": "Sympathetic stimulation of the iris causes:",
+   "opts": [
+    [
+     "a",
+     "Astigmatism"
+    ],
+    [
+     "b",
+     "Pupillary constriction"
+    ],
+    [
+     "c",
+     "Pupillary dilation"
+    ],
+    [
+     "d",
+     "Vitreous secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 8,
+   "key": "C"
+  },
+  {
+   "n": 30,
+   "stem": "Generalized sympathetic activity is characterized by the following, except:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the radial muscle in the iris"
+    ],
+    [
+     "b",
+     "Increased urinary excretion of catecholamines"
+    ],
+    [
+     "c",
+     "Lipolysis in adipose tissue"
+    ],
+    [
+     "d",
+     "Decreased conduction rate in the atrioventricular muscle"
+    ],
+    [
+     "e",
+     "Contraction of sphincteric smooth muscles of the gastrointestinal tract"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 8,
+   "key": "D"
+  },
+  {
+   "n": 31,
+   "stem": "Stimulation of the greater splanchnic nerve produces:",
+   "opts": [
+    [
+     "a",
+     "Increased motility of the stomach and upper half of the small intestine"
+    ],
+    [
+     "b",
+     "Inhibition of micturition"
+    ],
+    [
+     "c",
+     "Increased blood levels of both glucose and catecholamines"
+    ],
+    [
+     "d",
+     "V.C. of the blood vessels in the erectile tissue of both males and females"
+    ],
+    [
+     "e",
+     "Increased secretion by both the stomach and pancreas"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 8,
+   "key": "C"
+  },
+  {
+   "n": 32,
+   "stem": "Preganglionic sympathetic nerve fibers:",
+   "opts": [
+    [
+     "a",
+     "Are found in somatic nerves (e.g., median and ulnar nerves)"
+    ],
+    [
+     "b",
+     "Are present in the short ciliary nerves"
+    ],
+    [
+     "c",
+     "Are non-myelinated"
+    ],
+    [
+     "d",
+     "Are found in the greater splanchnic nerves"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 9,
+   "key": "D"
+  },
+  {
+   "n": 33,
+   "stem": "The sympathetic supply is not responsible for:",
+   "opts": [
+    [
+     "a",
+     "Constriction of the pupil"
+    ],
+    [
+     "b",
+     "Erection of hair"
+    ],
+    [
+     "c",
+     "Secretion of eccrine sweat glands"
+    ],
+    [
+     "d",
+     "Dilatation of skeletal muscle blood vessels"
+    ],
+    [
+     "e",
+     "Spleen contraction"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 9,
+   "key": "A"
+  },
+  {
+   "n": 34,
+   "stem": "The following about the sympathetic nervous system is true, except:",
+   "opts": [
+    [
+     "a",
+     "All its preganglionic fibers are cholinergic"
+    ],
+    [
+     "b",
+     "It is involved in stress and emergency conditions"
+    ],
+    [
+     "c",
+     "It has a V.D. effect on skeletal muscle blood vessels during rest"
+    ],
+    [
+     "d",
+     "Its stimulation increases the cardiac properties"
+    ],
+    [
+     "e",
+     "Its stimulation causes urine retention"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 9,
+   "key": "C"
+  },
+  {
+   "n": 35,
+   "stem": "Increased release of norepinephrine from the sympathetic nerves in the heart would:",
+   "opts": [
+    [
+     "a",
+     "Increase heart rate"
+    ],
+    [
+     "b",
+     "Decrease heart rate"
+    ],
+    [
+     "c",
+     "Directly dilate coronary vessels"
+    ],
+    [
+     "d",
+     "Decrease the force of cardiac contraction"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 9,
+   "key": "A"
+  },
+  {
+   "n": 36,
+   "stem": "A lesion in the cervical sympathetic chain (Horner's syndrome) causes:",
+   "opts": [
+    [
+     "a",
+     "Increased sweating"
+    ],
+    [
+     "b",
+     "Drooping of the upper eyelid (ptosis)"
+    ],
+    [
+     "c",
+     "V.C. of the skin blood vessels (leading to pallor)"
+    ],
+    [
+     "d",
+     "Mydriasis (dilatation of the pupil)"
+    ],
+    [
+     "e",
+     "Inhibition of salivary gland secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 9,
+   "key": "B"
+  },
+  {
+   "n": 37,
+   "stem": "Stimulation of the sympathetic nervous system causes:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the ciliary muscle for near vision"
+    ],
+    [
+     "b",
+     "Mostly generalized actions affecting many systems"
+    ],
+    [
+     "c",
+     "Bronchoconstriction"
+    ],
+    [
+     "d",
+     "Decreased glycogenolysis and lipolysis"
+    ],
+    [
+     "e",
+     "Increased gastric HCl and pepsin secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 9,
+   "key": "B"
+  },
+  {
+   "n": 38,
+   "stem": "Generalized sympathetic activity is characterized by the following, except:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the radial muscle in the iris"
+    ],
+    [
+     "b",
+     "A raised blood level of catecholamines"
+    ],
+    [
+     "c",
+     "Constriction of blood vessels in the skin"
+    ],
+    [
+     "d",
+     "A fall in the blood glucose level"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 10,
+   "key": "D"
+  },
+  {
+   "n": 39,
+   "stem": "Sympathetic postganglionic neurons supplying intra-abdominal viscera originate from:",
+   "opts": [
+    [
+     "a",
+     "The lower 7 thoracic ganglia of the sympathetic chain"
+    ],
+    [
+     "b",
+     "The lower 7 thoracic segments of the spinal cord"
+    ],
+    [
+     "c",
+     "The collateral ganglia"
+    ],
+    [
+     "d",
+     "Terminal ganglia in the walls of the viscera"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 10,
+   "key": "C"
+  },
+  {
+   "n": 40,
+   "stem": "Sympathetic stimulation produces:",
+   "opts": [
+    [
+     "a",
+     "An increase in motility of the stomach"
+    ],
+    [
+     "b",
+     "Constriction of the pupils"
+    ],
+    [
+     "c",
+     "Dilatation of cutaneous blood vessels"
+    ],
+    [
+     "d",
+     "An increase in blood glucose level"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 10,
+   "key": "D"
+  },
+  {
+   "n": 41,
+   "stem": "Stimulation of the cervical sympathetic division causes:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the pupil dilator muscle"
+    ],
+    [
+     "b",
+     "Vasodilation of skin blood vessels"
+    ],
+    [
+     "c",
+     "Trophic salivary secretion"
+    ],
+    [
+     "d",
+     "a and c are correct"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 10,
+   "key": "D"
+  },
+  {
+   "n": 42,
+   "stem": "Sympathetic nerve activity:",
+   "opts": [
+    [
+     "a",
+     "Prepares the human body for stressful conditions"
+    ],
+    [
+     "b",
+     "Always causes contraction of smooth muscles"
+    ],
+    [
+     "c",
+     "Causes relaxation of the dilator muscle of the eye to dilate the pupil"
+    ],
+    [
+     "d",
+     "Relaxes smooth muscles of the intestinal wall and sphincters"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 10,
+   "key": "A"
+  },
+  {
+   "n": 43,
+   "stem": "Regarding the greater splanchnic nerve, all are true, except:",
+   "opts": [
+    [
+     "a",
+     "It is formed of postganglionic fibers"
+    ],
+    [
+     "b",
+     "It is formed of preganglionic sympathetic fibers"
+    ],
+    [
+     "c",
+     "It carries sympathetic fibers which cause contraction of the splenic capsule"
+    ],
+    [
+     "d",
+     "It supplies abdominal organs causing contraction of the pyloric sphincter"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 10,
+   "key": "A"
+  },
+  {
+   "n": 44,
+   "stem": "The greater splanchnic nerve:",
+   "opts": [
+    [
+     "a",
+     "Belongs to the sympathetic system"
+    ],
+    [
+     "b",
+     "Increases contraction of the wall of the gastrointestinal tract and inhibits its sphincters"
+    ],
+    [
+     "c",
+     "Decreases glycogenolysis in the liver"
+    ],
+    [
+     "d",
+     "Produces dilatation of the bronchi"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 10,
+   "key": "A"
+  },
+  {
+   "n": 45,
+   "stem": "In Horner's syndrome, all are correct, except:",
+   "opts": [
+    [
+     "a",
+     "The upper eyelid is elevated"
+    ],
+    [
+     "b",
+     "The skin is dry and red"
+    ],
+    [
+     "c",
+     "Miosis"
+    ],
+    [
+     "d",
+     "Enophthalmos"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 11,
+   "key": "A"
+  },
+  {
+   "n": 46,
+   "stem": "Stimulation of the sympathetic supply to the lung causes all, except:",
+   "opts": [
+    [
+     "a",
+     "Inhibition of bronchial secretion"
+    ],
+    [
+     "b",
+     "Bronchoconstriction"
+    ],
+    [
+     "c",
+     "Pulmonary vasoconstriction"
+    ],
+    [
+     "d",
+     "Better ventilation"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 11,
+   "key": "B"
+  },
+  {
+   "n": 47,
+   "stem": "Sympathetic fibers to the abdominal viscera:",
+   "opts": [
+    [
+     "a",
+     "Originate from lateral horn cells of the upper 6 thoracic segments"
+    ],
+    [
+     "b",
+     "Supplying the adrenal medulla secrete norepinephrine from their ends"
+    ],
+    [
+     "c",
+     "Increase the blood glucose level by decreasing liver glycogen"
+    ],
+    [
+     "d",
+     "Produce inhibition of plain muscles and sphincters of the small intestine"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 11,
+   "key": "C"
+  },
+  {
+   "n": 48,
+   "stem": "Sympathetic fibers to the pelvic viscera:",
+   "opts": [
+    [
+     "a",
+     "Produce ejaculation of semen and shrinkage of the penis"
+    ],
+    [
+     "b",
+     "Originate from all lumbar and upper 2 sacral segments"
+    ],
+    [
+     "c",
+     "Produce vasodilation of pelvic blood vessels"
+    ],
+    [
+     "d",
+     "Inhibit defecation and mediate micturition"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 11,
+   "key": "A"
+  },
+  {
+   "n": 49,
+   "stem": "Sympathetic fibers to the head and neck:",
+   "opts": [
+    [
+     "a",
+     "Relax the ciliary muscle to increase the power of the lens to see far objects"
+    ],
+    [
+     "b",
+     "Cause vasodilation of skin blood vessels to increase sweat secretion"
+    ],
+    [
+     "c",
+     "Increase cerebral blood flow and produce mental alertness"
+    ],
+    [
+     "d",
+     "Contract muscles of the lower eyelid to increase the field of vision"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 11,
+   "key": "C"
+  },
+  {
+   "n": 50,
+   "stem": "Which of the following is controlled by sympathetic innervation?",
+   "opts": [
+    [
+     "a",
+     "Sweating in fight or flight situations"
+    ],
+    [
+     "b",
+     "Digestion after a big meal"
+    ],
+    [
+     "c",
+     "Accommodation of the eye to near vision"
+    ],
+    [
+     "d",
+     "Evacuation of the urinary bladder under resting conditions"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 11,
+   "key": "A"
+  },
+  {
+   "n": 51,
+   "stem": "The sympathetic nervous system originates from the:",
+   "opts": [
+    [
+     "a",
+     "Cranial nerves"
+    ],
+    [
+     "b",
+     "Thoraco-lumbar segments"
+    ],
+    [
+     "c",
+     "Sacral segments"
+    ],
+    [
+     "d",
+     "Cervical segments"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 11,
+   "key": "B"
+  },
+  {
+   "n": 52,
+   "stem": "The sympathetic nervous system causes:",
+   "opts": [
+    [
+     "a",
+     "Decreased heart rate"
+    ],
+    [
+     "b",
+     "Vasodilatation of abdominal blood vessels"
+    ],
+    [
+     "c",
+     "Retention of urine"
+    ],
+    [
+     "d",
+     "Increased salivary secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 12,
+   "key": "C"
+  },
+  {
+   "n": 53,
+   "stem": "Which spinal cord level contains the entire population of preganglionic sympathetic neurons?",
+   "opts": [
+    [
+     "a",
+     "C5 – T1"
+    ],
+    [
+     "b",
+     "C3 – C5"
+    ],
+    [
+     "c",
+     "S2 – S4"
+    ],
+    [
+     "d",
+     "T1 – L2"
+    ],
+    [
+     "e",
+     "T6 – L1"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 12,
+   "key": "D"
+  },
+  {
+   "n": 54,
+   "stem": "The preganglionic sympathetic nerve fibers that arise from T1 and T2 spinal segments and are going to supply the head and neck relay in which of the following ganglia?",
+   "opts": [
+    [
+     "a",
+     "Otic ganglia"
+    ],
+    [
+     "b",
+     "Ciliary ganglia"
+    ],
+    [
+     "c",
+     "Cervical ganglia"
+    ],
+    [
+     "d",
+     "Terminal ganglia"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q42"
+   ],
+   "star": true,
+   "page": 12,
+   "key": "C"
+  },
+  {
+   "n": 55,
+   "stem": "The Greater splanchnic nerve:",
+   "opts": [
+    [
+     "a",
+     "Is formed of postganglionic fibers"
+    ],
+    [
+     "b",
+     "Carries sympathetic fibers which cause erection of the male genital organ"
+    ],
+    [
+     "c",
+     "Produces dilatation of bronchi"
+    ],
+    [
+     "d",
+     "Supplies abdominal organs, causing contraction of the splenic capsule"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q3"
+   ],
+   "star": true,
+   "page": 12,
+   "key": "D"
+  },
+  {
+   "n": 56,
+   "stem": "The sympathetic response in a “fight or flight” reaction causes a decrease in the:",
+   "opts": [
+    [
+     "a",
+     "Resistance of the airway"
+    ],
+    [
+     "b",
+     "Arterial blood pressure"
+    ],
+    [
+     "c",
+     "Diameter of the pupil"
+    ],
+    [
+     "d",
+     "Blood glucose"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q2"
+   ],
+   "star": true,
+   "page": 12,
+   "key": "A"
+  },
+  {
+   "n": 57,
+   "stem": "While driving, you narrowly avoid a car accident by slamming on the brakes. Your heart rate is accelerated when you come to a stop. Which of the following physiologic parameters will be decreased in response to this experience?",
+   "opts": [
+    [
+     "a",
+     "Airway resistance"
+    ],
+    [
+     "b",
+     "Pupil diameter"
+    ],
+    [
+     "c",
+     "Systolic blood pressure"
+    ],
+    [
+     "d",
+     "Vascular resistance"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q36"
+   ],
+   "star": true,
+   "page": 12,
+   "key": "A"
+  },
+  {
+   "n": 58,
+   "stem": "Stimulation of sympathetic supply to the lung causes:",
+   "opts": [
+    [
+     "a",
+     "Pulmonary vasoconstriction"
+    ],
+    [
+     "b",
+     "Increased bronchial secretion"
+    ],
+    [
+     "c",
+     "Bronchoconstriction"
+    ],
+    [
+     "d",
+     "Increased resistance for air flow"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q5"
+   ],
+   "star": true,
+   "page": 13,
+   "key": "A"
+  },
+  {
+   "n": 59,
+   "stem": "Sympathetic supply to pelvic viscera produces:",
+   "opts": [
+    [
+     "a",
+     "Increase in the blood glucose level"
+    ],
+    [
+     "b",
+     "Evacuation of the gall bladder"
+    ],
+    [
+     "c",
+     "Micturition"
+    ],
+    [
+     "d",
+     "Contraction of internal anal and urethral sphincters"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q6"
+   ],
+   "star": true,
+   "page": 13,
+   "key": "D"
+  },
+  {
+   "n": 60,
+   "stem": "A lesion in the cervical sympathetic chain (Horner’s syndrome) causes:",
+   "opts": [
+    [
+     "a",
+     "The upper eyelid is elevated"
+    ],
+    [
+     "b",
+     "Increased sweating"
+    ],
+    [
+     "c",
+     "Miosis (constriction of the pupil)"
+    ],
+    [
+     "d",
+     "Inhibition of salivary gland secretion"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q4"
+   ],
+   "star": true,
+   "page": 13,
+   "key": "C"
+  },
+  {
+   "n": 61,
+   "stem": "Which one of the following is a manifestation of Horner’s syndrome?",
+   "opts": [
+    [
+     "a",
+     "Constriction of the pupil (miosis)"
+    ],
+    [
+     "b",
+     "Loss of sensation on the affected side"
+    ],
+    [
+     "c",
+     "More sweating on the affected side"
+    ],
+    [
+     "d",
+     "Vasoconstriction of facial blood vessels"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q37"
+   ],
+   "star": true,
+   "page": 13,
+   "key": "A"
+  },
+  {
+   "n": 62,
+   "stem": "Stimulation of the sympathetic nervous system:",
+   "opts": [
+    [
+     "a",
+     "Causes vasoconstriction of coronary blood vessels"
+    ],
+    [
+     "b",
+     "Relaxes the dilator pupillae muscle of the eye to dilate the pupil"
+    ],
+    [
+     "c",
+     "Stimulates the secretion of large amounts of diluted watery saliva"
+    ],
+    [
+     "d",
+     "Relaxes smooth muscles of the wall and contracts sphincters of the gastrointestinal tract"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 13,
+   "key": "D"
+  },
+  {
+   "n": 63,
+   "stem": "Damage to the left cervical sympathetic chain ganglia produces:",
+   "opts": [
+    [
+     "a",
+     "Increased sweat secretion on the left side of the face"
+    ],
+    [
+     "b",
+     "Warm and red skin on the left side of the face"
+    ],
+    [
+     "c",
+     "Pupillary constriction of the right eye"
+    ],
+    [
+     "d",
+     "Ptosis of the right eye"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 13,
+   "key": "B"
+  },
+  {
+   "n": 64,
+   "stem": "The sympathetic response in a “fight or flight” reaction causes a decrease in the:",
+   "opts": [
+    [
+     "a",
+     "Arterial blood pressure"
+    ],
+    [
+     "b",
+     "Diameter of the pupil"
+    ],
+    [
+     "c",
+     "Diameter of skin blood vessels"
+    ],
+    [
+     "d",
+     "Blood glucose concentration"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 14,
+   "key": "C"
+  },
+  {
+   "n": 65,
+   "stem": "Preganglionic sympathetic fibers to the head and neck:",
+   "opts": [
+    [
+     "a",
+     "Originate from lateral horn cells of the upper 4 thoracic segments"
+    ],
+    [
+     "b",
+     "Relay in the cervical ganglia of the paravertebral sympathetic chain"
+    ],
+    [
+     "c",
+     "Relay in the ciliary ganglia of the eye"
+    ],
+    [
+     "d",
+     "Relay in terminal ganglia situated in the head and neck"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 14,
+   "key": "B"
+  },
+  {
+   "n": 66,
+   "stem": "Stimulation of the greater splanchnic nerve produces:",
+   "opts": [
+    [
+     "a",
+     "Increased motility of the plain muscles of the wall of the stomach"
+    ],
+    [
+     "b",
+     "Excessive secretion of gastric juice"
+    ],
+    [
+     "c",
+     "Decreased blood glucose level"
+    ],
+    [
+     "d",
+     "Secretion of epinephrine and norepinephrine by the adrenal medulla directly into the blood"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 14,
+   "key": "D"
+  },
+  {
+   "n": 67,
+   "stem": "The two major divisions of the autonomic system are the sympathetic and parasympathetic. Where do parasympathetic fibers originate?",
+   "opts": [
+    [
+     "a",
+     "The thoraco-lumbar spinal region"
+    ],
+    [
+     "b",
+     "The cranial and sacral regions"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 15,
+   "key": "B"
+  },
+  {
+   "n": 68,
+   "stem": "The efferent nerves that stimulate salivary secretion include:",
+   "opts": [
+    [
+     "a",
+     "Chorda tympani"
+    ],
+    [
+     "b",
+     "Sympathetic nerves"
+    ],
+    [
+     "c",
+     "Vagus nerve"
+    ],
+    [
+     "d",
+     "Glossopharyngeal nerve"
+    ],
+    [
+     "e",
+     "Both a and d"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 15,
+   "key": "E"
+  },
+  {
+   "n": 69,
+   "stem": "Salivary secretion caused by parasympathetic stimulation is:",
+   "opts": [
+    [
+     "a",
+     "Watery"
+    ],
+    [
+     "b",
+     "Small in volume"
+    ],
+    [
+     "c",
+     "Rich in mucus"
+    ],
+    [
+     "d",
+     "Poor in amylase"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 15,
+   "key": "A"
+  },
+  {
+   "n": 70,
+   "stem": "The action of the parasympathetic on the salivary glands is:",
+   "opts": [
+    [
+     "a",
+     "Vasoconstriction and secretion"
+    ],
+    [
+     "b",
+     "Vasodilation and secretion"
+    ],
+    [
+     "c",
+     "Vasodilation and inhibition of secretion"
+    ],
+    [
+     "d",
+     "Secretion of a small amount of viscous saliva"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 15,
+   "key": "B"
+  },
+  {
+   "n": 71,
+   "stem": "One of the following is not supplied by parasympathetic fibers:",
+   "opts": [
+    [
+     "a",
+     "Atria"
+    ],
+    [
+     "b",
+     "Ventricles"
+    ],
+    [
+     "c",
+     "Gall bladder"
+    ],
+    [
+     "d",
+     "Salivary glands"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 15,
+   "key": "B"
+  },
+  {
+   "n": 72,
+   "stem": "Blockade of parasympathetic activity causes a reduction in:",
+   "opts": [
+    [
+     "a",
+     "Sweat production"
+    ],
+    [
+     "b",
+     "Heart rate"
+    ],
+    [
+     "c",
+     "Strength of skeletal muscle contraction"
+    ],
+    [
+     "d",
+     "Salivation"
+    ],
+    [
+     "e",
+     "Lipolysis"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 15,
+   "key": "D"
+  },
+  {
+   "n": 73,
+   "stem": "The efferent impulses that stimulate salivary secretion proceed along all the following nerves, except the:",
+   "opts": [
+    [
+     "a",
+     "Chorda tympani"
+    ],
+    [
+     "b",
+     "Sympathetic nerves"
+    ],
+    [
+     "c",
+     "Oculomotor nerve"
+    ],
+    [
+     "d",
+     "Glossopharyngeal nerve"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 16,
+   "key": "C"
+  },
+  {
+   "n": 74,
+   "stem": "Most of the parasympathetic outflow is provided by:",
+   "opts": [
+    [
+     "a",
+     "The pelvic nerves"
+    ],
+    [
+     "b",
+     "The vagus nerve"
+    ],
+    [
+     "c",
+     "The collateral ganglia"
+    ],
+    [
+     "d",
+     "The glossopharyngeal nerve"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 16,
+   "key": "B"
+  },
+  {
+   "n": 75,
+   "stem": "About the vagus nerve, all the following are true, except:",
+   "opts": [
+    [
+     "a",
+     "It originates mainly from the medulla oblongata"
+    ],
+    [
+     "b",
+     "It contains parasympathetic preganglionic fibers"
+    ],
+    [
+     "c",
+     "It has no direct effect on ventricular contraction"
+    ],
+    [
+     "d",
+     "It causes increased peristaltic movements of the intestinal wall"
+    ],
+    [
+     "e",
+     "It produces micturition"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 16,
+   "key": "E"
+  },
+  {
+   "n": 76,
+   "stem": "Stimulation of the vagus nerve does not produce:",
+   "opts": [
+    [
+     "a",
+     "Increased heart rate and pulmonary vasoconstriction"
+    ],
+    [
+     "b",
+     "Increased gastric secretion"
+    ],
+    [
+     "c",
+     "Contraction of the wall of the gall bladder"
+    ],
+    [
+     "d",
+     "Prolongation of cardiac conduction"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 16,
+   "key": "A"
+  },
+  {
+   "n": 77,
+   "stem": "Parasympathetic neurons are inhibitory to smooth muscles in:",
+   "opts": [
+    [
+     "a",
+     "The ciliary muscle"
+    ],
+    [
+     "b",
+     "Dilator pupillae muscle"
+    ],
+    [
+     "c",
+     "The bronchial tree"
+    ],
+    [
+     "d",
+     "Mucosal blood vessels"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 16,
+   "key": "D"
+  },
+  {
+   "n": 78,
+   "stem": "Stimulation of the pelvic nerves produces:",
+   "opts": [
+    [
+     "a",
+     "Relaxation of the wall of the rectum and contraction of the internal anal sphincter"
+    ],
+    [
+     "b",
+     "Vasoconstriction of blood vessels causing erection of the penis"
+    ],
+    [
+     "c",
+     "Contraction of the bladder wall and relaxation of the internal urethral sphincter"
+    ],
+    [
+     "d",
+     "Ejaculation of semen"
+    ],
+    [
+     "e",
+     "Relaxation of the external urethral and anal sphincters"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 16,
+   "key": "C"
+  },
+  {
+   "n": 79,
+   "stem": "Stimulation of the pelvic nerve supply produces:",
+   "opts": [
+    [
+     "a",
+     "Inhibition of the plain muscles of the wall of the urinary bladder"
+    ],
+    [
+     "b",
+     "Erection"
+    ],
+    [
+     "c",
+     "Contraction of the wall of the rectum and the internal anal sphincter"
+    ],
+    [
+     "d",
+     "Gastric HCl and pepsin secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 16,
+   "key": "B"
+  },
+  {
+   "n": 80,
+   "stem": "Stimulation of the pelvic nerve causes:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the bronchial muscle"
+    ],
+    [
+     "b",
+     "Contraction of the internal urethral and rectal (anal) sphincters"
+    ],
+    [
+     "c",
+     "V.D. of the blood vessels in the external genitalia"
+    ],
+    [
+     "d",
+     "Stoppage of prostatic secretions"
+    ],
+    [
+     "e",
+     "Urine retention"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 17,
+   "key": "C"
+  },
+  {
+   "n": 81,
+   "stem": "Regarding the pelvic nerve, the following is true, except:",
+   "opts": [
+    [
+     "a",
+     "It is the nerve of erection (nervi erigentes)"
+    ],
+    [
+     "b",
+     "It is motor to the urinary bladder and distal half of the large intestine"
+    ],
+    [
+     "c",
+     "It is inhibitory to both the internal anal and urethral sphincters"
+    ],
+    [
+     "d",
+     "It has both preganglionic and postganglionic nerve fibers"
+    ],
+    [
+     "e",
+     "Its functions are normally under continuous inhibition"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 17,
+   "key": "D"
+  },
+  {
+   "n": 82,
+   "stem": "Parasympathetic stimulation produces all of the following, except:",
+   "opts": [
+    [
+     "a",
+     "Decreased heart rate"
+    ],
+    [
+     "b",
+     "Bronchodilation"
+    ],
+    [
+     "c",
+     "Increased gastric secretion"
+    ],
+    [
+     "d",
+     "Urination"
+    ],
+    [
+     "e",
+     "Defecation"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 17,
+   "key": "B"
+  },
+  {
+   "n": 83,
+   "stem": "Which of the following may be produced by parasympathetic stimulation?",
+   "opts": [
+    [
+     "a",
+     "Acceleration of the heart"
+    ],
+    [
+     "b",
+     "Contraction of the urinary bladder wall"
+    ],
+    [
+     "c",
+     "V.D. of skeletal muscle blood vessels"
+    ],
+    [
+     "d",
+     "Dilatation of the pupil"
+    ],
+    [
+     "e",
+     "Relaxation of the GIT wall"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 17,
+   "key": "B"
+  },
+  {
+   "n": 84,
+   "stem": "The parasympathetic nervous system affects all of these organs, except:",
+   "opts": [
+    [
+     "a",
+     "Heart"
+    ],
+    [
+     "b",
+     "Pupillary smooth muscles"
+    ],
+    [
+     "c",
+     "Salivary glands"
+    ],
+    [
+     "d",
+     "Adrenal glands"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 17,
+   "key": "D"
+  },
+  {
+   "n": 85,
+   "stem": "The vagus nerve:",
+   "opts": [
+    [
+     "a",
+     "When stimulated has little direct effect on the strength of ventricular contraction"
+    ],
+    [
+     "b",
+     "Contains afferent nerve fibers only"
+    ],
+    [
+     "c",
+     "Contains parasympathetic postganglionic fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 17,
+   "key": "A"
+  },
+  {
+   "n": 86,
+   "stem": "Stimulation of the pelvic nerve produces:",
+   "opts": [
+    [
+     "a",
+     "Relaxation of the wall of the rectum and contraction of the internal anal sphincter"
+    ],
+    [
+     "b",
+     "V.C. of the blood vessels in the external genitalia causing erection of the penis"
+    ],
+    [
+     "c",
+     "Contraction of smooth muscles in the male sexual passages causing ejaculation"
+    ],
+    [
+     "d",
+     "Relaxation of the internal urethral and anal sphincters"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 18,
+   "key": "D"
+  },
+  {
+   "n": 87,
+   "stem": "Parasympathetic postganglionic cholinergic fibers innervate all the following, except:",
+   "opts": [
+    [
+     "a",
+     "Salivary glands"
+    ],
+    [
+     "b",
+     "Lacrimal glands"
+    ],
+    [
+     "c",
+     "Sweat glands"
+    ],
+    [
+     "d",
+     "Exocrine cells of the pancreas"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 18,
+   "key": "C"
+  },
+  {
+   "n": 88,
+   "stem": "Parasympathetic preganglionic neurons:",
+   "opts": [
+    [
+     "a",
+     "Are much shorter than the postganglionic neurons"
+    ],
+    [
+     "b",
+     "Are more numerous than the postganglionic neurons"
+    ],
+    [
+     "c",
+     "Secrete the same transmitter as the postganglionic neurons"
+    ],
+    [
+     "d",
+     "Originate from all the sacral segments of the spinal cord"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 18,
+   "key": "C"
+  },
+  {
+   "n": 89,
+   "stem": "Parasympathetic stimulation results in:",
+   "opts": [
+    [
+     "a",
+     "Decreased salivary secretion"
+    ],
+    [
+     "b",
+     "Increased intestinal secretion and motility"
+    ],
+    [
+     "c",
+     "Increased blood glucose level"
+    ],
+    [
+     "d",
+     "Bronchodilatation"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 18,
+   "key": "B"
+  },
+  {
+   "n": 90,
+   "stem": "Stimulation of the vagus nerve produces:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the spleen"
+    ],
+    [
+     "b",
+     "A decrease in ventricular contraction"
+    ],
+    [
+     "c",
+     "A decrease in the heart rate"
+    ],
+    [
+     "d",
+     "Dilatation of the bronchioles"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 18,
+   "key": "C"
+  },
+  {
+   "n": 91,
+   "stem": "The parasympathetic division of the autonomic nervous system:",
+   "opts": [
+    [
+     "a",
+     "Arises only from sacral segments 2, 3, 4"
+    ],
+    [
+     "b",
+     "Is anabolic in function"
+    ],
+    [
+     "c",
+     "a and b are correct"
+    ],
+    [
+     "d",
+     "None of the above"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 18,
+   "key": "B"
+  },
+  {
+   "n": 92,
+   "stem": "Parasympathetic nerve activity:",
+   "opts": [
+    [
+     "a",
+     "Is essential for survival"
+    ],
+    [
+     "b",
+     "Affects only smooth muscles and glands"
+    ],
+    [
+     "c",
+     "Causes contraction of the dilator pupillae muscle to allow accommodation for near vision"
+    ],
+    [
+     "d",
+     "Contracts smooth muscles of the intestinal wall and relaxes sphincters"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 18,
+   "key": "D"
+  },
+  {
+   "n": 93,
+   "stem": "Preganglionic parasympathetic fibers in the facial nerve:",
+   "opts": [
+    [
+     "a",
+     "Arise from the inferior salivary nucleus"
+    ],
+    [
+     "b",
+     "Cause trophic salivary secretion"
+    ],
+    [
+     "c",
+     "Supply the motor fibers to the ciliary muscles"
+    ],
+    [
+     "d",
+     "Relay in the submandibular ganglion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 19,
+   "key": "D"
+  },
+  {
+   "n": 94,
+   "stem": "Stimulation of the oculomotor nerve causes:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the dilator pupillae muscles"
+    ],
+    [
+     "b",
+     "Contraction of the ciliary muscles"
+    ],
+    [
+     "c",
+     "Contraction of pilo-erector muscles"
+    ],
+    [
+     "d",
+     "Secretion of the gastric glands"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 19,
+   "key": "B"
+  },
+  {
+   "n": 95,
+   "stem": "Stimulation of the vagus nerve produces:",
+   "opts": [
+    [
+     "a",
+     "True salivary secretion"
+    ],
+    [
+     "b",
+     "Bronchoconstriction"
+    ],
+    [
+     "c",
+     "Pupillary constriction"
+    ],
+    [
+     "d",
+     "Contraction of the urinary bladder wall"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 19,
+   "key": "B"
+  },
+  {
+   "n": 96,
+   "stem": "The sacral division of the autonomic nervous system:",
+   "opts": [
+    [
+     "a",
+     "Belongs to the sympathetic system"
+    ],
+    [
+     "b",
+     "Its stimulation can produce erection of the penis"
+    ],
+    [
+     "c",
+     "Supplies the abdominal viscera"
+    ],
+    [
+     "d",
+     "Inhibits defecation"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 19,
+   "key": "B"
+  },
+  {
+   "n": 97,
+   "stem": "Stimulation of the pelvic nerve may lead to:",
+   "opts": [
+    [
+     "a",
+     "A decrease in heart rate"
+    ],
+    [
+     "b",
+     "Relaxation of smooth muscles of bronchi and bronchioles"
+    ],
+    [
+     "c",
+     "Ejaculation of semen"
+    ],
+    [
+     "d",
+     "Micturition"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 19,
+   "key": "D"
+  },
+  {
+   "n": 98,
+   "stem": "Stimulation of the facial nerve produces:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the pupil constrictor muscle"
+    ],
+    [
+     "b",
+     "A decrease in lacrimal secretion"
+    ],
+    [
+     "c",
+     "An increase in the secretion of sweat glands"
+    ],
+    [
+     "d",
+     "An increase in the secretion of watery saliva"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 19,
+   "key": "D"
+  },
+  {
+   "n": 99,
+   "stem": "Stimulation of the glossopharyngeal nerve may lead to:",
+   "opts": [
+    [
+     "a",
+     "A decrease in heart rate"
+    ],
+    [
+     "b",
+     "An increase in parotid gland secretion"
+    ],
+    [
+     "c",
+     "An increase in nasolacrimal secretion"
+    ],
+    [
+     "d",
+     "Micturition"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 19,
+   "key": "B"
+  },
+  {
+   "n": 100,
+   "stem": "The parasympathetic supply to the head causes:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the dilator pupillae muscles"
+    ],
+    [
+     "b",
+     "An increase in the power of the lens, thus allowing near vision"
+    ],
+    [
+     "c",
+     "Inhibition of the secretion of salivary glands"
+    ],
+    [
+     "d",
+     "None of the above"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 20,
+   "key": "B"
+  },
+  {
+   "n": 101,
+   "stem": "Stimulation of parasympathetic neurons leads to an increase in:",
+   "opts": [
+    [
+     "a",
+     "GIT motility"
+    ],
+    [
+     "b",
+     "Heart rate"
+    ],
+    [
+     "c",
+     "Blood pressure"
+    ],
+    [
+     "d",
+     "Sweating"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 20,
+   "key": "A"
+  },
+  {
+   "n": 102,
+   "stem": "Vagus nerve stimulation causes the following, except:",
+   "opts": [
+    [
+     "a",
+     "Inhibition of the ventricular wall"
+    ],
+    [
+     "b",
+     "Constriction of the bronchi"
+    ],
+    [
+     "c",
+     "Increased gastric secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 20,
+   "key": "A"
+  },
+  {
+   "n": 103,
+   "stem": "Parasympathetic fibers to the head and neck:",
+   "opts": [
+    [
+     "a",
+     "Originate from lateral horn cells of the upper 4 thoracic segments"
+    ],
+    [
+     "b",
+     "Preganglionic fibers relay in neurons of the paravertebral chain"
+    ],
+    [
+     "c",
+     "Prepare the eye for near vision"
+    ],
+    [
+     "d",
+     "Produce salivary secretion which is concentrated, small in amount and viscid"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 20,
+   "key": "C"
+  },
+  {
+   "n": 104,
+   "stem": "The parasympathetic fibers:",
+   "opts": [
+    [
+     "a",
+     "When stimulated cause dilation of the bronchi and bronchioles"
+    ],
+    [
+     "b",
+     "To the salivary glands stimulate secretion of a small amount of viscid concentrated fluid"
+    ],
+    [
+     "c",
+     "Produce contraction of the ciliary muscle to help near vision"
+    ],
+    [
+     "d",
+     "In the oculomotor nerve represent 75% of all parasympathetic fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 20,
+   "key": "C"
+  },
+  {
+   "n": 105,
+   "stem": "The preganglionic neurons of the parasympathetic division of the autonomic nervous system are located in the brain nuclei of the following cranial nerves:",
+   "opts": [
+    [
+     "a",
+     "III, VII, IX, X"
+    ],
+    [
+     "b",
+     "VI, VII, VIII, IX"
+    ],
+    [
+     "c",
+     "VII, VIII, IX, X"
+    ],
+    [
+     "d",
+     "III, V, VII, IX"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 20,
+   "key": "A"
+  },
+  {
+   "n": 106,
+   "stem": "Preganglionic parasympathetic fibers may relay in:",
+   "opts": [
+    [
+     "a",
+     "The corresponding ganglia of the paravertebral sympathetic chain"
+    ],
+    [
+     "b",
+     "Collateral and terminal ganglia"
+    ],
+    [
+     "c",
+     "Terminal ganglia only"
+    ],
+    [
+     "d",
+     "Postganglionic neurons of the adrenal medulla"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 20,
+   "key": "B"
+  },
+  {
+   "n": 107,
+   "stem": "The cranial nerve that carries parasympathetic nerve fibers is the:",
+   "opts": [
+    [
+     "a",
+     "Facial nerve"
+    ],
+    [
+     "b",
+     "Trigeminal nerve"
+    ],
+    [
+     "c",
+     "Hypoglossal nerve"
+    ],
+    [
+     "d",
+     "Optic nerve"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 21,
+   "key": "A"
+  },
+  {
+   "n": 108,
+   "stem": "Preganglionic parasympathetic neurons that contribute to the innervation of the descending colon and rectum are found in which structure?",
+   "opts": [
+    [
+     "a",
+     "Superior cervical ganglion"
+    ],
+    [
+     "b",
+     "Dorsal motor nucleus of the vagus"
+    ],
+    [
+     "c",
+     "Superior mesenteric ganglion"
+    ],
+    [
+     "d",
+     "Ciliary ganglion"
+    ],
+    [
+     "e",
+     "Spinal cord levels S2 – S4"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 21,
+   "key": "E"
+  },
+  {
+   "n": 109,
+   "stem": "Nasal, lacrimal, salivary, and gastrointestinal glands are stimulated by which substance?",
+   "opts": [
+    [
+     "a",
+     "Acetylcholine"
+    ],
+    [
+     "b",
+     "Norepinephrine"
+    ],
+    [
+     "c",
+     "Epinephrine"
+    ],
+    [
+     "d",
+     "Serotonin"
+    ],
+    [
+     "e",
+     "Dopamine"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 21,
+   "key": "A"
+  },
+  {
+   "n": 110,
+   "stem": "The following cranial nerve nucleus gives origin to parasympathetic fibres:",
+   "opts": [
+    [
+     "a",
+     "Cranial nerve IX"
+    ],
+    [
+     "b",
+     "Cranial nerve XI"
+    ],
+    [
+     "c",
+     "Cranial nerve XII"
+    ],
+    [
+     "d",
+     "Cranial nerve XIII"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q32"
+   ],
+   "star": true,
+   "page": 21,
+   "key": "A"
+  },
+  {
+   "n": 111,
+   "stem": "The following cranial nerve nucleus gives origin to parasympathetic fibres:",
+   "opts": [
+    [
+     "a",
+     "Cranial nerve IV"
+    ],
+    [
+     "b",
+     "Cranial nerve V"
+    ],
+    [
+     "c",
+     "Cranial nerve VII"
+    ],
+    [
+     "d",
+     "Cranial nerve VIII"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q32"
+   ],
+   "star": true,
+   "page": 21,
+   "key": "C"
+  },
+  {
+   "n": 112,
+   "stem": "Parasympathetic preganglionic neurons:",
+   "opts": [
+    [
+     "a",
+     "Relay with postganglionic neurons within the paravertebral chain"
+    ],
+    [
+     "b",
+     "Are more rapidly conducting (myelinated) than the postganglionic neurons"
+    ],
+    [
+     "c",
+     "Are thinner than the postganglionic neurons"
+    ],
+    [
+     "d",
+     "Originate from all the sacral segments of the spinal cord"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q11"
+   ],
+   "star": true,
+   "page": 21,
+   "key": "B"
+  },
+  {
+   "n": 113,
+   "stem": "The parasympathetic nerves:",
+   "opts": [
+    [
+     "a",
+     "Are important in emergency conditions"
+    ],
+    [
+     "b",
+     "Play important functions in skeletal muscles"
+    ],
+    [
+     "c",
+     "Relay in terminal and collateral ganglia"
+    ],
+    [
+     "d",
+     "Are catabolic in their actions"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q33"
+   ],
+   "star": true,
+   "page": 22,
+   "key": "C"
+  },
+  {
+   "n": 114,
+   "stem": "The parasympathetic nervous system is activated during:",
+   "opts": [
+    [
+     "a",
+     "Stress"
+    ],
+    [
+     "b",
+     "Fight and flight"
+    ],
+    [
+     "c",
+     "Fear"
+    ],
+    [
+     "d",
+     "Rest and sleep"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q38"
+   ],
+   "star": true,
+   "page": 22,
+   "key": "D"
+  },
+  {
+   "n": 115,
+   "stem": "A 39-year-old woman returns home after eating at a buffet. An hour later she is relaxing in front of the television. Which of the following autonomic responses is most likely occurring at this time?",
+   "opts": [
+    [
+     "a",
+     "Increased motility (peristalsis) of the GIT wall"
+    ],
+    [
+     "b",
+     "Increased sweating"
+    ],
+    [
+     "c",
+     "Decreased blood flow to the skin"
+    ],
+    [
+     "d",
+     "Dilation of bronchioles"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q36 Nov 2023 · Q35"
+   ],
+   "star": true,
+   "page": 22,
+   "key": "A"
+  },
+  {
+   "n": 116,
+   "stem": "An injury to the first 4 sacral segments of the spinal cord produces:",
+   "opts": [
+    [
+     "a",
+     "Vasodilatation in the cutaneous blood vessels"
+    ],
+    [
+     "b",
+     "Disturbance of sweat secretion"
+    ],
+    [
+     "c",
+     "Lack of male erection"
+    ],
+    [
+     "d",
+     "Relaxation of the internal anal and urethral sphincters"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q10"
+   ],
+   "star": true,
+   "page": 22,
+   "key": "C"
+  },
+  {
+   "n": 117,
+   "stem": "Stimulation of the oculomotor nerve causes:",
+   "opts": [
+    [
+     "a",
+     "Contraction of the constrictor pupillae muscles"
+    ],
+    [
+     "b",
+     "Relaxation of the ciliary muscles"
+    ],
+    [
+     "c",
+     "Contraction of pilo-erector muscles"
+    ],
+    [
+     "d",
+     "Secretion of the salivary glands"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q9"
+   ],
+   "star": true,
+   "page": 22,
+   "key": "A"
+  },
+  {
+   "n": 118,
+   "stem": "Stimulation of the facial nerve produces:",
+   "opts": [
+    [
+     "a",
+     "Decreased lacrimal gland secretion"
+    ],
+    [
+     "b",
+     "Increased salivary secretion"
+    ],
+    [
+     "c",
+     "Sweating"
+    ],
+    [
+     "d",
+     "Miosis"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q38"
+   ],
+   "star": true,
+   "page": 22,
+   "key": "B"
+  },
+  {
+   "n": 119,
+   "stem": "Stimulation of the vagus nerve produces:",
+   "opts": [
+    [
+     "a",
+     "Decreased ventricular contraction"
+    ],
+    [
+     "b",
+     "Increased salivary secretion"
+    ],
+    [
+     "c",
+     "Increased intestinal secretion and motility"
+    ],
+    [
+     "d",
+     "Dilatation of the bronchioles"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q8"
+   ],
+   "star": true,
+   "page": 23,
+   "key": "C"
+  },
+  {
+   "n": 120,
+   "stem": "Stimulation of the vagus nerve produces:",
+   "opts": [
+    [
+     "a",
+     "Reduction in the force of contraction of the ventricles"
+    ],
+    [
+     "b",
+     "Secretion and vasodilatation of the salivary glands"
+    ],
+    [
+     "c",
+     "Bronchodilatation"
+    ],
+    [
+     "d",
+     "Contraction of the wall of the gallbladder"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q43"
+   ],
+   "star": true,
+   "page": 23,
+   "key": "D"
+  },
+  {
+   "n": 121,
+   "stem": "Which of the following is not caused by parasympathetic stimulation?",
+   "opts": [
+    [
+     "a",
+     "Micturition"
+    ],
+    [
+     "b",
+     "Miosis"
+    ],
+    [
+     "c",
+     "Increased GIT motility"
+    ],
+    [
+     "d",
+     "Sweating"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 23,
+   "key": "D"
+  },
+  {
+   "n": 122,
+   "stem": "As regards the parasympathetic supply to the head and neck:",
+   "opts": [
+    [
+     "a",
+     "They are provided through the oculomotor, facial and glossopharyngeal nerves"
+    ],
+    [
+     "b",
+     "They dilate the pupil and prepare the eye for far vision"
+    ],
+    [
+     "c",
+     "They are provided through the vagus nerve"
+    ],
+    [
+     "d",
+     "Preganglionic fibers relay in terminal ganglia"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 23,
+   "key": "A"
+  },
+  {
+   "n": 123,
+   "stem": "Increased activity of the vagus nerve produces:",
+   "opts": [
+    [
+     "a",
+     "An increase in the coronary blood flow"
+    ],
+    [
+     "b",
+     "Inhibition of ventricular contraction"
+    ],
+    [
+     "c",
+     "Increased salivary secretion"
+    ],
+    [
+     "d",
+     "Evacuation of the gall bladder"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 23,
+   "key": "D"
+  },
+  {
+   "n": 124,
+   "stem": "Parasympathetic fibers to the thoracic and abdominal viscera:",
+   "opts": [
+    [
+     "a",
+     "Dilate bronchi and bronchioles"
+    ],
+    [
+     "b",
+     "Inhibit bronchial gland secretion"
+    ],
+    [
+     "c",
+     "Decrease the oxygen consumption of the heart"
+    ],
+    [
+     "d",
+     "Inhibit pancreatic secretion"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 23,
+   "key": "C"
+  },
+  {
+   "n": 125,
+   "stem": "The act of defecation is dependent on:",
+   "opts": [
+    [
+     "a",
+     "Increased activity of the sympathetic supply to the rectum and anal canal"
+    ],
+    [
+     "b",
+     "Increased parasympathetic activity to the rectum and anal canal"
+    ],
+    [
+     "c",
+     "Decreased parasympathetic activity to the rectum and anal canal"
+    ],
+    [
+     "d",
+     "Preganglionic fibers arising from the 1st sacral segment of the spinal cord"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 24,
+   "key": "B"
+  },
+  {
+   "n": 126,
+   "stem": "The following is true about the autonomic nervous system, except:",
+   "opts": [
+    [
+     "a",
+     "The postganglionic neurons are largely unmyelinated"
+    ],
+    [
+     "b",
+     "All preganglionic neurons are cholinergic"
+    ],
+    [
+     "c",
+     "The preganglionic neurons of the sympathetic nervous system are shorter than those of the parasympathetic nervous system"
+    ],
+    [
+     "d",
+     "The parasympathetic outflow is only found in the cranial nerves"
+    ],
+    [
+     "e",
+     "The sympathetic preganglionic neurons arise from the lateral horn cells of segments T1 – L2"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 25,
+   "key": "D"
+  },
+  {
+   "n": 127,
+   "stem": "Which of the following visceral tissues receives sympathetic postganglionic neurons only?",
+   "opts": [
+    [
+     "a",
+     "Adrenal medulla"
+    ],
+    [
+     "b",
+     "Sweat glands"
+    ],
+    [
+     "c",
+     "Anal sphincters"
+    ],
+    [
+     "d",
+     "The iris"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 25,
+   "key": "B"
+  },
+  {
+   "n": 128,
+   "stem": "Sympathetic and parasympathetic systems have cooperative effects on:",
+   "opts": [
+    [
+     "a",
+     "Cardiac activity"
+    ],
+    [
+     "b",
+     "Gastrointestinal activity"
+    ],
+    [
+     "c",
+     "Sexual activity"
+    ],
+    [
+     "d",
+     "The diameter of the pupil"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 25,
+   "key": "C"
+  },
+  {
+   "n": 129,
+   "stem": "The sympathetic nervous system has all of the following characters, except:",
+   "opts": [
+    [
+     "a",
+     "It is mostly noradrenergic"
+    ],
+    [
+     "b",
+     "It is involved more frequently in generalized actions"
+    ],
+    [
+     "c",
+     "It is of little importance in visual accommodation for near vision"
+    ],
+    [
+     "d",
+     "It antagonizes mostly parasympathetic functions"
+    ],
+    [
+     "e",
+     "It is anabolic"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 25,
+   "key": "E"
+  },
+  {
+   "n": 130,
+   "stem": "The parasympathetic nerves:",
+   "opts": [
+    [
+     "a",
+     "Are important in emergency conditions, e.g. fight and flight reactions"
+    ],
+    [
+     "b",
+     "Play important functions in skin and skeletal muscles"
+    ],
+    [
+     "c",
+     "Tend to have longer postganglionic fibers than preganglionic fibers"
+    ],
+    [
+     "d",
+     "Are catabolic in their actions"
+    ],
+    [
+     "e",
+     "Mostly exert effects opposite to those of the sympathetic nerves"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 25,
+   "key": "E"
+  },
+  {
+   "n": 131,
+   "stem": "Dual innervation of viscera means:",
+   "opts": [
+    [
+     "a",
+     "Visceral organs receive both preganglionic and postganglionic autonomic nerve fibers"
+    ],
+    [
+     "b",
+     "Visceral organs receive both autonomic and somatic nerve fibers"
+    ],
+    [
+     "c",
+     "The sympathetic and parasympathetic nerves to viscera produce the same effect"
+    ],
+    [
+     "d",
+     "Several visceral organs are innervated by both divisions of the autonomic nervous system"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 26,
+   "key": "D"
+  },
+  {
+   "n": 132,
+   "stem": "Regarding the autonomic nervous system:",
+   "opts": [
+    [
+     "a",
+     "The sympathetic system is catabolic"
+    ],
+    [
+     "b",
+     "The parasympathetic acts as one unit in stress"
+    ],
+    [
+     "c",
+     "The sympathetic system arises from some cranial nerves and a few sacral segments"
+    ],
+    [
+     "d",
+     "Sympathetic ganglia are terminal ganglia"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 26,
+   "key": "A"
+  },
+  {
+   "n": 133,
+   "stem": "Which of the following is a feature of the sympathetic, but not the parasympathetic, nervous system?",
+   "opts": [
+    [
+     "a",
+     "Short preganglionic neurons"
+    ],
+    [
+     "b",
+     "Preganglionic neurons release norepinephrine"
+    ],
+    [
+     "c",
+     "Preganglionic neurons release acetylcholine (ACh)"
+    ],
+    [
+     "d",
+     "Preganglionic neurons relay in autonomic ganglia"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 26,
+   "key": "A"
+  },
+  {
+   "n": 134,
+   "stem": "Which of the following is a feature of the sympathetic, but not the parasympathetic, nervous system?",
+   "opts": [
+    [
+     "a",
+     "Ganglia located in the effector organs"
+    ],
+    [
+     "b",
+     "Long preganglionic neurons"
+    ],
+    [
+     "c",
+     "Preganglionic neurons release norepinephrine"
+    ],
+    [
+     "d",
+     "Preganglionic neurons release acetylcholine (ACh)"
+    ],
+    [
+     "e",
+     "Preganglionic neurons originate in the thoracolumbar spinal cord"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 26,
+   "key": "E"
+  },
+  {
+   "n": 135,
+   "stem": "Parasympathetic nerves:",
+   "opts": [
+    [
+     "a",
+     "Have opposite effects to sympathetic nerves on intestinal smooth muscle"
+    ],
+    [
+     "b",
+     "Have opposite effects to sympathetic nerves on dilator pupillae smooth muscle"
+    ],
+    [
+     "c",
+     "Cause sweat secretion in skin when body temperature rises"
+    ],
+    [
+     "d",
+     "Have longer postganglionic than preganglionic fibres"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q39"
+   ],
+   "star": true,
+   "page": 26,
+   "key": "A"
+  },
+  {
+   "n": 136,
+   "stem": "Which of the following structures is an example where double innervation does not apply?",
+   "opts": [
+    [
+     "a",
+     "The heart"
+    ],
+    [
+     "b",
+     "The bladder"
+    ],
+    [
+     "c",
+     "The intestines"
+    ],
+    [
+     "d",
+     "Splenic capsule"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q16"
+   ],
+   "star": true,
+   "page": 26,
+   "key": "D"
+  },
+  {
+   "n": 137,
+   "stem": "Acetylcholine is a neurotransmitter at:",
+   "opts": [
+    [
+     "a",
+     "Sweat glands"
+    ],
+    [
+     "b",
+     "The adrenal medulla"
+    ],
+    [
+     "c",
+     "Parasympathetic ganglia"
+    ],
+    [
+     "d",
+     "The parotid gland"
+    ],
+    [
+     "e",
+     "The neuromuscular junction"
+    ],
+    [
+     "f",
+     "All of the above"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 27,
+   "key": "F"
+  },
+  {
+   "n": 138,
+   "stem": "Acetylcholine is released from the following fibers, except:",
+   "opts": [
+    [
+     "a",
+     "All parasympathetic preganglionic fibers"
+    ],
+    [
+     "b",
+     "All parasympathetic postganglionic fibers"
+    ],
+    [
+     "c",
+     "All sympathetic preganglionic fibers"
+    ],
+    [
+     "d",
+     "All sympathetic postganglionic fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 27,
+   "key": "D"
+  },
+  {
+   "n": 139,
+   "stem": "The sympathetic preganglionic neurons release …… at their terminals, and the effect is always ……:",
+   "opts": [
+    [
+     "a",
+     "Norepinephrine; inhibitory"
+    ],
+    [
+     "b",
+     "Norepinephrine; excitatory"
+    ],
+    [
+     "c",
+     "Acetylcholine; excitatory"
+    ],
+    [
+     "d",
+     "Acetylcholine; inhibitory"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 27,
+   "key": "C"
+  },
+  {
+   "n": 140,
+   "stem": "Epinephrine is:",
+   "opts": [
+    [
+     "a",
+     "Synthesized in the adrenal medulla"
+    ],
+    [
+     "b",
+     "The chemical transmitter of most sympathetic postganglionic nerve fibers"
+    ],
+    [
+     "c",
+     "More powerful as a pressor than norepinephrine"
+    ],
+    [
+     "d",
+     "Hydrolyzed by the cholinesterase enzyme"
+    ],
+    [
+     "e",
+     "Released by the sympathetic cholinergic postganglionic nerve fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 27,
+   "key": "A"
+  },
+  {
+   "n": 141,
+   "stem": "About chemical transmission in the sympathetic nervous system:",
+   "opts": [
+    [
+     "a",
+     "Noradrenaline is released by both the preganglionic and postganglionic sympathetic nerve fibers"
+    ],
+    [
+     "b",
+     "Noradrenaline acts mainly on the beta adrenergic receptors"
+    ],
+    [
+     "c",
+     "Noradrenaline contributes 80% of the secretion of the suprarenal medullae"
+    ],
+    [
+     "d",
+     "Alpha adrenergic stimulators cause contraction of the plain muscles in the seminal vesicles and vas deferens"
+    ],
+    [
+     "e",
+     "The adrenal medulla secretes mainly at rest and during sleep"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 27,
+   "key": "D"
+  },
+  {
+   "n": 142,
+   "stem": "Monoamine oxidase is important for:",
+   "opts": [
+    [
+     "a",
+     "Synthesis of acetylcholine"
+    ],
+    [
+     "b",
+     "Synthesis of noradrenaline"
+    ],
+    [
+     "c",
+     "Inactivation of noradrenaline"
+    ],
+    [
+     "d",
+     "Inactivation of acetylcholine"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 27,
+   "key": "C"
+  },
+  {
+   "n": 143,
+   "stem": "Which one of the following is wrongly paired?",
+   "opts": [
+    [
+     "a",
+     "Pseudocholinesterase — plasma"
+    ],
+    [
+     "b",
+     "Monoamine oxidase — inactivation of noradrenaline"
+    ],
+    [
+     "c",
+     "Edinger-Westphal nucleus — reading a book"
+    ],
+    [
+     "d",
+     "Acetylcholine synthesis — acetylcholinesterase"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 28,
+   "key": "D"
+  },
+  {
+   "n": 144,
+   "stem": "All about acetylcholine is correct, except:",
+   "opts": [
+    [
+     "a",
+     "It acts on the same type of receptor on postganglionic fibers in sympathetic and parasympathetic ganglia"
+    ],
+    [
+     "b",
+     "It acts on the same type of receptor on target organs at cholinergic sympathetic and parasympathetic nerve terminals"
+    ],
+    [
+     "c",
+     "It acts only as an excitatory neurotransmitter"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 28,
+   "key": "C"
+  },
+  {
+   "n": 145,
+   "stem": "Concerning norepinephrine, all of the following are correct, except:",
+   "opts": [
+    [
+     "a",
+     "It is synthesized from tyrosine by the enzyme monoamine oxidase (MAO)"
+    ],
+    [
+     "b",
+     "It is inactivated by catechol-O-methyl transferase (COMT)"
+    ],
+    [
+     "c",
+     "It causes contraction of the dilator pupillae muscle"
+    ],
+    [
+     "d",
+     "It causes bronchodilation"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 28,
+   "key": "A"
+  },
+  {
+   "n": 146,
+   "stem": "All preganglionic autonomic neurons secrete:",
+   "opts": [
+    [
+     "a",
+     "Epinephrine"
+    ],
+    [
+     "b",
+     "Acetylcholine"
+    ],
+    [
+     "c",
+     "Nicotine"
+    ],
+    [
+     "d",
+     "Dopamine"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 28,
+   "key": "B"
+  },
+  {
+   "n": 147,
+   "stem": "About acetylcholine, all the following are true, except:",
+   "opts": [
+    [
+     "a",
+     "It is synthesized and released by some sympathetic postganglionic nerve fibers"
+    ],
+    [
+     "b",
+     "It is the chemical transmitter released by all preganglionic nerve fibers"
+    ],
+    [
+     "c",
+     "It is broken down enzymatically by the cholinesterase enzyme"
+    ],
+    [
+     "d",
+     "It is liberated by all parasympathetic nerve fibers"
+    ],
+    [
+     "e",
+     "It makes reading difficult because of relaxation of the ciliary muscle"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 28,
+   "key": "E"
+  },
+  {
+   "n": 148,
+   "stem": "About acetylcholine, all the following are true, except:",
+   "opts": [
+    [
+     "a",
+     "Its synthesis by the choline acetyltransferase enzyme"
+    ],
+    [
+     "b",
+     "It acts on nicotinic receptors at the autonomic ganglia"
+    ],
+    [
+     "c",
+     "It is not secreted by any sympathetic postganglionic nerve fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 28,
+   "key": "C"
+  },
+  {
+   "n": 149,
+   "stem": "All the following about acetylcholine are correct, except:",
+   "opts": [
+    [
+     "a",
+     "It causes slowing of the heart rate"
+    ],
+    [
+     "b",
+     "It is released by the parasympathetic nerve endings in the sweat glands"
+    ],
+    [
+     "c",
+     "It is the neurotransmitter at the suprarenal medulla"
+    ],
+    [
+     "d",
+     "It is not affected by the enzyme COMT"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 28,
+   "key": "B"
+  },
+  {
+   "n": 150,
+   "stem": "Acetylcholine is secreted at all the following sites, except:",
+   "opts": [
+    [
+     "a",
+     "Postganglionic sympathetic nerve terminals to skeletal muscle blood vessels"
+    ],
+    [
+     "b",
+     "Postganglionic parasympathetic nerve terminals"
+    ],
+    [
+     "c",
+     "Preganglionic sympathetic and parasympathetic nerve terminals"
+    ],
+    [
+     "d",
+     "Postganglionic sympathetic noradrenergic nerve terminals"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 29,
+   "key": "D"
+  },
+  {
+   "n": 151,
+   "stem": "Acetylcholine:",
+   "opts": [
+    [
+     "a",
+     "Binds with nicotinic receptors in cells of autonomic effector tissues"
+    ],
+    [
+     "b",
+     "Stimulates nicotinic receptors but inhibits muscarinic receptors"
+    ],
+    [
+     "c",
+     "Synthesis is by the cholinesterase enzyme"
+    ],
+    [
+     "d",
+     "Is released in response to Ca² ⁺ influx into synaptic knobs"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 29,
+   "key": "D"
+  },
+  {
+   "n": 152,
+   "stem": "Neurotransmitters released by the parasympathetic preganglionic and postganglionic nerve fibers are:",
+   "opts": [
+    [
+     "a",
+     "Acetylcholine and norepinephrine"
+    ],
+    [
+     "b",
+     "Acetylcholine and epinephrine"
+    ],
+    [
+     "c",
+     "Norepinephrine and acetylcholine"
+    ],
+    [
+     "d",
+     "Acetylcholine and acetylcholine"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 29,
+   "key": "D"
+  },
+  {
+   "n": 153,
+   "stem": "Regarding acetylcholine, all are correct, except:",
+   "opts": [
+    [
+     "a",
+     "It is formed in autonomic nerve endings"
+    ],
+    [
+     "b",
+     "It is secreted in all autonomic ganglia and all postganglionic autonomic fibers"
+    ],
+    [
+     "c",
+     "It is inactivated by the acetylcholinesterase enzyme at nerve endings"
+    ],
+    [
+     "d",
+     "It is inactivated by the pseudocholinesterase enzyme in blood"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 29,
+   "key": "B"
+  },
+  {
+   "n": 154,
+   "stem": "Cholinergic fibers:",
+   "opts": [
+    [
+     "a",
+     "Release acetylcholine at their terminals"
+    ],
+    [
+     "b",
+     "Belong to pre- and postganglionic parasympathetic system"
+    ],
+    [
+     "c",
+     "Supply the adrenal medulla"
+    ],
+    [
+     "d",
+     "All of the above"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 29,
+   "key": "D"
+  },
+  {
+   "n": 155,
+   "stem": "Noradrenaline:",
+   "opts": [
+    [
+     "a",
+     "Is formed only in sympathetic nerve endings"
+    ],
+    [
+     "b",
+     "Is removed mainly by active reuptake into target cells"
+    ],
+    [
+     "c",
+     "Is inactivated by COMT enzyme at nerve endings"
+    ],
+    [
+     "d",
+     "Is inactivated by MAO enzyme at nerve endings"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 29,
+   "key": "D"
+  },
+  {
+   "n": 156,
+   "stem": "Adrenergic fibers:",
+   "opts": [
+    [
+     "a",
+     "Release adrenaline at their terminals"
+    ],
+    [
+     "b",
+     "Belong to the parasympathetic system"
+    ],
+    [
+     "c",
+     "Are thin myelinated B fibers"
+    ],
+    [
+     "d",
+     "Represent the postganglionic sympathetic fibers and release noradrenaline"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 29,
+   "key": "D"
+  },
+  {
+   "n": 157,
+   "stem": "Acetylcholine is secreted by all the following, except:",
+   "opts": [
+    [
+     "a",
+     "All preganglionic autonomic fibers"
+    ],
+    [
+     "b",
+     "All postganglionic parasympathetic fibers"
+    ],
+    [
+     "c",
+     "Postganglionic sympathetic fibers supplying sweat glands"
+    ],
+    [
+     "d",
+     "Postganglionic sympathetic fibers that supply skeletal muscle blood vessels and produce VC"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 30,
+   "key": "D"
+  },
+  {
+   "n": 158,
+   "stem": "Catecholamines can be removed from the tissues by all, except:",
+   "opts": [
+    [
+     "a",
+     "Active reuptake by the sympathetic nerve endings"
+    ],
+    [
+     "b",
+     "Oxidation by monoamine oxidase enzymes"
+    ],
+    [
+     "c",
+     "Methylation by catechol-O-methyl transferase enzyme"
+    ],
+    [
+     "d",
+     "Hydrolysis by the choline acetylase enzyme"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 30,
+   "key": "D"
+  },
+  {
+   "n": 159,
+   "stem": "Which of the following are adrenergic fibers?",
+   "opts": [
+    [
+     "a",
+     "Most postganglionic sympathetic fibers"
+    ],
+    [
+     "b",
+     "Preganglionic sympathetic fibers"
+    ],
+    [
+     "c",
+     "Preganglionic fibers to the adrenal medulla"
+    ],
+    [
+     "d",
+     "Preganglionic parasympathetic fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 30,
+   "key": "A"
+  },
+  {
+   "n": 160,
+   "stem": "Acetylcholine:",
+   "opts": [
+    [
+     "a",
+     "Is released by all postganglionic sympathetic fibers"
+    ],
+    [
+     "b",
+     "Is released by all preganglionic sympathetic fibers"
+    ],
+    [
+     "c",
+     "Effect at receptors is long in duration"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 30,
+   "key": "B"
+  },
+  {
+   "n": 161,
+   "stem": "The sympathetic:",
+   "opts": [
+    [
+     "a",
+     "Some of its postganglionic fibers release acetylcholine"
+    ],
+    [
+     "b",
+     "Postganglionic fibers to the heart release adrenaline"
+    ],
+    [
+     "c",
+     "Postganglionic fibers to the skin arterioles release acetylcholine"
+    ],
+    [
+     "d",
+     "Postganglionic fibers to the sweat glands release noradrenaline"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 30,
+   "key": "A"
+  },
+  {
+   "n": 162,
+   "stem": "Norepinephrine secreted at the postganglionic sympathetic fibers is removed by:",
+   "opts": [
+    [
+     "a",
+     "Reuptake by the endings of the sympathetic fibers"
+    ],
+    [
+     "b",
+     "Inactivation inside the adrenergic nerve endings by COMT"
+    ],
+    [
+     "c",
+     "Transformation into epinephrine"
+    ],
+    [
+     "d",
+     "Diffusion from blood into tissues"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 30,
+   "key": "A"
+  },
+  {
+   "n": 163,
+   "stem": "Adrenergic nerve fibres secrete:",
+   "opts": [
+    [
+     "a",
+     "Acetylcholine"
+    ],
+    [
+     "b",
+     "Noradrenaline"
+    ],
+    [
+     "c",
+     "Dopamine"
+    ],
+    [
+     "d",
+     "Calcium ions"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q39"
+   ],
+   "star": true,
+   "page": 30,
+   "key": "B"
+  },
+  {
+   "n": 164,
+   "stem": "Which of the following neurons of the autonomic nervous system release norepinephrine?",
+   "opts": [
+    [
+     "a",
+     "Parasympathetic postganglionic neurons at cardiac muscle"
+    ],
+    [
+     "b",
+     "Sympathetic postganglionic neurons at cardiac muscle"
+    ],
+    [
+     "c",
+     "Sympathetic postganglionic neurons at sweat glands"
+    ],
+    [
+     "d",
+     "Sympathetic preganglionic neurons"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q34"
+   ],
+   "star": true,
+   "page": 31,
+   "key": "B"
+  },
+  {
+   "n": 165,
+   "stem": "Which of the following sympathetic postganglionic fibers release acetylcholine?",
+   "opts": [
+    [
+     "a",
+     "To the bronchi"
+    ],
+    [
+     "b",
+     "To the cardiac muscle"
+    ],
+    [
+     "c",
+     "To the sweat glands"
+    ],
+    [
+     "d",
+     "To the wall of GIT"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q34"
+   ],
+   "star": true,
+   "page": 31,
+   "key": "C"
+  },
+  {
+   "n": 166,
+   "stem": "All of the following sympathetic postganglionic nerve fibers secrete noradrenaline except those supplying:",
+   "opts": [
+    [
+     "a",
+     "The heart"
+    ],
+    [
+     "b",
+     "Blood vessels of skeletal muscles"
+    ],
+    [
+     "c",
+     "The bronchi"
+    ],
+    [
+     "d",
+     "The intestinal wall"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q41"
+   ],
+   "star": true,
+   "page": 31,
+   "key": "B"
+  },
+  {
+   "n": 167,
+   "stem": "Cholinergic fibers:",
+   "opts": [
+    [
+     "a",
+     "Belong to postganglionic parasympathetic system which supply the dilator pupillae muscle"
+    ],
+    [
+     "b",
+     "Belong to postganglionic sympathetic system which supply the adrenal medulla"
+    ],
+    [
+     "c",
+     "Belong to postganglionic sympathetic system which supply the sweat glands"
+    ],
+    [
+     "d",
+     "Belong to postganglionic parasympathetic and sympathetic systems"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q12"
+   ],
+   "star": true,
+   "page": 31,
+   "key": "C"
+  },
+  {
+   "n": 168,
+   "stem": "One of the following statements is correct:",
+   "opts": [
+    [
+     "a",
+     "Stimulation of the vagus nerve causes adrenomedullary secretion"
+    ],
+    [
+     "b",
+     "Acetylcholine is normally absent in the blood"
+    ],
+    [
+     "c",
+     "Dilator pupillae muscle contains β - receptors while cardiac muscle contains α - receptors"
+    ],
+    [
+     "d",
+     "Stimulation of the postganglionic nerve fibers arising from the collateral ganglia causes secretion of adrenaline from the adrenal medulla"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q7"
+   ],
+   "star": true,
+   "page": 31,
+   "key": "B"
+  },
+  {
+   "n": 169,
+   "stem": "Acetylcholine is:",
+   "opts": [
+    [
+     "a",
+     "The chemical transmitter released at all postganglionic sympathetic fibers"
+    ],
+    [
+     "b",
+     "Released from cholinergic fibers by exocytosis"
+    ],
+    [
+     "c",
+     "Formed by the acetylcholine esterase enzyme in the cholinergic fibers"
+    ],
+    [
+     "d",
+     "Destroyed by the pseudo-cholinesterase enzyme at the cholinergic nerve endings"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 32,
+   "key": "B"
+  },
+  {
+   "n": 170,
+   "stem": "Which of the following responses is mediated by parasympathetic muscarinic receptors?",
+   "opts": [
+    [
+     "a",
+     "Dilation of bronchial smooth muscles"
+    ],
+    [
+     "b",
+     "Erection"
+    ],
+    [
+     "c",
+     "Ejaculation"
+    ],
+    [
+     "d",
+     "Constriction of GIT sphincters"
+    ],
+    [
+     "e",
+     "Increased cardiac contractility"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 33,
+   "key": "B"
+  },
+  {
+   "n": 171,
+   "stem": "Nicotine stimulates the:",
+   "opts": [
+    [
+     "a",
+     "Alpha adrenergic receptors"
+    ],
+    [
+     "b",
+     "Receptors at the organs supplied by parasympathetic postganglionic nerve fibers"
+    ],
+    [
+     "c",
+     "Receptors in the neurons present in the sympathetic chain"
+    ],
+    [
+     "d",
+     "Beta adrenergic receptors"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 33,
+   "key": "C"
+  },
+  {
+   "n": 172,
+   "stem": "Nicotine-like action of acetylcholine is present in:",
+   "opts": [
+    [
+     "a",
+     "All preganglionic nerve endings"
+    ],
+    [
+     "b",
+     "The sympathetic postganglionic supply to the blood vessels in skeletal muscles"
+    ],
+    [
+     "c",
+     "The parasympathetic postganglionic supply to the heart"
+    ],
+    [
+     "d",
+     "The sympathetic postganglionic supply to the sweat glands"
+    ],
+    [
+     "e",
+     "The parasympathetic postganglionic supply to the GIT"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 33,
+   "key": "A"
+  },
+  {
+   "n": 173,
+   "stem": "The effect of neurotransmitters on the effector cells depends on:",
+   "opts": [
+    [
+     "a",
+     "The nature of the receptor"
+    ],
+    [
+     "b",
+     "The nature of the neurotransmitter"
+    ],
+    [
+     "c",
+     "The number of the receptors"
+    ],
+    [
+     "d",
+     "None of the above"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 33,
+   "key": "A"
+  },
+  {
+   "n": 174,
+   "stem": "Nicotinic receptor stimulation is responsible for:",
+   "opts": [
+    [
+     "a",
+     "Increasing the excitability of sympathetic postganglionic neurons"
+    ],
+    [
+     "b",
+     "Increasing the force of stomach contractions"
+    ],
+    [
+     "c",
+     "Delaying the emptying of liquids from the stomach"
+    ],
+    [
+     "d",
+     "Decreasing the excitability of sympathetic postganglionic neurons"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 33,
+   "key": "A"
+  },
+  {
+   "n": 175,
+   "stem": "Which autonomic receptor is blocked at the ganglia, but not at the effector organs?",
+   "opts": [
+    [
+     "a",
+     "Adrenergic α receptors"
+    ],
+    [
+     "b",
+     "Adrenergic β ₁ receptors"
+    ],
+    [
+     "c",
+     "Adrenergic β ₂ receptors"
+    ],
+    [
+     "d",
+     "Cholinergic muscarinic receptors"
+    ],
+    [
+     "e",
+     "Cholinergic nicotinic receptors"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 33,
+   "key": "E"
+  },
+  {
+   "n": 176,
+   "stem": "Which autonomic receptor mediates secretion of epinephrine by the adrenal medulla?",
+   "opts": [
+    [
+     "a",
+     "Adrenergic α receptors"
+    ],
+    [
+     "b",
+     "Adrenergic β ₁ receptors"
+    ],
+    [
+     "c",
+     "Adrenergic β ₂ receptors"
+    ],
+    [
+     "d",
+     "Cholinergic muscarinic receptors"
+    ],
+    [
+     "e",
+     "Cholinergic nicotinic receptors"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 34,
+   "key": "E"
+  },
+  {
+   "n": 177,
+   "stem": "Adenyl cyclase is activated by:",
+   "opts": [
+    [
+     "a",
+     "β ₁ agonists"
+    ],
+    [
+     "b",
+     "α ₂ agonists"
+    ],
+    [
+     "c",
+     "α ₁ agonists"
+    ],
+    [
+     "d",
+     "β ₂ agonists"
+    ],
+    [
+     "e",
+     "a and d are correct"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 34,
+   "key": "E"
+  },
+  {
+   "n": 178,
+   "stem": "Which adrenergic receptor produces its stimulatory effects by increasing intracellular Ca² ⁺ concentration?",
+   "opts": [
+    [
+     "a",
+     "α ₁ receptors"
+    ],
+    [
+     "b",
+     "α ₂ receptors"
+    ],
+    [
+     "c",
+     "β ₁ receptors"
+    ],
+    [
+     "d",
+     "β ₂ receptors"
+    ],
+    [
+     "e",
+     "Muscarinic receptors"
+    ],
+    [
+     "f",
+     "Nicotinic receptors"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 34,
+   "key": "A"
+  },
+  {
+   "n": 179,
+   "stem": "Adrenergic receptors are classified into:",
+   "opts": [
+    [
+     "a",
+     "α ₁ receptors which cause inhibition of adenyl cyclase"
+    ],
+    [
+     "b",
+     "β ₁ receptors which increase the cardiac properties through increased cAMP in the cell"
+    ],
+    [
+     "c",
+     "α ₂ receptors which increase intracellular calcium ions"
+    ],
+    [
+     "d",
+     "β ₂ receptors which cause contraction of the bronchial muscles"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 34,
+   "key": "B"
+  },
+  {
+   "n": 180,
+   "stem": "The α -adrenergic receptors produce all the following, except:",
+   "opts": [
+    [
+     "a",
+     "Vasoconstriction"
+    ],
+    [
+     "b",
+     "Pupil dilation"
+    ],
+    [
+     "c",
+     "Relaxation of the intestinal wall"
+    ],
+    [
+     "d",
+     "Increased cardiac activity"
+    ],
+    [
+     "e",
+     "Skin hair erection"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 34,
+   "key": "D"
+  },
+  {
+   "n": 181,
+   "stem": "Vasoconstriction of the blood vessels is due to stimulation of:",
+   "opts": [
+    [
+     "a",
+     "α -adrenergic receptors in the blood vessels"
+    ],
+    [
+     "b",
+     "β -adrenergic receptors in the blood vessels"
+    ],
+    [
+     "c",
+     "Nicotinic receptors in the blood vessels"
+    ],
+    [
+     "d",
+     "Muscarinic receptors in the blood vessels"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 34,
+   "key": "A"
+  },
+  {
+   "n": 182,
+   "stem": "Activation of alpha adrenergic receptors would:",
+   "opts": [
+    [
+     "a",
+     "Increase renin secretion from the kidney"
+    ],
+    [
+     "b",
+     "Constrict pulmonary arterioles"
+    ],
+    [
+     "c",
+     "Constrict bronchioles"
+    ],
+    [
+     "d",
+     "Dilate cerebral arterioles"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 35,
+   "key": "B"
+  },
+  {
+   "n": 183,
+   "stem": "Norepinephrine will cause contraction of smooth muscles in the:",
+   "opts": [
+    [
+     "a",
+     "Bronchioles"
+    ],
+    [
+     "b",
+     "Pupils"
+    ],
+    [
+     "c",
+     "Intestines"
+    ],
+    [
+     "d",
+     "Arterioles"
+    ],
+    [
+     "e",
+     "Ciliary body"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 35,
+   "key": "D"
+  },
+  {
+   "n": 184,
+   "stem": "Increased release of epinephrine from the adrenal medulla during muscular exercise:",
+   "opts": [
+    [
+     "a",
+     "Stimulates glycogenolysis in the liver"
+    ],
+    [
+     "b",
+     "Stimulates glycogenesis in the liver"
+    ],
+    [
+     "c",
+     "Causes vasoconstriction of arterioles all over the body"
+    ],
+    [
+     "d",
+     "Constricts the ciliary muscle in the eye"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 35,
+   "key": "A"
+  },
+  {
+   "n": 185,
+   "stem": "Stimulation of α -adrenergic receptors produces:",
+   "opts": [
+    [
+     "a",
+     "Hypotension"
+    ],
+    [
+     "b",
+     "Bronchodilation"
+    ],
+    [
+     "c",
+     "Lipolysis"
+    ],
+    [
+     "d",
+     "Increased cardiac contractility"
+    ],
+    [
+     "e",
+     "Mydriasis"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 35,
+   "key": "E"
+  },
+  {
+   "n": 186,
+   "stem": "Drugs which stimulate α presynaptic receptors are used for treatment of hypertension because they produce:",
+   "opts": [
+    [
+     "a",
+     "A direct effect on blood vessels causing vasodilation"
+    ],
+    [
+     "b",
+     "Decreased heart rate"
+    ],
+    [
+     "c",
+     "Decreased secretion of noradrenaline from postganglionic sympathetic fibers"
+    ],
+    [
+     "d",
+     "Increased volume of urine"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 35,
+   "key": "C"
+  },
+  {
+   "n": 187,
+   "stem": "When adrenergic receptors become activated:",
+   "opts": [
+    [
+     "a",
+     "Alpha-1 receptors are stimulatory to heart rate"
+    ],
+    [
+     "b",
+     "Beta-1 receptors are stimulatory to heart rate"
+    ],
+    [
+     "c",
+     "Beta-2 receptors cause coronary vasoconstriction"
+    ],
+    [
+     "d",
+     "Beta-1 receptors cause lipolysis"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 35,
+   "key": "B"
+  },
+  {
+   "n": 188,
+   "stem": "Catecholamines acting on the α -receptors will produce:",
+   "opts": [
+    [
+     "a",
+     "An increase in heart rate"
+    ],
+    [
+     "b",
+     "An increase in contractility of the atria"
+    ],
+    [
+     "c",
+     "Relaxation of the wall of the GIT"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 35,
+   "key": "C"
+  },
+  {
+   "n": 189,
+   "stem": "The alpha adrenergic receptors:",
+   "opts": [
+    [
+     "a",
+     "Are not stimulated by epinephrine"
+    ],
+    [
+     "b",
+     "When stimulated, reduce gastrointestinal (GI) motility"
+    ],
+    [
+     "c",
+     "When stimulated, accelerate the heart"
+    ],
+    [
+     "d",
+     "When stimulated, decrease the tone of the GI sphincters"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 36,
+   "key": "B"
+  },
+  {
+   "n": 190,
+   "stem": "Epinephrine produces all the following effects, except:",
+   "opts": [
+    [
+     "a",
+     "Bronchoconstriction"
+    ],
+    [
+     "b",
+     "Coronary V.D."
+    ],
+    [
+     "c",
+     "Glycogenolysis"
+    ],
+    [
+     "d",
+     "Increased cardiac properties"
+    ],
+    [
+     "e",
+     "Mydriasis"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 36,
+   "key": "A"
+  },
+  {
+   "n": 191,
+   "stem": "Stimulation of the alpha adrenergic receptors produces:",
+   "opts": [
+    [
+     "a",
+     "Increased gastrointestinal motility"
+    ],
+    [
+     "b",
+     "Bronchodilatation"
+    ],
+    [
+     "c",
+     "Enhanced glycogenolysis and lipolysis"
+    ],
+    [
+     "d",
+     "Relaxation of the sphincters in the alimentary canal"
+    ],
+    [
+     "e",
+     "Contraction of the spleen capsule"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 36,
+   "key": "E"
+  },
+  {
+   "n": 192,
+   "stem": "The characters of adrenaline include:",
+   "opts": [
+    [
+     "a",
+     "It is the chemical transmitter at the adrenergic postganglionic sympathetic nerve endings"
+    ],
+    [
+     "b",
+     "It has a greater vasoconstrictor effect than noradrenaline"
+    ],
+    [
+     "c",
+     "It is hydrolyzed by the phosphodiesterase enzyme"
+    ],
+    [
+     "d",
+     "It has a greater effect upon cardiac muscle than noradrenaline"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 36,
+   "key": "D"
+  },
+  {
+   "n": 193,
+   "stem": "An increased secretion of epinephrine causes:",
+   "opts": [
+    [
+     "a",
+     "Increased myocardial contraction and V.D. in skeletal muscle"
+    ],
+    [
+     "b",
+     "Decreased myocardial contraction and V.D. in skeletal muscle"
+    ],
+    [
+     "c",
+     "Increased myocardial contraction and decreased heart rate"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 36,
+   "key": "A"
+  },
+  {
+   "n": 194,
+   "stem": "A physiological action of epinephrine produced by contact with the beta adrenergic receptors is:",
+   "opts": [
+    [
+     "a",
+     "V.C. in skeletal muscles"
+    ],
+    [
+     "b",
+     "Dilatation of the pupil"
+    ],
+    [
+     "c",
+     "Intestinal contraction"
+    ],
+    [
+     "d",
+     "Contraction of the erector pili muscles"
+    ],
+    [
+     "e",
+     "Increased strength of myocardial contraction"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 36,
+   "key": "E"
+  },
+  {
+   "n": 195,
+   "stem": "Alpha adrenoceptors:",
+   "opts": [
+    [
+     "a",
+     "Are present in the myofilaments of skeletal muscle cells"
+    ],
+    [
+     "b",
+     "Can be distinguished from beta receptors using the electron microscope"
+    ],
+    [
+     "c",
+     "Are stimulated by both adrenaline and noradrenaline"
+    ],
+    [
+     "d",
+     "Mediate acceleration of the heart by noradrenaline"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 36,
+   "key": "C"
+  },
+  {
+   "n": 196,
+   "stem": "Activation of muscarinic receptors by acetylcholine:",
+   "opts": [
+    [
+     "a",
+     "Increases Na ⁺ influx in the effector cells"
+    ],
+    [
+     "b",
+     "Always inhibits the effector cells"
+    ],
+    [
+     "c",
+     "Always stimulates the effector cells"
+    ],
+    [
+     "d",
+     "Could either stimulate or inhibit the effector cell"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 37,
+   "key": "D"
+  },
+  {
+   "n": 197,
+   "stem": "Presynaptic adrenergic receptors:",
+   "opts": [
+    [
+     "a",
+     "Are present on postganglionic parasympathetic fibers"
+    ],
+    [
+     "b",
+     "Are present on postganglionic sympathetic fibers"
+    ],
+    [
+     "c",
+     "Are present on preganglionic parasympathetic fibers"
+    ],
+    [
+     "d",
+     "Are present on preganglionic sympathetic fibers"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 37,
+   "key": "B"
+  },
+  {
+   "n": 198,
+   "stem": "β -adrenoceptors, when activated, will:",
+   "opts": [
+    [
+     "a",
+     "Increase cardiac contractility"
+    ],
+    [
+     "b",
+     "Increase the contractility of the splenic capsule"
+    ],
+    [
+     "c",
+     "Cause vasoconstriction of skin blood vessels"
+    ],
+    [
+     "d",
+     "Cause bronchoconstriction"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 37,
+   "key": "A"
+  },
+  {
+   "n": 199,
+   "stem": "Receptors at organs supplied by postganglionic parasympathetic fibers are:",
+   "opts": [
+    [
+     "a",
+     "Alpha adrenergic"
+    ],
+    [
+     "b",
+     "Muscarinic"
+    ],
+    [
+     "c",
+     "Nicotinic"
+    ],
+    [
+     "d",
+     "Beta adrenergic"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 37,
+   "key": "B"
+  },
+  {
+   "n": 200,
+   "stem": "Which of the following responses is mediated by parasympathetic muscarinic receptors?",
+   "opts": [
+    [
+     "a",
+     "Dilation of bronchiolar smooth muscle"
+    ],
+    [
+     "b",
+     "Miosis"
+    ],
+    [
+     "c",
+     "Ejaculation"
+    ],
+    [
+     "d",
+     "Increased cardiac contractility"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 37,
+   "key": "B"
+  },
+  {
+   "n": 201,
+   "stem": "Stimulation of α -adrenergic receptors results in:",
+   "opts": [
+    [
+     "a",
+     "An increase in heart rate"
+    ],
+    [
+     "b",
+     "Bronchodilatation"
+    ],
+    [
+     "c",
+     "Glycogenolysis"
+    ],
+    [
+     "d",
+     "Vasoconstriction"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 37,
+   "key": "D"
+  },
+  {
+   "n": 202,
+   "stem": "Adrenergic receptors are classified into:",
+   "opts": [
+    [
+     "a",
+     "α ₁ receptors which cause a decrease in cAMP"
+    ],
+    [
+     "b",
+     "α ₂ receptors which increase intracellular calcium ions"
+    ],
+    [
+     "c",
+     "α ₁ receptors which increase the cardiac properties"
+    ],
+    [
+     "d",
+     "β ₂ receptors which cause relaxation of bronchial muscles"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 37,
+   "key": "D"
+  },
+  {
+   "n": 203,
+   "stem": "Which receptor mediates slowing of the heart?",
+   "opts": [
+    [
+     "a",
+     "α ₁ receptors"
+    ],
+    [
+     "b",
+     "β ₁ receptors"
+    ],
+    [
+     "c",
+     "β ₂ receptors"
+    ],
+    [
+     "d",
+     "Muscarinic receptors"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 38,
+   "key": "D"
+  },
+  {
+   "n": 204,
+   "stem": "Noradrenaline (norepinephrine):",
+   "opts": [
+    [
+     "a",
+     "Is liberated by the sympathetic preganglionic fibers that supply the adrenal medulla"
+    ],
+    [
+     "b",
+     "Is released by the sympathetic postganglionic neurons that supply the adrenal medulla"
+    ],
+    [
+     "c",
+     "Acts mainly on the alpha adrenergic receptors"
+    ],
+    [
+     "d",
+     "Is secreted with adrenaline from the adrenal medulla at an equal rate"
+    ],
+    [
+     "e",
+     "Is broken down by the cholinesterase enzyme"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 38,
+   "key": "C"
+  },
+  {
+   "n": 205,
+   "stem": "The receptors found at synapses between preganglionic and postganglionic neurons of the sympathetic system are:",
+   "opts": [
+    [
+     "a",
+     "Muscarinic"
+    ],
+    [
+     "b",
+     "Nicotinic"
+    ],
+    [
+     "c",
+     "Beta adrenergic"
+    ],
+    [
+     "d",
+     "Alpha adrenergic"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 38,
+   "key": "B"
+  },
+  {
+   "n": 206,
+   "stem": "On muscarinic receptor stimulation, which of the following signs is present?",
+   "opts": [
+    [
+     "a",
+     "Skeletal muscle contracture"
+    ],
+    [
+     "b",
+     "Bradycardia"
+    ],
+    [
+     "c",
+     "Dilation of the pupils"
+    ],
+    [
+     "d",
+     "Hypertension"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 38,
+   "key": "B"
+  },
+  {
+   "n": 207,
+   "stem": "Which substance activates adrenergic alpha and beta receptors equally well?",
+   "opts": [
+    [
+     "a",
+     "Acetylcholine"
+    ],
+    [
+     "b",
+     "Norepinephrine"
+    ],
+    [
+     "c",
+     "Epinephrine"
+    ],
+    [
+     "d",
+     "Serotonin"
+    ],
+    [
+     "e",
+     "Dopamine"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 38,
+   "key": "C"
+  },
+  {
+   "n": 208,
+   "stem": "Activation of which of the following receptors increases total peripheral resistance (TPR)?",
+   "opts": [
+    [
+     "a",
+     "α ₁ receptor"
+    ],
+    [
+     "b",
+     "β ₁ receptor"
+    ],
+    [
+     "c",
+     "β ₂ receptor"
+    ],
+    [
+     "d",
+     "Muscarinic receptor"
+    ],
+    [
+     "e",
+     "Nicotinic receptor"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 38,
+   "key": "A"
+  },
+  {
+   "n": 209,
+   "stem": "Muscarinic receptors are found at which of the following sites?",
+   "opts": [
+    [
+     "a",
+     "Effector organs that are stimulated by postganglionic parasympathetic fibers"
+    ],
+    [
+     "b",
+     "Postganglionic neurons at autonomic ganglia"
+    ],
+    [
+     "c",
+     "Cells of adrenal medulla stimulated by sympathetic preganglionic fibres"
+    ],
+    [
+     "d",
+     "The neuromuscular junctions of skeletal muscles"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q35"
+   ],
+   "star": true,
+   "page": 39,
+   "key": "A"
+  },
+  {
+   "n": 210,
+   "stem": "Which of the following responses is mediated by muscarinic receptors?",
+   "opts": [
+    [
+     "a",
+     "Sweat secretion"
+    ],
+    [
+     "b",
+     "Vasoconstriction of cutaneous blood vessels"
+    ],
+    [
+     "c",
+     "Ejaculation"
+    ],
+    [
+     "d",
+     "Increased cardiac contractility"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q13"
+   ],
+   "star": true,
+   "page": 39,
+   "key": "A"
+  },
+  {
+   "n": 211,
+   "stem": "Which of the following responses is mediated by parasympathetic muscarinic receptors?",
+   "opts": [
+    [
+     "a",
+     "Dilation of bronchiolar smooth muscle"
+    ],
+    [
+     "b",
+     "Constriction of urinary bladder wall"
+    ],
+    [
+     "c",
+     "Constriction of gastrointestinal (GI) sphincters"
+    ],
+    [
+     "d",
+     "Increased cardiac contractility"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q41"
+   ],
+   "star": true,
+   "page": 39,
+   "key": "B"
+  },
+  {
+   "n": 212,
+   "stem": "Which of the following are TRUE as regards nicotinic receptors?",
+   "opts": [
+    [
+     "a",
+     "Are adrenergic receptors"
+    ],
+    [
+     "b",
+     "Are present on the membrane of adrenal medulla cells"
+    ],
+    [
+     "c",
+     "Are present on the membrane of heart cells supplied by parasympathetic fibres"
+    ],
+    [
+     "d",
+     "Are stimulated by adrenaline"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q42 Nov 2023 · Q37"
+   ],
+   "star": true,
+   "page": 39,
+   "key": "B"
+  },
+  {
+   "n": 213,
+   "stem": "Which autonomic receptor mediates an increase in heart rate?",
+   "opts": [
+    [
+     "a",
+     "Adrenergic α receptors"
+    ],
+    [
+     "b",
+     "Adrenergic β ₁ receptors"
+    ],
+    [
+     "c",
+     "Adrenergic β ₂ receptors"
+    ],
+    [
+     "d",
+     "Cholinergic muscarinic receptors"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q40"
+   ],
+   "star": true,
+   "page": 39,
+   "key": "B"
+  },
+  {
+   "n": 214,
+   "stem": "In response to a systemic sympathetic response, epinephrine is released from the adrenal medulla. Which receptor does epinephrine bind to in cardiac muscle cells, bronchial smooth muscle cells and vascular smooth muscle cells? Order of answers: Cardiac muscle · Bronchial smooth muscle · Vascular smooth muscle",
+   "opts": [
+    [
+     "a",
+     "β ₁ · β ₂ · α ₂"
+    ],
+    [
+     "b",
+     "β ₂ · β ₁ · α ₁"
+    ],
+    [
+     "c",
+     "α ₁ · β ₁ · α ₂"
+    ],
+    [
+     "d",
+     "β ₁ · β ₂ · α ₁"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q33"
+   ],
+   "star": true,
+   "page": 39,
+   "key": "D"
+  },
+  {
+   "n": 215,
+   "stem": "Muscarinic receptors are:",
+   "opts": [
+    [
+     "a",
+     "Blocked by muscarine"
+    ],
+    [
+     "b",
+     "Present in sweat glands supplied by postganglionic sympathetic fibers"
+    ],
+    [
+     "c",
+     "Considered one type of adrenergic receptors"
+    ],
+    [
+     "d",
+     "Found in effectors stimulated by preganglionic parasympathetic fibers"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 40,
+   "key": "B"
+  },
+  {
+   "n": 216,
+   "stem": "The alpha-2 adrenergic receptors produce:",
+   "opts": [
+    [
+     "a",
+     "Vasodilation of blood vessels"
+    ],
+    [
+     "b",
+     "Inhibition of plain muscles of the intestinal wall"
+    ],
+    [
+     "c",
+     "Increased cardiac activity"
+    ],
+    [
+     "d",
+     "Inhibition of plain muscles of the urinary bladder"
+    ]
+   ],
+   "past": [
+    ""
+   ],
+   "star": true,
+   "page": 40,
+   "key": "B"
+  },
+  {
+   "n": 217,
+   "stem": "Blockade of α -adrenoceptors produces a decrease in:",
+   "opts": [
+    [
+     "a",
+     "Sweat production"
+    ],
+    [
+     "b",
+     "Bronchus diameter"
+    ],
+    [
+     "c",
+     "Gastrointestinal motility"
+    ],
+    [
+     "d",
+     "Total peripheral resistance and arterial blood pressure"
+    ],
+    [
+     "e",
+     "Heart rate"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 41,
+   "key": "D"
+  },
+  {
+   "n": 218,
+   "stem": "Administration of a drug which inhibits norepinephrine synthesis is expected to:",
+   "opts": [
+    [
+     "a",
+     "Cause bronchodilatation"
+    ],
+    [
+     "b",
+     "Inhibit intestinal motility"
+    ],
+    [
+     "c",
+     "Decrease insulin secretion by the pancreas"
+    ],
+    [
+     "d",
+     "Decrease the heart rate"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 41,
+   "key": "D"
+  },
+  {
+   "n": 219,
+   "stem": "Injection of a drug that blocks muscarinic receptors produces the following, except:",
+   "opts": [
+    [
+     "a",
+     "Dryness of the mouth"
+    ],
+    [
+     "b",
+     "Inability to see near objects"
+    ],
+    [
+     "c",
+     "Decreased heart rate"
+    ],
+    [
+     "d",
+     "Decreased sweat secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 41,
+   "key": "C"
+  },
+  {
+   "n": 220,
+   "stem": "Blockade of muscarinic receptors causes:",
+   "opts": [
+    [
+     "a",
+     "Loss of accommodation for near vision"
+    ],
+    [
+     "b",
+     "Constriction of the pupil"
+    ],
+    [
+     "c",
+     "Constriction of the bronchi"
+    ],
+    [
+     "d",
+     "Diarrhea"
+    ],
+    [
+     "e",
+     "Micturition"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 41,
+   "key": "A"
+  },
+  {
+   "n": 221,
+   "stem": "If a patient is given a drug that blocks muscarinic receptors, one of the following is not expected to occur:",
+   "opts": [
+    [
+     "a",
+     "Dry tongue"
+    ],
+    [
+     "b",
+     "Excessive sweating"
+    ],
+    [
+     "c",
+     "Increased heart rate"
+    ],
+    [
+     "d",
+     "Inability to read a newspaper"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 41,
+   "key": "B"
+  },
+  {
+   "n": 222,
+   "stem": "Administration of a muscarinic receptor antagonist leads to:",
+   "opts": [
+    [
+     "a",
+     "Increased sweat secretion"
+    ],
+    [
+     "b",
+     "Decreased sweat secretion"
+    ],
+    [
+     "c",
+     "Increased gastric motility"
+    ],
+    [
+     "d",
+     "Bronchoconstriction"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 41,
+   "key": "B"
+  },
+  {
+   "n": 223,
+   "stem": "Sympatholytic drugs:",
+   "opts": [
+    [
+     "a",
+     "Inhibit adrenergic receptors but not beta receptors"
+    ],
+    [
+     "b",
+     "Inhibit norepinephrine reuptake by nerve terminals"
+    ],
+    [
+     "c",
+     "Inhibit enzymatic degradation of norepinephrine"
+    ],
+    [
+     "d",
+     "Block adrenergic receptors"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 42,
+   "key": "D"
+  },
+  {
+   "n": 224,
+   "stem": "An injection of parasympatholytic causes all the following effects, except:",
+   "opts": [
+    [
+     "a",
+     "An increase in the heart rate"
+    ],
+    [
+     "b",
+     "Pupillary dilatation"
+    ],
+    [
+     "c",
+     "Difficult micturition"
+    ],
+    [
+     "d",
+     "Constriction of the bronchi"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 42,
+   "key": "D"
+  },
+  {
+   "n": 225,
+   "stem": "A drug which blocks the beta adrenergic receptors causes:",
+   "opts": [
+    [
+     "a",
+     "Dilatation of the bronchial muscle"
+    ],
+    [
+     "b",
+     "Relaxation of the sphincters in the alimentary canal"
+    ],
+    [
+     "c",
+     "Inhibition of cardiac properties"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 42,
+   "key": "C"
+  },
+  {
+   "n": 226,
+   "stem": "A drug that blocks the beta adrenergic receptors is likely to cause:",
+   "opts": [
+    [
+     "a",
+     "Relaxation of the sphincters of the GIT"
+    ],
+    [
+     "b",
+     "An increase in the cardiac properties"
+    ],
+    [
+     "c",
+     "Increased glycogenolysis and lipolysis in response to epinephrine"
+    ],
+    [
+     "d",
+     "Bronchoconstriction"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 42,
+   "key": "D"
+  },
+  {
+   "n": 227,
+   "stem": "Acetylcholine:",
+   "opts": [
+    [
+     "a",
+     "Is released by all the autonomic nerve fibers"
+    ],
+    [
+     "b",
+     "Is blocked by alpha blockers"
+    ],
+    [
+     "c",
+     "Is blocked by ganglion blockers at the autonomic ganglia"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 42,
+   "key": "C"
+  },
+  {
+   "n": 228,
+   "stem": "Administration of a parasympatholytic drug will cause all of the following, except:",
+   "opts": [
+    [
+     "a",
+     "Pupil dilatation"
+    ],
+    [
+     "b",
+     "Increased sweat secretion"
+    ],
+    [
+     "c",
+     "Decreased salivary secretion"
+    ],
+    [
+     "d",
+     "Decreased intestinal contraction and secretion"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 42,
+   "key": "B"
+  },
+  {
+   "n": 229,
+   "stem": "Administration of a β -adrenergic blocker drug will cause:",
+   "opts": [
+    [
+     "a",
+     "An increase in the heart rate"
+    ],
+    [
+     "b",
+     "An increase in blood glucose"
+    ],
+    [
+     "c",
+     "Bronchoconstriction"
+    ],
+    [
+     "d",
+     "An increase in arterial blood pressure"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 42,
+   "key": "C"
+  },
+  {
+   "n": 230,
+   "stem": "The neurotransmitter inside the autonomic ganglion is:",
+   "opts": [
+    [
+     "a",
+     "Noradrenaline"
+    ],
+    [
+     "b",
+     "Adrenaline"
+    ],
+    [
+     "c",
+     "Dopamine"
+    ],
+    [
+     "d",
+     "Acetylcholine"
+    ]
+   ],
+   "past": [],
+   "star": false,
+   "page": 43,
+   "key": "D"
+  },
+  {
+   "n": 231,
+   "stem": "A drug that blocks the alpha-adrenergic receptors is likely to cause:",
+   "opts": [
+    [
+     "a",
+     "A reduction in sweat production"
+    ],
+    [
+     "b",
+     "A fall in arterial BP due to slowing of the heart"
+    ],
+    [
+     "c",
+     "Failure of mydriasis in emotions"
+    ],
+    [
+     "d",
+     "Constriction of the bronchi"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q14"
+   ],
+   "star": true,
+   "page": 43,
+   "key": "C"
+  },
+  {
+   "n": 232,
+   "stem": "A drug which blocks beta adrenoceptors is likely to cause:",
+   "opts": [
+    [
+     "a",
+     "Relaxation of sphincters in the alimentary tract"
+    ],
+    [
+     "b",
+     "Dilatation of the bronchi"
+    ],
+    [
+     "c",
+     "A decrease in the heart rate"
+    ],
+    [
+     "d",
+     "Pupil dilatation"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q17"
+   ],
+   "star": true,
+   "page": 43,
+   "key": "C"
+  },
+  {
+   "n": 233,
+   "stem": "Inhibitors of cholinesterase enzymes:",
+   "opts": [
+    [
+     "a",
+     "Enhance the effects of parasympathetic stimulation"
+    ],
+    [
+     "b",
+     "Inhibit the effect of parasympathetic stimulation"
+    ],
+    [
+     "c",
+     "Inhibit acetylcholine release by cholinergic nerve terminals"
+    ],
+    [
+     "d",
+     "Block the action of acetylcholine in autonomic ganglia"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q15"
+   ],
+   "star": true,
+   "page": 43,
+   "key": "A"
+  },
+  {
+   "n": 234,
+   "stem": "Injection of atropine (parasympatholytic) is liable to cause:",
+   "opts": [
+    [
+     "a",
+     "Constipation"
+    ],
+    [
+     "b",
+     "Miosis"
+    ],
+    [
+     "c",
+     "Bronchial constriction"
+    ],
+    [
+     "d",
+     "Bradycardia"
+    ]
+   ],
+   "past": [
+    "Dec 2021 · Q18"
+   ],
+   "star": true,
+   "page": 43,
+   "key": "A"
+  },
+  {
+   "n": 235,
+   "stem": "Which of the following is a ganglion stimulant? Cancelled",
+   "opts": [
+    [
+     "a",
+     "Anticholinesterase"
+    ],
+    [
+     "b",
+     "Muscarine"
+    ],
+    [
+     "c",
+     "Nicotine (large dose)"
+    ],
+    [
+     "d",
+     "Atropine"
+    ]
+   ],
+   "past": [
+    "Nov 2024 · Q44"
+   ],
+   "star": true,
+   "page": 43,
+   "key": "A"
+  },
+  {
+   "n": 236,
+   "stem": "Which of the following is a ganglion blocker? cancelled",
+   "opts": [
+    [
+     "a",
+     "Prostigmine"
+    ],
+    [
+     "b",
+     "Muscarine"
+    ],
+    [
+     "c",
+     "Nicotine (large dose)"
+    ],
+    [
+     "d",
+     "Atropine"
+    ]
+   ],
+   "past": [
+    "Nov 2023 · Q44"
+   ],
+   "star": true,
+   "page": 44,
+   "key": "C"
+  }
+ ],
+ "keys": {
+  "1": "B",
+  "2": "D",
+  "3": "A",
+  "4": "E",
+  "5": "D",
+  "6": "C",
+  "7": "B",
+  "8": "A",
+  "9": "B",
+  "10": "B",
+  "11": "C",
+  "12": "A",
+  "13": "B",
+  "14": "C",
+  "15": "E",
+  "16": "B",
+  "17": "C",
+  "18": "B",
+  "19": "C",
+  "20": "C",
+  "21": "A",
+  "22": "D",
+  "23": "B",
+  "24": "C",
+  "25": "C",
+  "26": "C",
+  "27": "C",
+  "28": "C",
+  "29": "C",
+  "30": "D",
+  "31": "C",
+  "32": "D",
+  "33": "A",
+  "34": "C",
+  "35": "A",
+  "36": "B",
+  "37": "B",
+  "38": "D",
+  "39": "C",
+  "40": "D",
+  "41": "D",
+  "42": "A",
+  "43": "A",
+  "44": "A",
+  "45": "A",
+  "46": "B",
+  "47": "C",
+  "48": "A",
+  "49": "C",
+  "50": "A",
+  "51": "B",
+  "52": "C",
+  "53": "D",
+  "54": "C",
+  "55": "D",
+  "56": "A",
+  "57": "A",
+  "58": "A",
+  "59": "D",
+  "60": "C",
+  "61": "A",
+  "62": "D",
+  "63": "B",
+  "64": "C",
+  "65": "B",
+  "66": "D",
+  "67": "B",
+  "68": "E",
+  "69": "A",
+  "70": "B",
+  "71": "B",
+  "72": "D",
+  "73": "C",
+  "74": "B",
+  "75": "E",
+  "76": "A",
+  "77": "D",
+  "78": "C",
+  "79": "B",
+  "80": "C",
+  "81": "D",
+  "82": "B",
+  "83": "B",
+  "84": "D",
+  "85": "A",
+  "86": "D",
+  "87": "C",
+  "88": "C",
+  "89": "B",
+  "90": "C",
+  "91": "B",
+  "92": "D",
+  "93": "D",
+  "94": "B",
+  "95": "B",
+  "96": "B",
+  "97": "D",
+  "98": "D",
+  "99": "B",
+  "100": "B",
+  "101": "A",
+  "102": "A",
+  "103": "C",
+  "104": "C",
+  "105": "A",
+  "106": "B",
+  "107": "A",
+  "108": "E",
+  "109": "A",
+  "110": "A",
+  "111": "C",
+  "112": "B",
+  "113": "C",
+  "114": "D",
+  "115": "A",
+  "116": "C",
+  "117": "A",
+  "118": "B",
+  "119": "C",
+  "120": "D",
+  "121": "D",
+  "122": "A",
+  "123": "D",
+  "124": "C",
+  "125": "B",
+  "126": "D",
+  "127": "B",
+  "128": "C",
+  "129": "E",
+  "130": "E",
+  "131": "D",
+  "132": "A",
+  "133": "A",
+  "134": "E",
+  "135": "A",
+  "136": "D",
+  "137": "F",
+  "138": "D",
+  "139": "C",
+  "140": "A",
+  "141": "D",
+  "142": "C",
+  "143": "D",
+  "144": "C",
+  "145": "A",
+  "146": "B",
+  "147": "E",
+  "148": "C",
+  "149": "B",
+  "150": "D",
+  "151": "D",
+  "152": "D",
+  "153": "B",
+  "154": "D",
+  "155": "D",
+  "156": "D",
+  "157": "D",
+  "158": "D",
+  "159": "A",
+  "160": "B",
+  "161": "A",
+  "162": "A",
+  "163": "B",
+  "164": "B",
+  "165": "C",
+  "166": "B",
+  "167": "C",
+  "168": "B",
+  "169": "B",
+  "170": "B",
+  "171": "C",
+  "172": "A",
+  "173": "A",
+  "174": "A",
+  "175": "E",
+  "176": "E",
+  "177": "E",
+  "178": "A",
+  "179": "B",
+  "180": "D",
+  "181": "A",
+  "182": "B",
+  "183": "D",
+  "184": "A",
+  "185": "E",
+  "186": "C",
+  "187": "B",
+  "188": "C",
+  "189": "B",
+  "190": "A",
+  "191": "E",
+  "192": "D",
+  "193": "A",
+  "194": "E",
+  "195": "C",
+  "196": "D",
+  "197": "B",
+  "198": "A",
+  "199": "B",
+  "200": "B",
+  "201": "D",
+  "202": "D",
+  "203": "D",
+  "204": "C",
+  "205": "B",
+  "206": "B",
+  "207": "C",
+  "208": "A",
+  "209": "A",
+  "210": "A",
+  "211": "B",
+  "212": "B",
+  "213": "B",
+  "214": "D",
+  "215": "B",
+  "216": "B",
+  "217": "D",
+  "218": "D",
+  "219": "C",
+  "220": "A",
+  "221": "B",
+  "222": "B",
+  "223": "D",
+  "224": "D",
+  "225": "C",
+  "226": "D",
+  "227": "C",
+  "228": "B",
+  "229": "C",
+  "230": "D",
+  "231": "C",
+  "232": "C",
+  "233": "A",
+  "234": "A",
+  "235": "A",
+  "236": "C"
+ },
+ "secs": [
+  [
+   "Nervous System & Reflex Arc",
+   1,
+   11,
+   0
+  ],
+  [
+   "Autonomic Ganglia & Adrenal Medulla",
+   12,
+   25,
+   4
+  ],
+  [
+   "Sympathetic Nervous System",
+   26,
+   66,
+   13
+  ],
+  [
+   "Parasympathetic Nervous System",
+   67,
+   125,
+   16
+  ],
+  [
+   "Sympathetic vs Parasympathetic",
+   126,
+   136,
+   2
+  ],
+  [
+   "Chemical Transmission",
+   137,
+   169,
+   7
+  ],
+  [
+   "Autonomic Receptors",
+   170,
+   216,
+   8
+  ],
+  [
+   "Autonomic Drugs",
+   217,
+   236,
+   6
+  ]
+ ]
+}

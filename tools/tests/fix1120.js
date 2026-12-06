@@ -87,7 +87,7 @@ async function mk(b,o){
   const a=await mk(b,{created:Date.parse('2026-11-10'),wait:200,ls:{im_ans:{'b05-006':mkAns('b05-006','d',1)}}});
   await a.waitForSelector('.dlg-ann',{timeout:9000});
   const dlg=await a.evaluate(()=>{ const d=document.querySelector('.dlg-ann'); return {t:d.textContent.replace(/\s+/g,' '),btn:[...d.querySelectorAll('.dlg-f .btn')].map(x=>x.textContent.trim()),seen:!!IM.st.seen['ann-fix-1130'],toast:[...document.querySelectorAll('.toast')].some(t=>/اتصحّح مفتاح/.test(t.textContent))}; });
-  ok(/22 سؤال اتصحّح مفتاحه/.test(dlg.t)&&/22 سؤال اتشال/.test(dlg.t)&&/18 سؤال قيد المراجعة/.test(dlg.t),'announcement shows the real numbers (22 corrected · 18 under review · 22 removed, after the 1 Dec update)');
+  ok(/22 سؤال اتصحّح مفتاحه/.test(dlg.t)&&/24 سؤال اتشال/.test(dlg.t)&&/18 سؤال قيد المراجعة/.test(dlg.t),'announcement shows the real numbers (22 corrected · 18 under review · 24 removed, after the 1 Dec update and the 2 cancelled autonomic questions of 5 Dec)');
   ok(/12 كيمياء حيوية و9 تشريح و1 وظائف أعضاء/.test(dlg.t),'announcement splits corrected keys by subject (12 biochemistry + 9 anatomy + 1 physiology)');
   ok(/1 منهم جاوبتهم قبل كده بالمفتاح القديم/.test(dlg.t),'announcement tells this student how many she answered with the old key');
   ok(dlg.btn[0]==='شوف الأسئلة المصححة'&&dlg.seen,'it has the "see corrected questions" button and is marked seen when shown');
@@ -102,8 +102,8 @@ async function mk(b,o){
   const nt=await mk(b,{created:Date.parse('2026-11-10'),seen:{'tour-v1':0},wait:200}); await nt.evaluate(()=>{ delete IM.st.seen['tour-v1']; }); await nt.waitForTimeout(3000);
   ok(await nt.evaluate(()=>!document.querySelector('.dlg-ann')),'while the first-time tour is not finished the announcement waits');
   await a.click('.bellbtn'); await a.waitForSelector('.nc .nc-l .nc-i',{timeout:4000});
-  const bell=await a.evaluate(()=>{ const its=[...[...document.querySelectorAll('.nc .nc-l')].pop().querySelectorAll('.nc-i')].filter(li=>!/اتغيّر حساب المؤشر/.test(li.textContent)).slice(0,5); return its.map(li=>{ const l=li.querySelector('.nc-a'); return {t:li.textContent.replace(/\s+/g,' '),href:l&&l.getAttribute('href'),lab:l&&l.textContent.trim()}; }); });
-  const top=await a.evaluate(()=>{ const li=[...document.querySelectorAll('.nc .nc-l')].pop().querySelector('.nc-i'); return li.textContent.replace(/\s+/g,' '); });
+  const bell=await a.evaluate(()=>{ const its=[...[...document.querySelectorAll('.nc .nc-l')].pop().querySelectorAll('.nc-i')].filter(li=>!/اتغيّر حساب المؤشر|اتضاف 146 سؤال في الجهاز العصبي/.test(li.textContent)).slice(0,5); return its.map(li=>{ const l=li.querySelector('.nc-a'); return {t:li.textContent.replace(/\s+/g,' '),href:l&&l.getAttribute('href'),lab:l&&l.textContent.trim()}; }); });
+  const top=await a.evaluate(()=>{ const li=[...[...document.querySelectorAll('.nc .nc-l')].pop().querySelectorAll('.nc-i')].find(x=>!/اتضاف 146 سؤال في الجهاز العصبي/.test(x.textContent)); return li.textContent.replace(/\s+/g,' '); });
   ok(/تحديثات جديدة للأسئلة/.test(top)&&/اتشال سؤالين/.test(top),'the newest bell entry is the 30 Nov update; the 29/28/21/20 Nov batches follow (the 22 Nov index/weekly change sits between 28 and 21)');
   ok(/تحديثات جديدة للأسئلة/.test(bell[0].t)&&/اتشال سؤالين ملغي أو معيب/.test(bell[0].t)&&/وبقى 6 أسئلة قيد المراجعة/.test(bell[0].t)&&!/اتصحّح مفتاح/.test(bell[0].t)&&bell[0].href==='#/corrections','the bell lists the 30 Nov update first (2 removed, 6 under review, no key changes)');
   ok(/تحديثات جديدة للأسئلة/.test(bell[1].t)&&/اتصحّح مفتاح سؤالين \(2 تشريح\)/.test(bell[1].t)&&/اتشال سؤال واحد/.test(bell[1].t)&&/وبقى 3 أسئلة قيد المراجعة/.test(bell[1].t)&&/واتوضّحت حالة أو نص سؤال واحد/.test(bell[1].t)&&bell[1].href==='#/corrections','the bell then the 29 Nov update (2 anatomy keys, 1 removed, 3 under review, 1 case clarified)');
@@ -118,7 +118,7 @@ async function mk(b,o){
     return {items:items.length,stat:st.length,secs:[...document.querySelectorAll('.pp-sec')].map(x=>x.textContent.replace(/\s+/g,' ')),chips:[...document.querySelectorAll('.chips:not(.sx-subj) .tog')].map(x=>x.textContent.replace(/\s+/g,' ')),rv:document.querySelectorAll('.pp-h .chip.doubt').length,
       overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth,whys:st.every(x=>x.querySelector('.pp-why').textContent.length>10)}; });
   ok(pg.items===IM_ALL(pg),'corrections page lists every corrected key (histology 11 + earlier 6 + 14 new = '+pg.items+')');
-  ok(pg.stat===32&&pg.secs.length===2,'below the list: 11 under review + 21 removed, each with its reason ('+pg.stat+')');
+  ok(pg.stat===34&&pg.secs.length===2,'below the list: 11 under review + 23 removed, each with its reason ('+pg.stat+')');
   ok(pg.rv===8,'the 8 corrected-but-under-review questions carry a "قيد المراجعة" chip ('+pg.rv+')');
   ok(pg.chips.length===3&&/المراجعة الأخيرة\s*22/.test(pg.chips[2]),'filter chips: all / answered with old key / last review (22)');
   ok(!pg.overflow,'no horizontal scroll on the corrections page');
@@ -127,7 +127,7 @@ async function mk(b,o){
     return {total:cards.length,allWhy:cards.every(c=>/^سبب الإزالة: /.test((c.querySelector('.pp-why')||{}).textContent||'')&&c.querySelector('.pp-key')),
       keyedOk:cards.every(c=>{ const l=(c.querySelector('.pp-key')||{}).textContent||''; const m=l.match(/: ([A-H](?: \+ [A-H])*)$/); const marked=[...c.querySelectorAll('.pp-opts li.key b')].map(b=>b.textContent).join(' + '); return m?m[1]===marked:(/ملغي/.test(l)&&!marked); }),
       thoracic:o(by('superior thoracic artery')),ulnar:o(by('Regarding ulnar nerve injury')),overflow:document.documentElement.scrollWidth>document.documentElement.clientWidth}; });
-  ok(gn.total===22&&gn.allWhy,'all 22 removed questions show their choices, the printed key line and a "سبب الإزالة" reason ('+gn.total+')');
+  ok(gn.total===24&&gn.allWhy,'all 24 removed questions show their choices, the printed key line and a "سبب الإزالة" reason ('+gn.total+')');
   ok(gn.keyedOk,'the printed key line always matches the highlighted choice(s) (or says the question was cancelled)');
   ok(gn.thoracic&&gn.thoracic.n===4&&gn.thoracic.key.join()==='D'&&/ISK 101/.test(gn.thoracic.why),'g2_axart-14: 4 choices, printed key D highlighted, reason cites the department book');
   ok(gn.ulnar&&gn.ulnar.n===4&&gn.ulnar.key.join()==='A'&&/مقطوع/.test(gn.ulnar.why),'g2_medulnar-22: 4 choices, printed key A highlighted, reason explains the cut option');
