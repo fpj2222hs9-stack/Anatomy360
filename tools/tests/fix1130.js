@@ -38,10 +38,10 @@ const NOSEEN={'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'env-1201':1};      /
   ok(d.o10.gone&&d.o10.keys===''&&!d.o10.elig&&!d.o10.inOrder&&!d.o10.inSec&&/ISK 101/.test(d.o10.why),'g3_organ-10 (yolk sac): removed from the site, out of the order and the section, reason cites the department book');
   ok(d.w29.gone&&d.w29.keys===''&&!d.w29.elig&&!d.w29.inOrder&&!d.w29.inSec&&!d.w29.rv&&/ISK 101/.test(d.w29.why),'g3_w2-9 (Lungs / abnormal implantation sites): removed for good by the site owner, no longer under review, out of the order and the section');
   ok(d.b3.keys==='c'&&d.b3.bk===''&&!d.b3.fix&&!d.b3.review&&d.b3.elig&&!d.b3.gone&&!d.b3.inFixes&&!d.b3.inReview,'g2_back-3 (retract the scapula): only c (rhomboids) is accepted, b is wrong again, no review flag');
-  ok(d.n.gone===22&&d.n.review===10&&d.n.fixes===29,'overlay sizes: 22 removed · 10 under review · 29 key entries ('+JSON.stringify(d.n)+')');
-  ok(d.counts.bio===998-9&&d.counts.ana===844-11+1-2&&d.counts.his===1119,'counts: biochemistry '+d.counts.bio+', anatomy '+d.counts.ana+', histology '+d.counts.his);
+  ok(d.n.gone===48&&d.n.review===10&&d.n.fixes===29,'overlay sizes: 48 removed · 10 under review · 29 key entries ('+JSON.stringify(d.n)+')');
+  ok(d.counts.bio===998-9-23&&d.counts.ana===844-11+1-2-1&&d.counts.his===1119,'counts: biochemistry '+d.counts.bio+', anatomy '+d.counts.ana+', histology '+d.counts.his);
   ok(d.fs.fix===0&&d.fs.gone===2&&d.fs.rv===6&&d.fs.add===0,'30 Nov batch numbers: 2 removed · 6 under review · no key changes ('+JSON.stringify(d.fs)+')');
-  ok(d.fsAll.gone===22&&d.fsAll.rv===18&&d.fsAll.fix===22,'cumulative numbers: 22 corrected · 18 under review · 22 removed ('+JSON.stringify(d.fsAll)+')');
+  ok(d.fsAll.gone===48&&d.fsAll.rv===18&&d.fsAll.fix===22,'cumulative numbers: 22 corrected · 18 under review · 48 removed ('+JSON.stringify(d.fsAll)+')');
   ok(/اتشال سؤالين/.test(d.upd)&&/وبقى 6 أسئلة قيد المراجعة/.test(d.upd),'the 30 Nov bell entry text: '+d.upd.slice(0,80));
 
   /* ---------- 2) الإشعار الكبير ---------- */
@@ -50,7 +50,7 @@ const NOSEEN={'tour-v1':1,'ann-honor-1':1,'ann-fix-1120':1,'env-1201':1};      /
   const dlg=await a.evaluate(()=>{ const x=document.querySelector('.dlg-ann'), r=x.getBoundingClientRect(); return {t:x.textContent.replace(/\s+/g,' '),btn:[...x.querySelectorAll('.dlg-f .btn')].map(y=>y.textContent.trim()),prim:(x.querySelector('.dlg-f .btn.primary')||{}).textContent,hi:!!x.querySelector('li.ann-new'),hiT:(x.querySelector('li.ann-new')||{textContent:''}).textContent.replace(/\s+/g,' '),seen:!!IM.st.seen['ann-fix-1130'],modal:getComputedStyle(x).position,inView:r.left>=0&&r.right<=innerWidth&&r.top>=0&&r.bottom<=innerHeight}; });
   ok(/تحديث جديد في تصحيحات الأسئلة/.test(dlg.t)&&/راجعنا أسئلة الإمبريو كلها/.test(dlg.t),'someone who only saw the 20 Nov notice gets the new big notice (embryology review headline)');
   ok(dlg.hi&&/سؤالين اتشال/.test(dlg.hiT)&&/6 أسئلة قيد المراجعة/.test(dlg.hiT),'the highlighted line states what is new: 2 removed and 6 under review -> '+dlg.hiT.slice(0,90));
-  ok(/22 سؤال اتصحّح مفتاحه/.test(dlg.t)&&/18 سؤال قيد المراجعة/.test(dlg.t)&&/22 سؤال اتشال/.test(dlg.t),'the cumulative numbers are in the notice (22 / 18 / 22)');
+  ok(/22 سؤال اتصحّح مفتاحه/.test(dlg.t)&&/18 سؤال قيد المراجعة/.test(dlg.t)&&/48 سؤال اتشال/.test(dlg.t),'the cumulative numbers are in the notice (22 / 18 / 48)');
   ok(/فلتر بالمادة/.test(dlg.t),'the notice tells students about the new subject filter');
   ok(dlg.btn[0]==='شوف الأسئلة المصححة'&&dlg.prim==='شوف الأسئلة المصححة'&&dlg.seen,'primary button is "see corrected questions"; the notice is marked seen as soon as it shows');
   ok(dlg.inView,'the notice fits inside the window');
